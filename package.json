@@ -1,0 +1,21 @@
+{
+  "name": "clipper",
+  "private": true,
+  "workspaces": [
+    "web",
+    "api",
+    "engine",
+    "desktop"
+  ],
+  "scripts": {
+    "dev:web": "bun run --cwd web dev",
+    "dev:api": "bun run --cwd api dev",
+    "typecheck": "bun run --cwd web typecheck && bun run --cwd api typecheck",
+    "dev:engine": "bun run --cwd engine start",
+    "dev:desktop": "bun run --cwd desktop dev"
+  },
+  "trustedDependencies": [
+    "electron",
+    "esbuild"
+  ]
+}

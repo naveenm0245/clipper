@@ -1,0 +1,22 @@
+{
+  "name": "clipr-api",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --port 8790",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "db:migrate:local": "wrangler d1 migrations apply clipper-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply clipper-db --remote",
+    "media:upload": "bun scripts/upload-media.ts",
+    "cf-typegen": "wrangler types --env-interface Env src/worker-configuration.d.ts"
+  },
+  "dependencies": {
+    "hono": "^4.13.8"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@cloudflare/workers-types": "^4",
+    "typescript": "^5",
+    "wrangler": "4.151.1"
+  }
+}

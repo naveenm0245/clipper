@@ -1,0 +1,200 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://clipr.lol/#org",
+      "name": "Clipr",
+      "url": "https://clipr.lol/",
+      "logo": "https://clipr.lol/logo.webp",
+      "email": "contact@clipr.lol"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://clipr.lol/#app",
+      "name": "Clipr",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Video editor",
+      "operatingSystem": "macOS 12 or later, Windows 10, Windows 11",
+      "url": "https://clipr.lol/",
+      "image": "https://clipr.lol/og.jpg",
+      "description": "A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.",
+      "publisher": {
+        "@id": "https://clipr.lol/#org"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Lifetime",
+          "price": "99",
+          "priceCurrency": "USD",
+          "url": "https://clipr.lol/#pricing"
+        },
+        {
+          "@type": "Offer",
+          "name": "Yearly",
+          "price": "99",
+          "priceCurrency": "USD",
+          "url": "https://clipr.lol/#pricing"
+        },
+        {
+          "@type": "Offer",
+          "name": "Monthly",
+          "price": "29",
+          "priceCurrency": "USD",
+          "url": "https://clipr.lol/#pricing"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://clipr.lol/#site",
+      "name": "Clipr",
+      "url": "https://clipr.lol/",
+      "publisher": {
+        "@id": "https://clipr.lol/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Clipr?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An MCP for Claude and ChatGPT that turns your raw, unedited short clips into finished shorts: tight cuts, motion graphics, sound effects and premium typography. You add it to Claude Code, Claude Desktop or Codex (ChatGPT) once, and every video is made on your computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is an MCP, and why does Claude need one?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MCP (Model Context Protocol) is how Claude connects to real tools. On its own Claude can only write about your video. With Clipr added, it gets video editing tools and 9 ready reel skills, so it makes the finished video itself."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I add Clipr to Claude or ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "After you buy, paste one line into Claude Code or Codex (or run one command in Terminal or PowerShell) from the download page. It installs the Clipr MCP and adds it to Claude Code, Claude Desktop, Codex, OpenCode and Antigravity by itself. Start a new chat, and the first edit asks you to sign in with Google once."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with ChatGPT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Clipr works in Codex, OpenAI's app that comes with paid ChatGPT plans, on Mac and Windows. The installer adds it to Codex by itself. Open Codex, give it your raw clip and ask for a skill in plain words, for example a Layercut short. It runs on your computer, so it does not work in the ChatGPT website or phone app."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need the Clipr desktop app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The Clipr MCP works on its own: there is no app to install, open or keep running. It starts in the background when Claude calls it and stops when you're done. The desktop app is a separate, optional editor for people who also want a timeline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I give it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A raw clip of you talking to the camera, straight from your phone, no editing needed. Vertical works best, and 10 to 60 seconds makes the strongest short. Vox Collage needs no clip at all: give it a topic or a script."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do I get back?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A finished MP4 in 9:16, ready for Reels, YouTube Shorts and TikTok: pauses and fillers cut, motion graphics that land on your words, sound effects on every beat, music under your voice and captions in premium type."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Clipr good for short-form video editing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, short-form is what it is built for. It makes Reels, YouTube Shorts and TikToks from raw clips: it cuts pauses, fillers and retakes, captions every word in time with your voice, adds motion graphics, sound effects and music, and exports 9:16 ready to post."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is Clipr the best editor for Reels, Shorts and TikTok?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Short videos live or die on pace and the first seconds. Clipr keeps every cut tight, puts a big word behind your head and premium captions on every line, and has nine ready reel skills, so a raw phone clip comes out looking like a creator's edit. You just pick a skill in Claude."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which skill should I pick?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Layercut for explainers, tips and business talk. Spiral for marketing and personal brand. Eclipse for podcasts, hooks and hot takes. Aurora for teaching and interviews. Explainer for longer tips and breakdowns. Retro for stories and fun. Billboard for podcasts and real estate. Wine for coaching, courses and launches. Vox Collage when you have a story but no footage: it makes a film from your script or topic. Not sure? Start with Layercut."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I use a skill?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Claude Code, type the skill's command with your clip, for example /clipr-layercut and the path to your video. In Claude Desktop, pick the Clipr skill from the + menu. In Codex, ask for it by name. Or just ask in plain words for a Layercut short. Claude then makes it on your computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI app do I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Claude Code or Claude Desktop on the Claude plan you already have, or Codex on a paid ChatGPT plan. Clipr sells no AI credits: your AI does the thinking on your plan, and Clipr does the heavy video work on your computer, so it uses few tokens."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to know how to edit video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You give Claude the raw clip and pick a skill, or say what you want in plain words. Want a change? Ask, like you would ask an editor: another word, a different colour, no music."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A few minutes for a short. The render runs on your computer, and Claude tells you what it is doing at each step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it upload my videos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your clips, the edit and the finished video all stay on your computer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lifetime is $99 once, with no subscription and every update included. Monthly is $29 a month and Yearly $99 a year, both cancel anytime. In India, Pakistan, Nepal and Bangladesh, Lifetime is $29 during launch. That regional price can end any day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a refund?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Lifetime is a one-time purchase and all sales are final. Before you buy, check you have macOS 12 or later or Windows 10 or 11, and Claude Code, Claude Desktop or Codex (ChatGPT)."
+          }
+        }
+      ]
+    }
+  ]
+}

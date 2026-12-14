@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "clipr-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "clipper-db",
+      "database_id": "178236ec-fb90-47fe-a30b-7d76cf6aae04",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // Images and videos for the site. Served under /media/* (with Range support for video).
+  // In production, prefer an R2 custom domain on this bucket so media skips the Worker.
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "clipper-media", "remote": true }],
+  "vars": {
+    // Comma-separated origins allowed to call the API with cookies.
+    "WEB_ORIGINS": "http://localhost:3000",
+    // Countries that get the regional (discounted) price label.
+    "DISCOUNT_COUNTRIES": "IN,PK,BD,NP",
+    // Where the desktop app sends people to approve its sign-in code (the site's /device/ page).
+    "SITE_URL": "http://localhost:3000",
+    // Included AI per person per day. Input counts cache writes 1.25x and cache reads 0.1x.
+    // Secret, not a var: ANTHROPIC_API_KEY (wrangler secret put ANTHROPIC_API_KEY).
+    "AI_DAILY_INPUT_TOKENS": "4000000",
+    "AI_DAILY_OUTPUT_TOKENS": "300000"
+  },
+  "observability": { "enabled": true }
+}
