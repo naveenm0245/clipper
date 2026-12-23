@@ -168,7 +168,7 @@ To turn on the included AI in production: `wrangler d1 migrations apply clipper-
 
 ```sh
 desktop/scripts/build-tools.sh     # once: portable ffmpeg, whisper and Swift helpers (needs cmake)
-bun --cwd desktop run package      # desktop/dist/Clipr-<version>-arm64.dmg, signed, not notarized
+bun --cwd desktop run package      # desktop/dist/Clipr-<version>-arm64.dmg, signed and notarized
 SMOKE_ENGINE=<Clipr.app>/Contents/Resources/engine bun engine/scripts/smoke.ts <clip> <outdir>
 ```
 

@@ -1,5 +1,6 @@
 // Builds desktop/dist/Clipr-<version>-arm64.dmg: the app with the engine, Bun, ffmpeg and whisper
-// inside, signed with the Developer ID in the keychain. Run scripts/build-tools.sh once first.
+// inside, signed with the Developer ID in the keychain and notarized by Apple. Run scripts/build-tools.sh once first.
+// Notarizing uses the keychain profile "clipr" (xcrun notarytool store-credentials clipr).
 import { cpSync, existsSync, mkdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -40,3 +41,8 @@ run(["sips", "-s", "format", "png", "-z", "1024", "1024", join(desktop, "../medi
 const electron = realpathSync(join(desktop, "node_modules/electron"));
 const electronVersion = JSON.parse(readFileSync(join(electron, "package.json"), "utf8")).version;
 run(["bunx", "electron-builder@26.18.0", "--mac", "--arm64", "--publish", "never", `-c.electronVersion=${electronVersion}`, `-c.electronDist=${join(electron, "dist")}`]);
+
+// Apple checks the DMG and the app in it; stapling attaches the approval.
+const dmg = join(desktop, "dist", `Clipr-${version}-arm64.dmg`);
+run(["xcrun", "notarytool", "submit", dmg, "--keychain-profile", "clipr", "--wait"]);
+run(["xcrun", "stapler", "staple", dmg]); // fails if Apple rejected it
