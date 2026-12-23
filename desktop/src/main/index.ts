@@ -20,9 +20,9 @@ import {
 } from "./connect";
 import { engineCommand, projectsDir, startEngine, stopEngine } from "./engine";
 
-// In development the engine sits next to this app in the repo. A packaged app will carry it in
-// its resources folder.
-const REPO = resolve(app.getAppPath(), "..");
+// In development the engine sits next to this app in the repo. The packaged app carries it (and the
+// style previews) in its resources folder; see scripts/package.ts.
+const REPO = app.isPackaged ? process.resourcesPath : resolve(app.getAppPath(), "..");
 const ENGINE = process.env.REEL_ENGINE_DIR ?? join(REPO, "engine");
 const SKILLS = join(ENGINE, "skills");
 // Style preview clips (repo media/styles), shown on the style cards when present.

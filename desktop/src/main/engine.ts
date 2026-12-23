@@ -19,6 +19,8 @@ let tools: EngineTool[] = [];
 function bunPath(): string {
   const candidates = [
     process.env.REEL_BUN,
+    // The packaged app carries its own copy.
+    join(process.resourcesPath, "engine", "bin", "bun"),
     join(homedir(), ".bun", "bin", "bun"),
     "/opt/homebrew/bin/bun",
     "/usr/local/bin/bun",
@@ -33,7 +35,7 @@ function bunPath(): string {
  * app's environment, so the same override applies to both.
  */
 export const projectsDir = () =>
-  join(process.env.REEL_DATA_DIR ?? join(homedir(), "Library", "Application Support", process.env.REEL_APP_NAME ?? "Reel Engine"), "projects");
+  join(process.env.REEL_DATA_DIR ?? join(homedir(), "Library", "Application Support", process.env.REEL_APP_NAME ?? "Clipr"), "projects");
 
 /** How to start the engine: also written into Claude Desktop / Claude Code by "Use my own Claude". */
 export const engineCommand = (engineRoot: string) => ({ command: bunPath(), args: [join(engineRoot, "src", "server.ts")] });

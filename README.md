@@ -163,3 +163,25 @@ Environment for development: `CLIPPER_API_URL` (default `http://localhost:8790`)
 
 To turn on the included AI in production: `wrangler d1 migrations apply clipper-db --remote`,
 `wrangler secret put ANTHROPIC_API_KEY`, set `SITE_URL` to the site, then `wrangler deploy`.
+
+### Package the Mac app
+
+```sh
+desktop/scripts/build-tools.sh     # once: portable ffmpeg, whisper and Swift helpers (needs cmake)
+bun --cwd desktop run package      # desktop/dist/Clipr-<version>-arm64.dmg, signed, not notarized
+SMOKE_ENGINE=<Clipr.app>/Contents/Resources/engine bun engine/scripts/smoke.ts <clip> <outdir>
+```
+
+Apple silicon, macOS 14+. The app carries Bun, ffmpeg, whisper and the engine.
+
+## Private preview (`preview/`)
+
+One worker (`clipr-preview`, workers.dev) with the exported site, the API, R2 media and `/share/`
+(Mac app and skills). Everything is 404 without the key: open `/share/?k=<ACCESS_KEY>` once and a
+cookie keeps you in. The key is in `preview/.dev.vars` (gitignored) and a Worker secret; change the
+secret to shut everyone out.
+
+```sh
+bun preview/scripts/build.ts && (cd preview && ../web/node_modules/.bin/wrangler deploy)
+# new app build: wrangler r2 object put clipper-media/preview/Clipr-<version>-arm64.dmg --file … --remote
+```

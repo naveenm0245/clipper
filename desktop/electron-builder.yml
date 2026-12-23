@@ -1,0 +1,26 @@
+# Used by scripts/package.ts, which fills build/stage first.
+appId: lol.clipr.desktop
+productName: Clipr
+artifactName: Clipr-${version}-${arch}.${ext}
+directories: { app: build/stage/app, output: dist, buildResources: build }
+npmRebuild: false
+electronLanguages: [en]
+extraResources:
+  - { from: build/stage/engine, to: engine, filter: ["**/*"] }
+  # Named on its own: electron-builder leaves out a node_modules folder at the top of a source.
+  - { from: build/stage/engine/node_modules, to: engine/node_modules, filter: ["**/*"] }
+  - { from: ../media/styles, to: media/styles, filter: ["*.jpg", "*.mp4"] }
+mac:
+  target: [{ target: dmg, arch: [arm64] }]
+  category: public.app-category.video
+  icon: build/stage/icon.png
+  minimumSystemVersion: "14.0"
+  hardenedRuntime: true
+  entitlements: build/entitlements.mac.plist
+  entitlementsInherit: build/entitlements.mac.plist
+  # Only programs need their own signature; the app's signature covers these files. Signing each one
+  # asks Apple for a timestamp and makes packaging take minutes.
+  signIgnore: ['\.(pak|ttf|txt|md|json|js|ts|jpg|mp4|png|icns|asar|bin|dat|nib|html|css|plist|strings)$']
+  notarize: false
+  extendInfo:
+    NSAppleEventsUsageDescription: Clipr restarts the Claude app after connecting to it.

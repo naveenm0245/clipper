@@ -3,7 +3,8 @@ import react from "@vitejs/plugin-react";
 import { defineConfig, externalizeDepsPlugin } from "electron-vite";
 
 export default defineConfig({
-  main: { plugins: [externalizeDepsPlugin()] },
+  // Bundled in, so the packaged app needs no node_modules.
+  main: { plugins: [externalizeDepsPlugin({ exclude: ["@anthropic-ai/sdk", "@modelcontextprotocol/sdk"] })] },
   preload: {
     plugins: [externalizeDepsPlugin()],
     // Sandboxed preloads must be CommonJS.

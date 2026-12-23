@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Clipr preview</title>
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap">
+<style>
+:root { color-scheme: light; --ink: #161617; --soft: #5f5f66; --line: #e4e4e7; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fafafa; color: var(--ink); font: 400 16px/1.55 Switzer, system-ui, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 56px 20px 96px; }
+.logo { width: 56px; height: 56px; display: block; }
+h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.08; letter-spacing: -.03em; font-weight: 600; margin: 20px 0 12px; text-wrap: balance; }
+h2 { font-size: 24px; letter-spacing: -.02em; font-weight: 600; margin: 0 0 8px; }
+h3 { font-size: 17px; font-weight: 600; margin: 14px 0 2px; }
+p { margin: 0; color: var(--soft); max-width: 62ch; }
+section { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 32px; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: var(--ink); color: #fff; text-decoration: none; font-weight: 500; }
+.btn.light { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+a:focus-visible, summary:focus-visible { outline: 2px solid #2d5bd8; outline-offset: 3px; }
+ol { margin: 20px 0 0; padding-left: 20px; max-width: 62ch; }
+li { margin-bottom: 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 32px 20px; margin-top: 28px; align-items: start; }
+article { min-width: 0; }
+article video, article img { width: 100%; aspect-ratio: 9/16; object-fit: cover; border-radius: 14px; background: #e9e9ec; display: block; }
+article p { font-size: 15px; }
+summary { cursor: pointer; font-size: 15px; font-weight: 500; padding: 10px 0; }
+article:has(details[open]) { grid-column: 1 / -1; }
+article:has(details[open]) video, article:has(details[open]) img { max-width: 220px; }
+pre { margin: 0; padding: 16px; background: #fff; border: 1px solid var(--line); border-radius: 12px; white-space: pre-wrap; overflow-wrap: anywhere; font: 13px/1.55 ui-monospace, Menlo, monospace; }
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="/media/logo.webp" alt="">
+  <h1>Clipr, before it's public</h1>
+  <p>Clipr turns a raw talking-head clip into a finished vertical short. Here are the website, the Mac app and the editing skills. Please keep this link to yourself.</p>
+
+  <section>
+    <h2>Website</h2>
+    <p>The full site. Log in and checkout aren't connected yet, so those buttons won't work.</p>
+    <div class="row"><a class="btn" href="/">Open the website</a><a class="btn light" href="/docs/">Read the docs</a></div>
+  </section>
+
+  <section>
+    <h2>Mac app</h2>
+    <p>Version {{version}}. Needs a Mac with Apple silicon (M1 or newer), macOS 14 or later, and Claude Code installed and signed in. The editing runs on your own Claude plan.</p>
+    <div class="row"><a class="btn" href="/media/preview/Clipr-{{version}}-arm64.dmg" download>Download for Mac</a></div>
+    <ol>
+      <li>Open the download and drag Clipr into Applications.</li>
+      <!--gatekeeper--><li>Open Clipr. The first time, macOS says it can't check the app. Click Done, go to System Settings, Privacy &amp; Security, scroll down and click Open Anyway.</li><!--/gatekeeper-->
+      <li>Drop in a clip, pick a style and describe what you want. The first edit also downloads a 148 MB speech model.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <p>The {{count}} recipes Claude follows, one per style. They drive Clipr's video engine, which comes inside the Mac app. To use them in Claude Code, connect it in the app's Settings, then type /clipr-wine or any other style.</p>
+    <div class="row"><a class="btn light" href="/share/clipr-skills.zip" download>Download all skills</a></div>
+    <div class="grid">
+{{cards}}
+    </div>
+  </section>
+</main>
+</body>
+</html>

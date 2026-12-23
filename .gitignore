@@ -14,3 +14,7 @@ cloudflare-env.d.ts
 /desktop/out
 /desktop/dist
 docs/ENGINE-BLUEPRINT.md
+/web/out
+/desktop/build/stage
+/desktop/build/tools
+/preview/dist

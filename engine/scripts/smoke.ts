@@ -1,15 +1,18 @@
 // Drives the MCP server over stdio like an AI app would, on one clip.
 // Usage: bun scripts/smoke.ts <clip> <outdir> [captionStyle]
+// SMOKE_ENGINE=<Clipr.app>/Contents/Resources/engine tests a packaged engine with only what it
+// carries (its own Bun, the system PATH, nothing from Homebrew).
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const [clip, outDir, style = "bold"] = process.argv.slice(2);
+const packaged = process.env.SMOKE_ENGINE;
 const transport = new StdioClientTransport({
-  command: "bun",
-  args: [join(import.meta.dir, "../src/server.ts")],
-  env: { ...process.env, REEL_DATA_DIR: join(outDir, "data"), REEL_OUTPUT_DIR: join(outDir, "out") } as Record<string, string>,
+  command: packaged ? join(packaged, "bin/bun") : "bun",
+  args: [join(packaged ?? join(import.meta.dir, ".."), "src/server.ts")],
+  env: { ...process.env, ...(packaged ? { PATH: "/usr/bin:/bin" } : {}), REEL_DATA_DIR: join(outDir, "data"), REEL_OUTPUT_DIR: join(outDir, "out") } as Record<string, string>,
   stderr: "inherit",
 });
 const client = new Client({ name: "smoke", version: "0" });

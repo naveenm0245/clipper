@@ -1,0 +1,17 @@
+{
+  "$schema": "../web/node_modules/wrangler/config-schema.json",
+  // Private preview for people we send the link to: the site, the API and a /share/ page with the
+  // Mac app and the skills. Everything needs the key (secret ACCESS_KEY); without it, 404.
+  "name": "clipr-preview",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "dist", "binding": "ASSETS", "run_worker_first": true, "not_found_handling": "404-page" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "clipper-db", "database_id": "178236ec-fb90-47fe-a30b-7d76cf6aae04" }
+  ],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "clipper-media" }],
+  "vars": { "WEB_ORIGINS": "", "DISCOUNT_COUNTRIES": "IN,PK,BD,NP", "SITE_URL": "" }
+}
