@@ -1,6 +1,6 @@
 // Puts the exported site and the /share/ page in preview/dist.
 //   bun preview/scripts/build.ts      (then: wrangler deploy, from preview/)
-import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { STYLES } from "../../desktop/src/shared/styles";
 
@@ -25,13 +25,14 @@ const zip = Bun.spawnSync(["zip", "-qr", join(dist, "share/reelgen-skills.zip"),
 if (zip.exitCode !== 0) throw new Error("Could not zip the skills.");
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// Styles with a picture but no preview clip yet.
+const NO_VIDEO = ["captions", "punchy", "highlight", "tidy", "cinematic"];
 const cards = STYLES.map((s) => {
   const text = readFileSync(join(skills, s.skill, "SKILL.md"), "utf8").replace(/^---\n[\s\S]*?\n---\n+/, "");
-  const has = (ext: string) => existsSync(join(root, "media/styles", `${s.id}.${ext}`));
-  const poster = has("jpg") ? ` poster="https://reelgen-media.fdrop.cc/styles/${s.id}.jpg"` : "";
-  const pic = has("mp4")
-    ? `<video src="https://reelgen-media.fdrop.cc/styles/${s.id}.mp4"${poster} muted loop playsinline controls preload="none"></video>`
-    : has("jpg") ? `<img src="https://reelgen-media.fdrop.cc/styles/${s.id}.jpg" alt="" loading="lazy">` : "";
+  const src = `https://reelgen-media.fdrop.cc/styles/${s.id}`;
+  const pic = NO_VIDEO.includes(s.id)
+    ? `<img src="${src}.jpg" alt="" loading="lazy">`
+    : `<video src="${src}.mp4" poster="${src}.jpg" muted loop playsinline controls preload="none"></video>`;
   return `<article>${pic}<h3>${esc(s.name)}</h3><p>${esc(s.tagline)}</p><details><summary>Read the skill</summary><pre>${esc(text)}</pre></details></article>`;
 }).join("\n");
 if (readdirSync(skills).filter((d) => d.startsWith("reel-")).length !== STYLES.length) console.warn("Some skills have no style card.");
