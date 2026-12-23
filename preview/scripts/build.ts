@@ -11,7 +11,7 @@ const version = JSON.parse(readFileSync(join(root, "desktop/package.json"), "utf
 
 const web = Bun.spawnSync(["node_modules/.bin/next", "build"], {
   cwd: join(root, "web"),
-  env: { ...process.env, PREVIEW_EXPORT: "1", NEXT_PUBLIC_SITE_URL: "https://reelgenai.com", NEXT_PUBLIC_API_URL: "/api", NEXT_PUBLIC_MEDIA_URL: "/media" },
+  env: { ...process.env, PREVIEW_EXPORT: "1", NEXT_PUBLIC_SITE_URL: "https://reelgenai.com", NEXT_PUBLIC_API_URL: "/api" },
   stdout: "ignore",
   stderr: "inherit",
 });
@@ -28,10 +28,10 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 const cards = STYLES.map((s) => {
   const text = readFileSync(join(skills, s.skill, "SKILL.md"), "utf8").replace(/^---\n[\s\S]*?\n---\n+/, "");
   const has = (ext: string) => existsSync(join(root, "media/styles", `${s.id}.${ext}`));
-  const poster = has("jpg") ? ` poster="/media/styles/${s.id}.jpg"` : "";
+  const poster = has("jpg") ? ` poster="https://reelgen-media.fdrop.cc/styles/${s.id}.jpg"` : "";
   const pic = has("mp4")
-    ? `<video src="/media/styles/${s.id}.mp4"${poster} muted loop playsinline controls preload="none"></video>`
-    : has("jpg") ? `<img src="/media/styles/${s.id}.jpg" alt="" loading="lazy">` : "";
+    ? `<video src="https://reelgen-media.fdrop.cc/styles/${s.id}.mp4"${poster} muted loop playsinline controls preload="none"></video>`
+    : has("jpg") ? `<img src="https://reelgen-media.fdrop.cc/styles/${s.id}.jpg" alt="" loading="lazy">` : "";
   return `<article>${pic}<h3>${esc(s.name)}</h3><p>${esc(s.tagline)}</p><details><summary>Read the skill</summary><pre>${esc(text)}</pre></details></article>`;
 }).join("\n");
 if (readdirSync(skills).filter((d) => d.startsWith("reel-")).length !== STYLES.length) console.warn("Some skills have no style card.");

@@ -10,7 +10,7 @@ web/    Next.js 16 (App Router) → Cloudflare Workers via @opennextjs/cloudflar
 api/    Hono on Cloudflare Workers, D1 (clipper-db), R2 (clipper-media)
 engine/ the video engine: an MCP server that edits clips on this Mac (see below)
 desktop/ the Mac app for non-technical users: drop a clip, pick a style, get a video
-media/ local copy of every image/video (gitignored; source of the R2 upload)
+media/ local copy of every image/video (gitignored; the site uses the live copies on R2)
 ```
 
 ## Run locally
@@ -19,7 +19,7 @@ media/ local copy of every image/video (gitignored; source of the R2 upload)
 bun install
 bun --cwd api run db:migrate:local
 bun --cwd api run dev      # http://localhost:8790  (R2 binding is remote: reads the real bucket)
-bun --cwd web run dev      # http://localhost:3000  (/api/* and /media/* are rewritten to the API)
+bun --cwd web run dev      # http://localhost:3000  (/api/* is rewritten to the API)
 ```
 
 ## How the frontend is organised
@@ -61,8 +61,10 @@ Pricing data lives in D1: `price_tiers` and `settings` (`launch`, `launch_ends_a
 Replace the logo, mascots, demo videos and images in `media/` with ReelGen's own, and upload them
 with `bun --cwd api run media:upload`.
 
-Production media: put a custom domain on the `clipper-media` R2 bucket and set
-`NEXT_PUBLIC_MEDIA_URL` to it, so images and videos are served by the CDN without a Worker.
+Images and videos are live at `https://reelgen-media.fdrop.cc` (public R2 bucket `reelgen-media`),
+so the site runs without the `media/` folder. To serve them from your own bucket, upload with
+`MEDIA_BUCKET=<name> bun --cwd api run media:upload` and set `NEXT_PUBLIC_MEDIA_URL`. Packaging the Mac
+app still needs `media/logo.webp` and `media/styles/`.
 
 ## Video engine (`engine/`)
 

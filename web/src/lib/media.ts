@@ -1,5 +1,5 @@
-// Every image and video lives in the clipper-media R2 bucket (/k/cut.webp, /styles/wine.mp4 …). m() turns that path into a URL.
-const MEDIA = (process.env.NEXT_PUBLIC_MEDIA_URL ?? "/media").replace(/\/$/, "");
+// Every image and video is live in the public reelgen-media R2 bucket (/k/cut.webp, /styles/wine.mp4 …). m() turns that path into a URL.
+const MEDIA = (process.env.NEXT_PUBLIC_MEDIA_URL ?? "https://reelgen-media.fdrop.cc").replace(/\/$/, "");
 
 export function m(path: string): string {
   return `${MEDIA}${path.startsWith("/") ? path : `/${path}`}`;
