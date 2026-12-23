@@ -1,4 +1,4 @@
-// Builds desktop/dist/Clipr-<version>-arm64.dmg: the app with the engine, Bun, ffmpeg and whisper
+// Builds desktop/dist/ReelGen-<version>-arm64.dmg: the app with the engine, Bun, ffmpeg and whisper
 // inside, signed with the Developer ID in the keychain and notarized by Apple. Run scripts/build-tools.sh once first.
 // Notarizing uses the keychain profile "clipr" (xcrun notarytool store-credentials clipr).
 import { cpSync, existsSync, mkdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from "node:fs";
@@ -23,7 +23,7 @@ const pkg = JSON.parse(readFileSync(join(desktop, "package.json"), "utf8"));
 mkdirSync(join(stage, "app"), { recursive: true });
 cpSync(join(desktop, "out"), join(stage, "app/out"), { recursive: true });
 const { version, description, main } = pkg;
-writeFileSync(join(stage, "app/package.json"), JSON.stringify({ name: "clipr", version, description, main, type: "module", author: "Clipr" }, null, 2));
+writeFileSync(join(stage, "app/package.json"), JSON.stringify({ name: "reelgen", version, description, main, type: "module", author: "ReelGen" }, null, 2));
 
 // The engine: one bundled file in src/ (it finds assets/, skills/ and bin/ next to src/), plus the
 // canvas library, which is native.
@@ -43,6 +43,6 @@ const electronVersion = JSON.parse(readFileSync(join(electron, "package.json"), 
 run(["bunx", "electron-builder@26.18.0", "--mac", "--arm64", "--publish", "never", `-c.electronVersion=${electronVersion}`, `-c.electronDist=${join(electron, "dist")}`]);
 
 // Apple checks the DMG and the app in it; stapling attaches the approval.
-const dmg = join(desktop, "dist", `Clipr-${version}-arm64.dmg`);
+const dmg = join(desktop, "dist", `ReelGen-${version}-arm64.dmg`);
 run(["xcrun", "notarytool", "submit", dmg, "--keychain-profile", "clipr", "--wait"]);
 run(["xcrun", "stapler", "staple", dmg]); // fails if Apple rejected it

@@ -5,7 +5,7 @@ export default function SkillHeader() {
     <header className="k-legal-nav k-seo-nav" data-astro-cid-h55xz666="">
       <a href="/" className="k-logo" data-astro-cid-h55xz666="">
         <img src={m("/logo.webp")} alt="" width="30" height="30" data-astro-cid-h55xz666="" />
-        Clipr
+        ReelGen
       </a>
       <nav className="k-seo-links" aria-label="Main" data-astro-cid-h55xz666="">
         <a href="/#skills" data-astro-cid-h55xz666="">
@@ -19,7 +19,7 @@ export default function SkillHeader() {
         </a>
       </nav>
       <a className="k-btn dark sm" href="/#pricing" data-astro-cid-h55xz666="">
-        Get Clipr
+        Get ReelGen
       </a>
     </header>
   );

@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Clone your influencer · Clipr Docs",
-  "description": "Clone a creator's editing style with the Clipr MCP: give your AI app an Instagram or YouTube profile or a few reels, and every edit after that follows their style.",
+  "title": "Clone your influencer · ReelGen Docs",
+  "description": "Clone a creator's editing style with the ReelGen MCP: give your AI app an Instagram or YouTube profile or a few reels, and every edit after that follows their style.",
   "alternates": {
     "canonical": "/docs/clone/"
   },
   "openGraph": {
-    "title": "Clone your influencer · Clipr Docs",
-    "description": "Clone a creator's editing style with the Clipr MCP: give your AI app an Instagram or YouTube profile or a few reels, and every edit after that follows their style.",
+    "title": "Clone your influencer · ReelGen Docs",
+    "description": "Clone a creator's editing style with the ReelGen MCP: give your AI app an Instagram or YouTube profile or a few reels, and every edit after that follows their style.",
     "type": "website",
     "url": "/docs/clone/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Clone your influencer · Clipr Docs",
-    "description": "Clone a creator's editing style with the Clipr MCP: give your AI app an Instagram or YouTube profile or a few reels, and every edit after that follows their style.",
+    "title": "Clone your influencer · ReelGen Docs",
+    "description": "Clone a creator's editing style with the ReelGen MCP: give your AI app an Instagram or YouTube profile or a few reels, and every edit after that follows their style.",
     "images": [
       "/og.jpg"
     ]
@@ -142,7 +142,7 @@ export default function DocsClonePage() {
             Clone your influencer
           </h1>
           <p className="dcs-lead" data-astro-cid-tltnwg67="">
-            Give your AI app a creator's Instagram or YouTube profile, or a few reels you love. Clipr studies every cut, caption and shot, your AI app writes the style down, and every video you make after that follows it. It runs on your computer.
+            Give your AI app a creator's Instagram or YouTube profile, or a few reels you love. ReelGen studies every cut, caption and shot, your AI app writes the style down, and every video you make after that follows it. It runs on your computer.
           </p>
           <h2 data-astro-cid-tltnwg67="">
             How it works
@@ -154,7 +154,7 @@ export default function DocsClonePage() {
                   Ask your AI app to clone a creator
                 </h3>
                 <p>
-                  In any app with Clipr: Claude Code, Claude Desktop, Codex, OpenCode or Antigravity. Give an Instagram profile, a YouTube channel (
+                  In any app with ReelGen: Claude Code, Claude Desktop, Codex, OpenCode or Antigravity. Give an Instagram profile, a YouTube channel (
                   <code>
                     {"youtube.com/@creatorname"}
                   </code>
@@ -197,7 +197,7 @@ export default function DocsClonePage() {
                   Wait a few minutes
                 </h3>
                 <p>
-                  Clipr downloads the creator's latest reels (3 by default, up to 5) and studies each one: every cut to the frame, every caption measured, a frame from every shot. That takes about a minute per reel. Your AI app shows{" "}
+                  ReelGen downloads the creator's latest reels (3 by default, up to 5) and studies each one: every cut to the frame, every caption measured, a frame from every shot. That takes about a minute per reel. Your AI app shows{" "}
                   <em>
                     Still working
                   </em>
@@ -319,7 +319,7 @@ export default function DocsClonePage() {
                 <em>
                   use the default style
                 </em>
-                {" "}to go back to the normal Clipr look. The style you had before is never lost: it stays in the library.
+                {" "}to go back to the normal ReelGen look. The style you had before is never lost: it stays in the library.
               </p>
             </details>
             <details data-astro-cid-tltnwg67="">
@@ -327,7 +327,7 @@ export default function DocsClonePage() {
                 My AI app has no clone_creator tool
               </summary>
               <p data-astro-cid-tltnwg67="">
-                Cloning came in Clipr MCP 0.1.28, and saving many styles in 0.1.29. It updates itself after 30 minutes without use; to update now, run the installer again from{" "}
+                Cloning came in ReelGen MCP 0.1.28, and saving many styles in 0.1.29. It updates itself after 30 minutes without use; to update now, run the installer again from{" "}
                 <a href="/docs/">
                   the docs
                 </a>
@@ -337,8 +337,8 @@ export default function DocsClonePage() {
           </div>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

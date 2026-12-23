@@ -5,24 +5,24 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Remove Silence and Filler Words from Video with AI | Clipr",
+  "title": "Remove Silence and Filler Words from Video with AI | ReelGen",
   "description": "Remove silence, ums, filler words and retakes from your video automatically, then fine-tune every cut on a real timeline. Mac and Windows.",
   "alternates": {
     "canonical": "/remove-filler-words/"
   },
   "openGraph": {
-    "title": "Remove Silence and Filler Words from Video with AI | Clipr",
+    "title": "Remove Silence and Filler Words from Video with AI | ReelGen",
     "description": "Remove silence, ums, filler words and retakes from your video automatically, then fine-tune every cut on a real timeline. Mac and Windows.",
     "type": "website",
     "url": "/remove-filler-words/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Remove Silence and Filler Words from Video with AI | Clipr",
+    "title": "Remove Silence and Filler Words from Video with AI | ReelGen",
     "description": "Remove silence, ums, filler words and retakes from your video automatically, then fine-tune every cut on a real timeline. Mac and Windows.",
     "images": [
       "/og.jpg"
@@ -34,12 +34,12 @@ export default function RemoveFillerWordsPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I undo a cut?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut is a normal clip on the timeline. Drag it back or undo the step.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does Clipr work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}},{\"@type\":\"Question\",\"name\":\"What computer do I need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"macOS 12 or later, or Windows 10 or 11.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Remove silence and filler words\",\"item\":\"https://clipr.lol/remove-filler-words/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I undo a cut?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut is a normal clip on the timeline. Drag it back or undo the step.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does ReelGen work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}},{\"@type\":\"Question\",\"name\":\"What computer do I need?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"macOS 12 or later, or Windows 10 or 11.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Remove silence and filler words\",\"item\":\"https://reelgenai.com/remove-filler-words/\"}]}]}" }} />
       <SeoHeader />
       <main className="k-seo">
         <nav className="k-seo-crumbs" aria-label="Breadcrumb">
           <a href="/">
-            Clipr
+            ReelGen
           </a>
           <span aria-hidden="true">
             /
@@ -63,7 +63,7 @@ export default function RemoveFillerWordsPage() {
           </p>
           <div className="k-hero-cta">
             <a className="k-btn dark" href="/#pricing">
-              Get Clipr
+              Get ReelGen
             </a>
             <a className="k-btn light" href="/">
               See how it works
@@ -158,7 +158,7 @@ export default function RemoveFillerWordsPage() {
             Keeps the best take
           </h2>
           <p>
-            When you say a line twice, Clipr keeps the better take and drops the other, so you can film in one go without stopping.
+            When you say a line twice, ReelGen keeps the better take and drops the other, so you can film in one go without stopping.
           </p>
         </section>
         <section className="k-seo-block k-seo-text">
@@ -184,10 +184,10 @@ export default function RemoveFillerWordsPage() {
             </details>
             <details>
               <summary>
-                Which AI agents does Clipr work with?
+                Which AI agents does ReelGen work with?
               </summary>
               <p>
-                Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.
+                Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.
               </p>
             </details>
             <details>
@@ -210,7 +210,7 @@ export default function RemoveFillerWordsPage() {
         </section>
         <section className="k-seo-block" aria-labelledby="more">
           <h2 id="more">
-            More ways to use Clipr
+            More ways to use ReelGen
           </h2>
           <ul className="k-seo-more">
             <li>

@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Billboard skill · Clipr Docs",
-  "description": "Billboard in Clipr: One giant word behind you on every phrase, thin words sliding in. A real before and after, and the one line you type in your AI app.",
+  "title": "Billboard skill · ReelGen Docs",
+  "description": "Billboard in ReelGen: One giant word behind you on every phrase, thin words sliding in. A real before and after, and the one line you type in your AI app.",
   "alternates": {
     "canonical": "/docs/skills/billboard/"
   },
   "openGraph": {
-    "title": "Billboard skill · Clipr Docs",
-    "description": "Billboard in Clipr: One giant word behind you on every phrase, thin words sliding in. A real before and after, and the one line you type in your AI app.",
+    "title": "Billboard skill · ReelGen Docs",
+    "description": "Billboard in ReelGen: One giant word behind you on every phrase, thin words sliding in. A real before and after, and the one line you type in your AI app.",
     "type": "website",
     "url": "/docs/skills/billboard/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Billboard skill · Clipr Docs",
-    "description": "Billboard in Clipr: One giant word behind you on every phrase, thin words sliding in. A real before and after, and the one line you type in your AI app.",
+    "title": "Billboard skill · ReelGen Docs",
+    "description": "Billboard in ReelGen: One giant word behind you on every phrase, thin words sliding in. A real before and after, and the one line you type in your AI app.",
     "images": [
       "/og.jpg"
     ]
@@ -734,10 +734,10 @@ export default function DocsSkillsBillboardPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"/clipr-billboard ~/Desktop/take1.mov"}
+                        {"/reelgen-billboard ~/Desktop/take1.mov"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="/clipr-billboard ~/Desktop/take1.mov" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="/reelgen-billboard ~/Desktop/take1.mov" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -766,7 +766,7 @@ export default function DocsSkillsBillboardPage() {
                   Get the video
                 </h3>
                 <p data-astro-cid-6obdzn55="">
-                  The MP4 is saved in Movies/Clipr (Videos\Clipr on Windows). Want a change? Say it in plain words and it edits the same project.
+                  The MP4 is saved in Movies/ReelGen (Videos\ReelGen on Windows). Want a change? Say it in plain words and it edits the same project.
                 </p>
               </div>
             </li>
@@ -825,8 +825,8 @@ export default function DocsSkillsBillboardPage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

@@ -5,7 +5,7 @@ export default function DocsHeader() {
     <header className="k-legal-nav">
       <a href="/" className="k-logo">
         <img src={m("/logo.webp")} alt="" width="30" height="30" />
-        Clipr
+        ReelGen
       </a>
       <a className="k-btn dark sm" href="/download/">
         Install

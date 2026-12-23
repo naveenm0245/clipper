@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Spiral skill · Clipr Docs",
-  "description": "Spiral in Clipr: A glass ribbon wraps behind you, frosted cards sit behind your head. A real before and after, and the one line you type in your AI app.",
+  "title": "Spiral skill · ReelGen Docs",
+  "description": "Spiral in ReelGen: A glass ribbon wraps behind you, frosted cards sit behind your head. A real before and after, and the one line you type in your AI app.",
   "alternates": {
     "canonical": "/docs/skills/spiral/"
   },
   "openGraph": {
-    "title": "Spiral skill · Clipr Docs",
-    "description": "Spiral in Clipr: A glass ribbon wraps behind you, frosted cards sit behind your head. A real before and after, and the one line you type in your AI app.",
+    "title": "Spiral skill · ReelGen Docs",
+    "description": "Spiral in ReelGen: A glass ribbon wraps behind you, frosted cards sit behind your head. A real before and after, and the one line you type in your AI app.",
     "type": "website",
     "url": "/docs/skills/spiral/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Spiral skill · Clipr Docs",
-    "description": "Spiral in Clipr: A glass ribbon wraps behind you, frosted cards sit behind your head. A real before and after, and the one line you type in your AI app.",
+    "title": "Spiral skill · ReelGen Docs",
+    "description": "Spiral in ReelGen: A glass ribbon wraps behind you, frosted cards sit behind your head. A real before and after, and the one line you type in your AI app.",
     "images": [
       "/og.jpg"
     ]
@@ -362,10 +362,10 @@ export default function DocsSkillsSpiralPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"/clipr-spiral ~/Desktop/take1.mov"}
+                        {"/reelgen-spiral ~/Desktop/take1.mov"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="/clipr-spiral ~/Desktop/take1.mov" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="/reelgen-spiral ~/Desktop/take1.mov" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -394,7 +394,7 @@ export default function DocsSkillsSpiralPage() {
                   Get the video
                 </h3>
                 <p data-astro-cid-6obdzn55="">
-                  The MP4 is saved in Movies/Clipr (Videos\Clipr on Windows). Want a change? Say it in plain words and it edits the same project.
+                  The MP4 is saved in Movies/ReelGen (Videos\ReelGen on Windows). Want a change? Say it in plain words and it edits the same project.
                 </p>
               </div>
             </li>
@@ -407,7 +407,7 @@ export default function DocsSkillsSpiralPage() {
               <strong data-astro-cid-6obdzn55="">
                 A glass ribbon behind you.
               </strong>
-              {" "}Clipr cuts you out of every frame, so a glass spiral ribbon wraps behind you while you stay in front.
+              {" "}ReelGen cuts you out of every frame, so a glass spiral ribbon wraps behind you while you stay in front.
             </li>
             <li data-astro-cid-6obdzn55="">
               <strong data-astro-cid-6obdzn55="">
@@ -453,8 +453,8 @@ export default function DocsSkillsSpiralPage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

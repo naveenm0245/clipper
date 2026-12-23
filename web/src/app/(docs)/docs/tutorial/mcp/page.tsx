@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Tutorial 2: Clipr in your AI app (MCP) · Clipr Docs",
-  "description": "Use Clipr from Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, step by step with screenshots: install the MCP, approve it, check it is connected, ask for a Layercut short and get the finished video.",
+  "title": "Tutorial 2: ReelGen in your AI app (MCP) · ReelGen Docs",
+  "description": "Use ReelGen from Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, step by step with screenshots: install the MCP, approve it, check it is connected, ask for a Layercut short and get the finished video.",
   "alternates": {
     "canonical": "/docs/tutorial/mcp/"
   },
   "openGraph": {
-    "title": "Tutorial 2: Clipr in your AI app (MCP) · Clipr Docs",
-    "description": "Use Clipr from Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, step by step with screenshots: install the MCP, approve it, check it is connected, ask for a Layercut short and get the finished video.",
+    "title": "Tutorial 2: ReelGen in your AI app (MCP) · ReelGen Docs",
+    "description": "Use ReelGen from Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, step by step with screenshots: install the MCP, approve it, check it is connected, ask for a Layercut short and get the finished video.",
     "type": "website",
     "url": "/docs/tutorial/mcp/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Tutorial 2: Clipr in your AI app (MCP) · Clipr Docs",
-    "description": "Use Clipr from Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, step by step with screenshots: install the MCP, approve it, check it is connected, ask for a Layercut short and get the finished video.",
+    "title": "Tutorial 2: ReelGen in your AI app (MCP) · ReelGen Docs",
+    "description": "Use ReelGen from Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, step by step with screenshots: install the MCP, approve it, check it is connected, ask for a Layercut short and get the finished video.",
     "images": [
       "/og.jpg"
     ]
@@ -139,17 +139,17 @@ export default function DocsTutorialMcpPage() {
             {" "}/ Tutorial / The MCP
           </p>
           <h1 data-astro-cid-gbsbrqnd="">
-            Tutorial 2: Clipr in your AI app
+            Tutorial 2: ReelGen in your AI app
           </h1>
           <p className="dcs-next" data-astro-cid-gbsbrqnd="">
             Part 1:{" "}
             <a href="/docs/tutorial/editor/" data-astro-cid-gbsbrqnd="">
-              the Clipr editor
+              the ReelGen editor
             </a>
             .
           </p>
           <p className="dcs-lead" data-astro-cid-gbsbrqnd="">
-            The Clipr MCP gives your AI app video editing tools. You chat, it edits: no editor window, no timeline to learn. This walks through a real run, from install to the finished short.
+            The ReelGen MCP gives your AI app video editing tools. You chat, it edits: no editor window, no timeline to learn. This walks through a real run, from install to the finished short.
           </p>
           <h2 data-astro-cid-gbsbrqnd="">
             Set it up once
@@ -161,7 +161,7 @@ export default function DocsTutorialMcpPage() {
                   Run the installer
                 </h3>
                 <p>
-                  Paste the line into your AI agent (Claude Code, Codex, OpenCode or Antigravity) and it installs Clipr for you, or run it yourself in Terminal (Mac) or PowerShell (Windows). It takes a minute and needs no admin rights.
+                  Paste the line into your AI agent (Claude Code, Codex, OpenCode or Antigravity) and it installs ReelGen for you, or run it yourself in Terminal (Mac) or PowerShell (Windows). It takes a minute and needs no admin rights.
                 </p>
                 <div className="dc-code">
                   <p className="dc-where">
@@ -170,10 +170,10 @@ export default function DocsTutorialMcpPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"Read https://clipr.lol/mcp to install Clipr MCP"}
+                        {"Read https://reelgenai.com/mcp to install ReelGen MCP"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="Read https://clipr.lol/mcp to install Clipr MCP" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="Read https://reelgenai.com/mcp to install ReelGen MCP" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -186,15 +186,15 @@ export default function DocsTutorialMcpPage() {
                   Approve it in your browser
                 </h3>
                 <p>
-                  The installer opens this page on clipr.lol. Log in with the Google account you bought Clipr with and click{" "}
+                  The installer opens this page on reelgenai.com. Log in with the Google account you bought ReelGen with and click{" "}
                   <strong>
                     Approve install
                   </strong>
-                  . The installer carries on by itself: it downloads Clipr MCP and adds it to every AI app on your computer.
+                  . The installer carries on by itself: it downloads ReelGen MCP and adds it to every AI app on your computer.
                 </p>
                 <figure className="dcs-shot">
                   <a href={m("/docs-tutorial/mcp-approve.webp")} target="_blank" rel="noopener">
-                    <img src={m("/docs-tutorial/mcp-approve.webp")} alt="The Approve this install page on clipr.lol, with a Log in button" width="1600" height="800" loading="lazy" decoding="async" />
+                    <img src={m("/docs-tutorial/mcp-approve.webp")} alt="The Approve this install page on reelgenai.com, with a Log in button" width="1600" height="800" loading="lazy" decoding="async" />
                   </a>
                 </figure>
               </div>
@@ -209,7 +209,7 @@ export default function DocsTutorialMcpPage() {
                   <strong>
                     Status: ✔ Connected
                   </strong>
-                  {" "}means your AI app can use Clipr. Other apps have their own check: see{" "}
+                  {" "}means your AI app can use ReelGen. Other apps have their own check: see{" "}
                   <a href="/docs/">
                     your app's page
                   </a>
@@ -222,17 +222,17 @@ export default function DocsTutorialMcpPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"claude mcp get clipr"}
+                        {"claude mcp get reelgen"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="claude mcp get clipr" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="claude mcp get reelgen" aria-label="Copy">
                       Copy
                     </button>
                   </div>
                 </div>
                 <figure className="dcs-shot">
                   <a href={m("/docs-tutorial/mcp-connected.webp")} target="_blank" rel="noopener">
-                    <img src={m("/docs-tutorial/mcp-connected.webp")} alt="claude mcp get clipr showing Status: Connected" width="1600" height="434" loading="lazy" decoding="async" />
+                    <img src={m("/docs-tutorial/mcp-connected.webp")} alt="claude mcp get reelgen showing Status: Connected" width="1600" height="434" loading="lazy" decoding="async" />
                   </a>
                 </figure>
               </div>
@@ -250,7 +250,7 @@ export default function DocsTutorialMcpPage() {
                 <p>
                   Open a new chat (apps load new tools only at the start of one) and ask in plain words, with the path to your video. Use a skill command such as{" "}
                   <code>
-                    {"/clipr-layercut"}
+                    {"/reelgen-layercut"}
                   </code>
                   , or name the style in your sentence. Say whether to cut the pauses first; if you don't, it asks you once.
                 </p>
@@ -261,10 +261,10 @@ export default function DocsTutorialMcpPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"/clipr-layercut ~/Desktop/podcast.mp4 cut the pauses first"}
+                        {"/reelgen-layercut ~/Desktop/podcast.mp4 cut the pauses first"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="/clipr-layercut ~/Desktop/podcast.mp4 cut the pauses first" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="/reelgen-layercut ~/Desktop/podcast.mp4 cut the pauses first" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -277,7 +277,7 @@ export default function DocsTutorialMcpPage() {
                   Let it work
                 </h3>
                 <p>
-                  Your AI app calls the Clipr tools one after another: it makes a project, imports your clip, reads your words, cuts the pauses, builds the motion graphics, then looks at stills of the result to check its own work. You see each step as it happens. Nothing opens on screen and your footage stays on your computer.
+                  Your AI app calls the ReelGen tools one after another: it makes a project, imports your clip, reads your words, cuts the pauses, builds the motion graphics, then looks at stills of the result to check its own work. You see each step as it happens. Nothing opens on screen and your footage stays on your computer.
                 </p>
               </div>
             </li>
@@ -289,15 +289,15 @@ export default function DocsTutorialMcpPage() {
                 <p>
                   When it is done it exports the MP4 and tells you where it is:{" "}
                   <strong>
-                    Movies/Clipr
+                    Movies/ReelGen
                   </strong>
                   {" "}on Mac,{" "}
                   <strong>
-                    Videos\Clipr
+                    Videos\ReelGen
                   </strong>
                   {" "}on Windows. This run saved{" "}
                   <code>
-                    {"Movies/Clipr/founder-advice-layercut.mp4"}
+                    {"Movies/ReelGen/founder-advice-layercut.mp4"}
                   </code>
                   : 1080×1920, 7.7 seconds, with sound effects and music under the voice. Play it below.
                 </p>
@@ -351,7 +351,7 @@ export default function DocsTutorialMcpPage() {
                   Change anything by asking
                 </h3>
                 <p>
-                  Keep talking in the same chat. Clipr remembers the project, so small changes take seconds.
+                  Keep talking in the same chat. ReelGen remembers the project, so small changes take seconds.
                 </p>
                 <div className="dc-code">
                   <p className="dc-where">
@@ -421,8 +421,8 @@ export default function DocsTutorialMcpPage() {
           </ol>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

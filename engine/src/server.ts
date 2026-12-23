@@ -999,7 +999,7 @@ server.registerTool(
   }),
 );
 
-// The same recipes as prompts: Claude Desktop lists them under + as "Clipr: <style>".
+// The same recipes as prompts: Claude Desktop lists them under + as "ReelGen: <style>".
 for (const s of listStyles()) {
   const name = s.id.replace(/(^|-)(\w)/g, (_m, d, c) => (d ? " " : "") + c.toUpperCase());
   server.registerPrompt(
@@ -1011,7 +1011,7 @@ for (const s of listStyles()) {
           role: "user",
           content: {
             type: "text",
-            text: `Make me a ${name} video with Clipr. Follow this recipe. ${s.id === "vox-collage" ? "Ask me for the topic or script first." : "Let me pick the clip with choose_file unless I give you a path."}\n\n${styleGuide(s.id)}`,
+            text: `Make me a ${name} video with ReelGen. Follow this recipe. ${s.id === "vox-collage" ? "Ask me for the topic or script first." : "Let me pick the clip with choose_file unless I give you a path."}\n\n${styleGuide(s.id)}`,
           },
         },
       ],

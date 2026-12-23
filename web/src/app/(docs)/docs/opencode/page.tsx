@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Add Clipr to OpenCode · Clipr Docs",
-  "description": "How to add the Clipr MCP to OpenCode on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
+  "title": "Add ReelGen to OpenCode · ReelGen Docs",
+  "description": "How to add the ReelGen MCP to OpenCode on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
   "alternates": {
     "canonical": "/docs/opencode/"
   },
   "openGraph": {
-    "title": "Add Clipr to OpenCode · Clipr Docs",
-    "description": "How to add the Clipr MCP to OpenCode on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
+    "title": "Add ReelGen to OpenCode · ReelGen Docs",
+    "description": "How to add the ReelGen MCP to OpenCode on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
     "type": "website",
     "url": "/docs/opencode/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Add Clipr to OpenCode · Clipr Docs",
-    "description": "How to add the Clipr MCP to OpenCode on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
+    "title": "Add ReelGen to OpenCode · ReelGen Docs",
+    "description": "How to add the ReelGen MCP to OpenCode on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
     "images": [
       "/og.jpg"
     ]
@@ -149,7 +149,7 @@ export default function DocsOpencodePage() {
           <h1 className="dcs-title" data-astro-cid-fxxejl6o="">
             <img src={m("/docs-logos/opencode.png")} alt="" width="52" height="52" data-astro-cid-fxxejl6o="" />
             <span data-astro-cid-fxxejl6o="">
-              Add Clipr to OpenCode
+              Add ReelGen to OpenCode
             </span>
           </h1>
           <p className="dcs-lead" data-astro-cid-fxxejl6o="">
@@ -166,12 +166,12 @@ export default function DocsOpencodePage() {
             <li className="dcs-step" data-astro-cid-fxxejl6o="">
               <div className="dcs-step-body" data-astro-cid-fxxejl6o="">
                 <h3 data-astro-cid-fxxejl6o="">
-                  Run the Clipr MCP installer
+                  Run the ReelGen MCP installer
                 </h3>
                 <p data-astro-cid-fxxejl6o="">
-                  It installs the Clipr MCP and adds it to OpenCode and every other AI app on your computer, with the settings below already done. Approve the install in the browser with the Google account you bought Clipr with. Or paste{" "}
+                  It installs the ReelGen MCP and adds it to OpenCode and every other AI app on your computer, with the settings below already done. Approve the install in the browser with the Google account you bought ReelGen with. Or paste{" "}
                   <code data-astro-cid-fxxejl6o="">
-                    {"Read https://clipr.lol/mcp to install Clipr MCP"}
+                    {"Read https://reelgenai.com/mcp to install ReelGen MCP"}
                   </code>
                   {" "}into your AI agent and it runs this for you.
                 </p>
@@ -182,10 +182,10 @@ export default function DocsOpencodePage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"curl -fsSL https://clipr.lol/install-mcp.sh | bash"}
+                        {"curl -fsSL https://reelgenai.com/install-mcp.sh | bash"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="curl -fsSL https://clipr.lol/install-mcp.sh | bash" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="curl -fsSL https://reelgenai.com/install-mcp.sh | bash" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -197,10 +197,10 @@ export default function DocsOpencodePage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"irm https://clipr.lol/install-mcp.ps1 | iex"}
+                        {"irm https://reelgenai.com/install-mcp.ps1 | iex"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="irm https://clipr.lol/install-mcp.ps1 | iex" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="irm https://reelgenai.com/install-mcp.ps1 | iex" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -212,18 +212,18 @@ export default function DocsOpencodePage() {
             Add it by hand
           </h2>
           <p className="dcs-lead" data-astro-cid-fxxejl6o="">
-            Only if you installed Clipr MCP but OpenCode doesn't show it, or you prefer to set it up yourself.
+            Only if you installed ReelGen MCP but OpenCode doesn't show it, or you prefer to set it up yourself.
           </p>
           <ol className="dcs-steps">
             <li className="dcs-step">
               <div className="dcs-step-body">
                 <h3>
-                  Add Clipr to opencode.json
+                  Add ReelGen to opencode.json
                 </h3>
                 <p>
                   Add{" "}
                   <code>
-                    {"clipr"}
+                    {"reelgen"}
                   </code>
                   {" "}inside{" "}
                   <code>
@@ -235,7 +235,7 @@ export default function DocsOpencodePage() {
                   </code>
                   {" "}with your user name on this computer (on Windows, your folder in C:\Users). To print the exact path, run{" "}
                   <code>
-                    {"echo \"$HOME/Library/Application Support/Clipr MCP/mcp/clipr-mcp\""}
+                    {"echo \"$HOME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp\""}
                   </code>
                   {" "}in Terminal on Mac.
                 </p>
@@ -246,10 +246,10 @@ export default function DocsOpencodePage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"{\n  \"mcp\": {\n    \"clipr\": {\n      \"type\": \"local\",\n      \"command\": [\"/Users/YOUR-NAME/Library/Application Support/Clipr MCP/mcp/clipr-mcp\"],\n      \"enabled\": true\n    }\n  }\n}"}
+                        {"{\n  \"mcp\": {\n    \"reelgen\": {\n      \"type\": \"local\",\n      \"command\": [\"/Users/YOUR-NAME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp\"],\n      \"enabled\": true\n    }\n  }\n}"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy={"{\n  \"mcp\": {\n    \"clipr\": {\n      \"type\": \"local\",\n      \"command\": [\"/Users/YOUR-NAME/Library/Application Support/Clipr MCP/mcp/clipr-mcp\"],\n      \"enabled\": true\n    }\n  }\n}"} aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy={"{\n  \"mcp\": {\n    \"reelgen\": {\n      \"type\": \"local\",\n      \"command\": [\"/Users/YOUR-NAME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp\"],\n      \"enabled\": true\n    }\n  }\n}"} aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -261,10 +261,10 @@ export default function DocsOpencodePage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"{\n  \"mcp\": {\n    \"clipr\": {\n      \"type\": \"local\",\n      \"command\": [\"C:\\\\Users\\\\YOUR-NAME\\\\AppData\\\\Roaming\\\\Clipr MCP\\\\mcp\\\\clipr-mcp.cmd\"],\n      \"enabled\": true\n    }\n  }\n}"}
+                        {"{\n  \"mcp\": {\n    \"reelgen\": {\n      \"type\": \"local\",\n      \"command\": [\"C:\\\\Users\\\\YOUR-NAME\\\\AppData\\\\Roaming\\\\ReelGen MCP\\\\mcp\\\\reelgen-mcp.cmd\"],\n      \"enabled\": true\n    }\n  }\n}"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy={"{\n  \"mcp\": {\n    \"clipr\": {\n      \"type\": \"local\",\n      \"command\": [\"C:\\\\Users\\\\YOUR-NAME\\\\AppData\\\\Roaming\\\\Clipr MCP\\\\mcp\\\\clipr-mcp.cmd\"],\n      \"enabled\": true\n    }\n  }\n}"} aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy={"{\n  \"mcp\": {\n    \"reelgen\": {\n      \"type\": \"local\",\n      \"command\": [\"C:\\\\Users\\\\YOUR-NAME\\\\AppData\\\\Roaming\\\\ReelGen MCP\\\\mcp\\\\reelgen-mcp.cmd\"],\n      \"enabled\": true\n    }\n  }\n}"} aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -284,7 +284,7 @@ export default function DocsOpencodePage() {
                 <p>
                   The{" "}
                   <code>
-                    {"clipr"}
+                    {"reelgen"}
                   </code>
                   {" "}server should be in the list.
                 </p>
@@ -316,7 +316,7 @@ export default function DocsOpencodePage() {
                   Pick a model that can see pictures
                 </h3>
                 <p>
-                  Clipr shows the agent stills of the edit so it can check its work. Choose a model that reads images (Claude, GPT or Gemini, for example) with{" "}
+                  ReelGen shows the agent stills of the edit so it can check its work. Choose a model that reads images (Claude, GPT or Gemini, for example) with{" "}
                   <code>
                     {"/models"}
                   </code>
@@ -372,7 +372,7 @@ export default function DocsOpencodePage() {
             </details>
             <details data-astro-cid-fxxejl6o="">
               <summary data-astro-cid-fxxejl6o="">
-                Clipr is not in opencode mcp list
+                ReelGen is not in opencode mcp list
               </summary>
               <p data-astro-cid-fxxejl6o="">
                 Check{" "}
@@ -400,8 +400,8 @@ export default function DocsOpencodePage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

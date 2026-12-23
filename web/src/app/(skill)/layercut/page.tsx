@@ -5,24 +5,24 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Layercut: Motion-Graphics Reels from One Raw Clip | Clipr",
+  "title": "Layercut: Motion-Graphics Reels from One Raw Clip | ReelGen",
   "description": "Layercut turns a raw talking-head clip into a layered motion-graphics reel: a word behind your head, plates, charts and scenes. One line in Claude Code or Claude Desktop.",
   "alternates": {
     "canonical": "/layercut/"
   },
   "openGraph": {
-    "title": "Layercut: Motion-Graphics Reels from One Raw Clip | Clipr",
+    "title": "Layercut: Motion-Graphics Reels from One Raw Clip | ReelGen",
     "description": "Layercut turns a raw talking-head clip into a layered motion-graphics reel: a word behind your head, plates, charts and scenes. One line in Claude Code or Claude Desktop.",
     "type": "website",
     "url": "/layercut/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Layercut: Motion-Graphics Reels from One Raw Clip | Clipr",
+    "title": "Layercut: Motion-Graphics Reels from One Raw Clip | ReelGen",
     "description": "Layercut turns a raw talking-head clip into a layered motion-graphics reel: a word behind your head, plates, charts and scenes. One line in Claude Code or Claude Desktop.",
     "images": [
       "/og.jpg"
@@ -34,14 +34,14 @@ export default function LayercutPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What do I type?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The skill and your clip: /clipr-layercut ~/Desktop/take1.mov. Or ask in plain words, like \\\"make a Layercut reel from my latest video\\\". Add anything you want: the words to show, a colour, no music.\"}},{\"@type\":\"Question\",\"name\":\"How long is a Layercut reel?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually 15 to 30 seconds. The reel is as long as your clip after the pauses and retakes are cut. For a long clip, say which part to use.\"}},{\"@type\":\"Question\",\"name\":\"How long does it take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A few minutes for a short reel. The render runs on your computer, and your AI tells you what it is doing at each step.\"}},{\"@type\":\"Question\",\"name\":\"Does the word behind my head work on Windows?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The cut-out that puts words and graphics behind you needs a Mac for now. On Windows, Layercut still makes the reel, with the cuts, captions, plates, scenes, camera moves and sound, but the graphics sit in front instead of behind you.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the result?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ask in plain words: a different word behind your head, gold instead of silver, fewer graphics, no music. Your AI edits the same project and exports again.\"}},{\"@type\":\"Question\",\"name\":\"Which AI apps does it work in?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code and Claude Desktop, on Mac and Windows. Clipr does not sell AI credits: the editing runs on your own plan.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my video?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, the cut-out, the render and the export all stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Layercut\",\"item\":\"https://clipr.lol/layercut/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What do I type?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The skill and your clip: /reelgen-layercut ~/Desktop/take1.mov. Or ask in plain words, like \\\"make a Layercut reel from my latest video\\\". Add anything you want: the words to show, a colour, no music.\"}},{\"@type\":\"Question\",\"name\":\"How long is a Layercut reel?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually 15 to 30 seconds. The reel is as long as your clip after the pauses and retakes are cut. For a long clip, say which part to use.\"}},{\"@type\":\"Question\",\"name\":\"How long does it take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A few minutes for a short reel. The render runs on your computer, and your AI tells you what it is doing at each step.\"}},{\"@type\":\"Question\",\"name\":\"Does the word behind my head work on Windows?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The cut-out that puts words and graphics behind you needs a Mac for now. On Windows, Layercut still makes the reel, with the cuts, captions, plates, scenes, camera moves and sound, but the graphics sit in front instead of behind you.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the result?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ask in plain words: a different word behind your head, gold instead of silver, fewer graphics, no music. Your AI edits the same project and exports again.\"}},{\"@type\":\"Question\",\"name\":\"Which AI apps does it work in?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code and Claude Desktop, on Mac and Windows. ReelGen does not sell AI credits: the editing runs on your own plan.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my video?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, the cut-out, the render and the export all stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Layercut\",\"item\":\"https://reelgenai.com/layercut/\"}]}]}" }} />
       <SkillHeader />
       <main data-astro-cid-h55xz666="">
         <section className="k-wrap lc-hero" data-astro-cid-h55xz666="">
           <div className="lc-hero-text" data-astro-cid-h55xz666="">
             <nav className="k-seo-crumbs" aria-label="Breadcrumb" data-astro-cid-h55xz666="">
               <a href="/" data-astro-cid-h55xz666="">
-                Clipr
+                ReelGen
               </a>
               <span aria-hidden="true" data-astro-cid-h55xz666="">
                 /
@@ -71,12 +71,12 @@ export default function LayercutPage() {
             <p className="lc-intro" data-astro-cid-h55xz666="">
               A word behind your head, plates on the words you say, charts in the room behind you and scenes between your lines. Paste your raw clip into Claude Code or Claude Desktop, type one line, and Layercut makes the whole reel on your computer.
             </p>
-            <button type="button" className="lc-cmd" data-copy="/clipr-layercut ~/Desktop/take1.mov" aria-label="Copy the Layercut command" data-astro-cid-h55xz666="">
+            <button type="button" className="lc-cmd" data-copy="/reelgen-layercut ~/Desktop/take1.mov" aria-label="Copy the Layercut command" data-astro-cid-h55xz666="">
               <span className="lc-cmd-caret" aria-hidden="true" data-astro-cid-h55xz666="">
                 {">"}
               </span>
               <code data-astro-cid-h55xz666="">
-                {"/clipr-layercut ~/Desktop/take1.mov"}
+                {"/reelgen-layercut ~/Desktop/take1.mov"}
               </code>
               <span className="lc-cmd-copy" data-copy-label="" data-astro-cid-h55xz666="">
                 Copy
@@ -84,7 +84,7 @@ export default function LayercutPage() {
             </button>
             <div className="k-hero-cta lc-cta" data-astro-cid-h55xz666="">
               <a className="k-btn dark" href="/#pricing" data-astro-cid-h55xz666="">
-                Get Clipr →
+                Get ReelGen →
               </a>
               <a className="k-btn light" href="#before-after" data-astro-cid-h55xz666="">
                 See real reels
@@ -397,7 +397,7 @@ export default function LayercutPage() {
                 A word behind your head
               </h3>
               <p data-astro-cid-h55xz666="">
-                Clipr cuts you out of the frame, so a big word sits between you and the wall. A new word on every thought, picked from what you say.
+                ReelGen cuts you out of the frame, so a big word sits between you and the wall. A new word on every thought, picked from what you say.
               </p>
             </article>
             <article className="lc-feat" data-astro-cid-h55xz666="">
@@ -508,7 +508,7 @@ export default function LayercutPage() {
                   It cuts you out
                 </h3>
                 <p data-astro-cid-h55xz666="">
-                  Clipr separates you from the background on your computer, so graphics can go behind you.
+                  ReelGen separates you from the background on your computer, so graphics can go behind you.
                 </p>
               </div>
             </li>
@@ -653,13 +653,13 @@ export default function LayercutPage() {
               Layercut questions.
             </h2>
             <p data-astro-cid-h55xz666="">
-              More about Clipr on the{" "}
+              More about ReelGen on the{" "}
               <a href="/#faq" data-astro-cid-h55xz666="">
                 main FAQ
               </a>
               , or email{" "}
-              <a href="mailto:contact@clipr.lol" data-astro-cid-h55xz666="">
-                contact@clipr.lol
+              <a href="mailto:contact@reelgenai.com" data-astro-cid-h55xz666="">
+                contact@reelgenai.com
               </a>
               .
             </p>
@@ -670,7 +670,7 @@ export default function LayercutPage() {
                 What do I type?
               </summary>
               <p data-astro-cid-h55xz666="">
-                The skill and your clip: /clipr-layercut ~/Desktop/take1.mov. Or ask in plain words, like "make a Layercut reel from my latest video". Add anything you want: the words to show, a colour, no music.
+                The skill and your clip: /reelgen-layercut ~/Desktop/take1.mov. Or ask in plain words, like "make a Layercut reel from my latest video". Add anything you want: the words to show, a colour, no music.
               </p>
             </details>
             <details data-astro-cid-h55xz666="">
@@ -710,7 +710,7 @@ export default function LayercutPage() {
                 Which AI apps does it work in?
               </summary>
               <p data-astro-cid-h55xz666="">
-                Claude Code and Claude Desktop, on Mac and Windows. Clipr does not sell AI credits: the editing runs on your own plan.
+                Claude Code and Claude Desktop, on Mac and Windows. ReelGen does not sell AI credits: the editing runs on your own plan.
               </p>
             </details>
             <details data-astro-cid-h55xz666="">
@@ -738,7 +738,7 @@ export default function LayercutPage() {
             </div>
             <div className="k-head-side" data-astro-cid-h55xz666="">
               <p data-astro-cid-h55xz666="">
-                Every skill comes with Clipr. Pick the one that fits the video you are making today.
+                Every skill comes with ReelGen. Pick the one that fits the video you are making today.
               </p>
             </div>
           </div>
@@ -865,7 +865,7 @@ export default function LayercutPage() {
             Layercut reel.
           </h2>
           <p className="k-final-sub" data-astro-cid-h55xz666="">
-            Layercut comes with Clipr, together with Spiral, Eclipse, Aurora, Explainer, Retro, Billboard, Wine and Vox Collage. One payment for Lifetime, or monthly and yearly plans.
+            Layercut comes with ReelGen, together with Spiral, Eclipse, Aurora, Explainer, Retro, Billboard, Wine and Vox Collage. One payment for Lifetime, or monthly and yearly plans.
           </p>
           <div className="k-hero-cta" data-astro-cid-h55xz666="">
             <a className="k-btn dark" href="/#pricing" data-astro-cid-h55xz666="">

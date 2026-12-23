@@ -14,7 +14,7 @@ export default function Mcp() {
           Raw clip in. Finished short out. Inside Claude or ChatGPT.
         </h2>
         <p data-astro-cid-efo7lns7="">
-          Install the Clipr MCP once: no desktop app, nothing to open. Then give Claude or Codex (ChatGPT) your raw clip and pick a skill: Clipr cuts the dead air, builds the motion graphics, adds the sound effects and sets the type, all on your computer. It starts by itself in the background when your AI needs it.
+          Install the ReelGen MCP once: no desktop app, nothing to open. Then give Claude or Codex (ChatGPT) your raw clip and pick a skill: ReelGen cuts the dead air, builds the motion graphics, adds the sound effects and sets the type, all on your computer. It starts by itself in the background when your AI needs it.
         </p>
       </div>
       <ol className="mc" data-astro-cid-efo7lns7="">
@@ -24,16 +24,16 @@ export default function Mcp() {
           </span>
           <div className="mc-body" data-astro-cid-efo7lns7="">
             <h3 data-astro-cid-efo7lns7="">
-              Install the Clipr MCP
+              Install the ReelGen MCP
             </h3>
             <p data-astro-cid-efo7lns7="">
               After you buy, paste this into Claude Code or Codex. It runs the installer for you; approve it in the browser with the account you bought with.
             </p>
             <div className="mc-code" data-astro-cid-efo7lns7="">
               <code data-astro-cid-efo7lns7="">
-                Read https://clipr.lol/mcp to install Clipr MCP
+                Read https://reelgenai.com/mcp to install ReelGen MCP
               </code>
-              <button type="button" className="mc-copy" data-copy="Read https://clipr.lol/mcp to install Clipr MCP" aria-label="Copy the line to paste into Claude Code or Codex" data-astro-cid-efo7lns7="">
+              <button type="button" className="mc-copy" data-copy="Read https://reelgenai.com/mcp to install ReelGen MCP" aria-label="Copy the line to paste into Claude Code or Codex" data-astro-cid-efo7lns7="">
                 Copy
               </button>
             </div>
@@ -53,17 +53,17 @@ export default function Mcp() {
             </p>
             <div className="mc-code" data-os-only="mac" data-astro-cid-efo7lns7="">
               <code data-astro-cid-efo7lns7="">
-                curl -fsSL https://clipr.lol/install-mcp.sh | bash
+                curl -fsSL https://reelgenai.com/install-mcp.sh | bash
               </code>
-              <button type="button" className="mc-copy" data-copy="curl -fsSL https://clipr.lol/install-mcp.sh | bash" aria-label="Copy the Mac install command" data-astro-cid-efo7lns7="">
+              <button type="button" className="mc-copy" data-copy="curl -fsSL https://reelgenai.com/install-mcp.sh | bash" aria-label="Copy the Mac install command" data-astro-cid-efo7lns7="">
                 Copy
               </button>
             </div>
             <div className="mc-code" data-os-only="win" hidden data-astro-cid-efo7lns7="">
               <code data-astro-cid-efo7lns7="">
-                irm https://clipr.lol/install-mcp.ps1 | iex
+                irm https://reelgenai.com/install-mcp.ps1 | iex
               </code>
-              <button type="button" className="mc-copy" data-copy="irm https://clipr.lol/install-mcp.ps1 | iex" aria-label="Copy the Windows install command" data-astro-cid-efo7lns7="">
+              <button type="button" className="mc-copy" data-copy="irm https://reelgenai.com/install-mcp.ps1 | iex" aria-label="Copy the Windows install command" data-astro-cid-efo7lns7="">
                 Copy
               </button>
             </div>
@@ -78,9 +78,9 @@ export default function Mcp() {
               It connects itself
             </h3>
             <p data-astro-cid-efo7lns7="">
-              The installer adds Clipr to Claude Code, Claude Desktop, Codex, OpenCode and Antigravity on your computer. Start a new chat in Claude Code or Codex, or quit and reopen Claude Desktop. In Claude Code, type{" "}
+              The installer adds ReelGen to Claude Code, Claude Desktop, Codex, OpenCode and Antigravity on your computer. Start a new chat in Claude Code or Codex, or quit and reopen Claude Desktop. In Claude Code, type{" "}
               <code className="mc-inline" data-astro-cid-efo7lns7="">
-                /clipr
+                /reelgen
               </code>
               {" "}to see every skill.
             </p>
@@ -91,7 +91,7 @@ export default function Mcp() {
               <p data-astro-cid-efo7lns7="">
                 Every app, step by step:{" "}
                 <a href="/docs/" data-astro-cid-efo7lns7="">
-                  Clipr docs
+                  ReelGen docs
                 </a>
                 .
               </p>
@@ -103,17 +103,17 @@ export default function Mcp() {
               </p>
               <div className="mc-code" data-os-only="mac" data-astro-cid-efo7lns7="">
                 <code data-astro-cid-efo7lns7="">
-                  claude mcp add clipr -s user -- "$HOME/Library/Application Support/Clipr MCP/mcp/clipr-mcp"
+                  claude mcp add reelgen -s user -- "$HOME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp"
                 </code>
-                <button type="button" className="mc-copy" data-copy={"claude mcp add clipr -s user -- \"$HOME/Library/Application Support/Clipr MCP/mcp/clipr-mcp\""} aria-label="Copy the Claude Code command for Mac" data-astro-cid-efo7lns7="">
+                <button type="button" className="mc-copy" data-copy={"claude mcp add reelgen -s user -- \"$HOME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp\""} aria-label="Copy the Claude Code command for Mac" data-astro-cid-efo7lns7="">
                   Copy
                 </button>
               </div>
               <div className="mc-code" data-os-only="win" hidden data-astro-cid-efo7lns7="">
                 <code data-astro-cid-efo7lns7="">
-                  claude mcp add clipr -s user -- "$env:APPDATA\Clipr MCP\mcp\clipr-mcp.cmd"
+                  claude mcp add reelgen -s user -- "$env:APPDATA\ReelGen MCP\mcp\reelgen-mcp.cmd"
                 </code>
-                <button type="button" className="mc-copy" data-copy={"claude mcp add clipr -s user -- \"$env:APPDATA\\Clipr MCP\\mcp\\clipr-mcp.cmd\""} aria-label="Copy the Claude Code command for Windows" data-astro-cid-efo7lns7="">
+                <button type="button" className="mc-copy" data-copy={"claude mcp add reelgen -s user -- \"$env:APPDATA\\ReelGen MCP\\mcp\\reelgen-mcp.cmd\""} aria-label="Copy the Claude Code command for Windows" data-astro-cid-efo7lns7="">
                   Copy
                 </button>
               </div>
@@ -153,31 +153,31 @@ export default function Mcp() {
               </p>
               <div className="mc-chips" data-astro-cid-efo7lns7="">
                 <code data-astro-cid-efo7lns7="">
-                  /clipr-layercut
+                  /reelgen-layercut
                 </code>
                 <code data-astro-cid-efo7lns7="">
-                  /clipr-spiral
+                  /reelgen-spiral
                 </code>
                 <code data-astro-cid-efo7lns7="">
-                  /clipr-eclipse
+                  /reelgen-eclipse
                 </code>
                 <code data-astro-cid-efo7lns7="">
-                  /clipr-aurora
+                  /reelgen-aurora
                 </code>
                 <code data-astro-cid-efo7lns7="">
-                  /clipr-explainer
+                  /reelgen-explainer
                 </code>
                 <code data-astro-cid-efo7lns7="">
-                  /clipr-retro
+                  /reelgen-retro
                 </code>
                 <code data-astro-cid-efo7lns7="">
-                  /clipr-billboard
+                  /reelgen-billboard
                 </code>
                 <code data-astro-cid-efo7lns7="">
-                  /clipr-wine
+                  /reelgen-wine
                 </code>
                 <code data-astro-cid-efo7lns7="">
-                  /clipr-vox-collage
+                  /reelgen-vox-collage
                 </code>
               </div>
             </div>
@@ -195,7 +195,7 @@ export default function Mcp() {
           Claude Code, Claude Desktop or Codex (ChatGPT)
         </span>
         <span data-astro-cid-efo7lns7="">
-          A Clipr licence
+          A ReelGen licence
         </span>
       </p>
     </section>

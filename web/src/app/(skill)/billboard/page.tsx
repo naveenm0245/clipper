@@ -5,24 +5,24 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Billboard: Giant-Word Reels for Podcasts & Realtors | Clipr",
+  "title": "Billboard: Giant-Word Reels for Podcasts & Realtors | ReelGen",
   "description": "Billboard makes a 10-second reel: one giant word behind your head on every phrase, thin words sliding in and a head-locked camera. One line in your AI.",
   "alternates": {
     "canonical": "/billboard/"
   },
   "openGraph": {
-    "title": "Billboard: Giant-Word Reels for Podcasts & Realtors | Clipr",
+    "title": "Billboard: Giant-Word Reels for Podcasts & Realtors | ReelGen",
     "description": "Billboard makes a 10-second reel: one giant word behind your head on every phrase, thin words sliding in and a head-locked camera. One line in your AI.",
     "type": "website",
     "url": "/billboard/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Billboard: Giant-Word Reels for Podcasts & Realtors | Clipr",
+    "title": "Billboard: Giant-Word Reels for Podcasts & Realtors | ReelGen",
     "description": "Billboard makes a 10-second reel: one giant word behind your head on every phrase, thin words sliding in and a head-locked camera. One line in your AI.",
     "images": [
       "/og.jpg"
@@ -34,14 +34,14 @@ export default function BillboardPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What do I type?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The skill and your clip: /clipr-billboard ~/Desktop/take1.mov. Or ask in plain words, like \\\"make a Billboard reel from my latest video\\\".\"}},{\"@type\":\"Question\",\"name\":\"Why only 10 seconds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Billboard keeps your clip uncut and picks whole phrases that fit in 10 seconds, played a touch faster with your pitch kept. It never cuts inside a phrase. From a longer clip, it picks your strongest phrases, or you tell it which part.\"}},{\"@type\":\"Question\",\"name\":\"Do I need photos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The opening can show three of your own photos about your topic behind your head. Without photos, the reel opens without them.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the colours?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Neon lemon is the house look. For a bright room you can ask for the blue gradient, and the big and outlined words turn ice to deep blue.\"}},{\"@type\":\"Question\",\"name\":\"Does it work on Windows?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Clipr runs on Mac and Windows. Billboard cuts you out to put the big word behind your head, and that is tested on Mac. On Windows the words are drawn in Inter instead of Helvetica Neue.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the result?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ask in plain words: another big word, another phrase, the blue gradient. Your AI edits the same project and builds again.\"}},{\"@type\":\"Question\",\"name\":\"Which AI apps does it work in?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code and Claude Desktop, on Mac and Windows. Clipr does not sell AI credits: the editing runs on your own plan.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my video?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, the render and the export all stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Billboard\",\"item\":\"https://clipr.lol/billboard/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What do I type?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The skill and your clip: /reelgen-billboard ~/Desktop/take1.mov. Or ask in plain words, like \\\"make a Billboard reel from my latest video\\\".\"}},{\"@type\":\"Question\",\"name\":\"Why only 10 seconds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Billboard keeps your clip uncut and picks whole phrases that fit in 10 seconds, played a touch faster with your pitch kept. It never cuts inside a phrase. From a longer clip, it picks your strongest phrases, or you tell it which part.\"}},{\"@type\":\"Question\",\"name\":\"Do I need photos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The opening can show three of your own photos about your topic behind your head. Without photos, the reel opens without them.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the colours?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Neon lemon is the house look. For a bright room you can ask for the blue gradient, and the big and outlined words turn ice to deep blue.\"}},{\"@type\":\"Question\",\"name\":\"Does it work on Windows?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ReelGen runs on Mac and Windows. Billboard cuts you out to put the big word behind your head, and that is tested on Mac. On Windows the words are drawn in Inter instead of Helvetica Neue.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the result?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ask in plain words: another big word, another phrase, the blue gradient. Your AI edits the same project and builds again.\"}},{\"@type\":\"Question\",\"name\":\"Which AI apps does it work in?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code and Claude Desktop, on Mac and Windows. ReelGen does not sell AI credits: the editing runs on your own plan.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my video?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, the render and the export all stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Billboard\",\"item\":\"https://reelgenai.com/billboard/\"}]}]}" }} />
       <SkillHeader />
       <main data-astro-cid-h55xz666="">
         <section className="k-wrap lc-hero" data-astro-cid-h55xz666="">
           <div className="lc-hero-text" data-astro-cid-h55xz666="">
             <nav className="k-seo-crumbs" aria-label="Breadcrumb" data-astro-cid-h55xz666="">
               <a href="/" data-astro-cid-h55xz666="">
-                Clipr
+                ReelGen
               </a>
               <span aria-hidden="true" data-astro-cid-h55xz666="">
                 /
@@ -74,12 +74,12 @@ export default function BillboardPage() {
             <p className="lc-intro" data-astro-cid-h55xz666="">
               Your clip stays uncut: Billboard picks your strongest whole phrases and gives each one a giant neon word behind your head, thin words that slide in and one outlined word in front of you, with a camera locked on your head. Made for a podcast at a mic or a realtor in a house. Paste your raw clip into Claude Code or Claude Desktop, type one line, and Billboard makes the reel on your computer.
             </p>
-            <button type="button" className="lc-cmd" data-copy="/clipr-billboard ~/Desktop/take1.mov" aria-label="Copy the Billboard command" data-astro-cid-h55xz666="">
+            <button type="button" className="lc-cmd" data-copy="/reelgen-billboard ~/Desktop/take1.mov" aria-label="Copy the Billboard command" data-astro-cid-h55xz666="">
               <span className="lc-cmd-caret" aria-hidden="true" data-astro-cid-h55xz666="">
                 {">"}
               </span>
               <code data-astro-cid-h55xz666="">
-                {"/clipr-billboard ~/Desktop/take1.mov"}
+                {"/reelgen-billboard ~/Desktop/take1.mov"}
               </code>
               <span className="lc-cmd-copy" data-copy-label="" data-astro-cid-h55xz666="">
                 Copy
@@ -87,7 +87,7 @@ export default function BillboardPage() {
             </button>
             <div className="k-hero-cta lc-cta" data-astro-cid-h55xz666="">
               <a className="k-btn dark" href="/#pricing" data-astro-cid-h55xz666="">
-                Get Clipr →
+                Get ReelGen →
               </a>
               <a className="k-btn light" href="#before-after" data-astro-cid-h55xz666="">
                 See real reels
@@ -846,7 +846,7 @@ export default function BillboardPage() {
                   It cuts you out
                 </h3>
                 <p data-astro-cid-h55xz666="">
-                  Clipr separates you from the background on every phrase, so the big word can sit behind your head.
+                  ReelGen separates you from the background on every phrase, so the big word can sit behind your head.
                 </p>
               </div>
             </li>
@@ -978,13 +978,13 @@ export default function BillboardPage() {
               Billboard questions.
             </h2>
             <p data-astro-cid-h55xz666="">
-              More about Clipr on the{" "}
+              More about ReelGen on the{" "}
               <a href="/#faq" data-astro-cid-h55xz666="">
                 main FAQ
               </a>
               , or email{" "}
-              <a href="mailto:contact@clipr.lol" data-astro-cid-h55xz666="">
-                contact@clipr.lol
+              <a href="mailto:contact@reelgenai.com" data-astro-cid-h55xz666="">
+                contact@reelgenai.com
               </a>
               .
             </p>
@@ -995,7 +995,7 @@ export default function BillboardPage() {
                 What do I type?
               </summary>
               <p data-astro-cid-h55xz666="">
-                The skill and your clip: /clipr-billboard ~/Desktop/take1.mov. Or ask in plain words, like "make a Billboard reel from my latest video".
+                The skill and your clip: /reelgen-billboard ~/Desktop/take1.mov. Or ask in plain words, like "make a Billboard reel from my latest video".
               </p>
             </details>
             <details data-astro-cid-h55xz666="">
@@ -1027,7 +1027,7 @@ export default function BillboardPage() {
                 Does it work on Windows?
               </summary>
               <p data-astro-cid-h55xz666="">
-                Clipr runs on Mac and Windows. Billboard cuts you out to put the big word behind your head, and that is tested on Mac. On Windows the words are drawn in Inter instead of Helvetica Neue.
+                ReelGen runs on Mac and Windows. Billboard cuts you out to put the big word behind your head, and that is tested on Mac. On Windows the words are drawn in Inter instead of Helvetica Neue.
               </p>
             </details>
             <details data-astro-cid-h55xz666="">
@@ -1043,7 +1043,7 @@ export default function BillboardPage() {
                 Which AI apps does it work in?
               </summary>
               <p data-astro-cid-h55xz666="">
-                Claude Code and Claude Desktop, on Mac and Windows. Clipr does not sell AI credits: the editing runs on your own plan.
+                Claude Code and Claude Desktop, on Mac and Windows. ReelGen does not sell AI credits: the editing runs on your own plan.
               </p>
             </details>
             <details data-astro-cid-h55xz666="">
@@ -1071,7 +1071,7 @@ export default function BillboardPage() {
             </div>
             <div className="k-head-side" data-astro-cid-h55xz666="">
               <p data-astro-cid-h55xz666="">
-                Every skill comes with Clipr. Pick the one that fits the video you are making today.
+                Every skill comes with ReelGen. Pick the one that fits the video you are making today.
               </p>
             </div>
           </div>
@@ -1195,7 +1195,7 @@ export default function BillboardPage() {
             Billboard reel.
           </h2>
           <p className="k-final-sub" data-astro-cid-h55xz666="">
-            Billboard comes with Clipr, together with Layercut, Spiral, Eclipse, Aurora, Explainer, Retro, Wine and Vox Collage. One payment for Lifetime, or monthly and yearly plans.
+            Billboard comes with ReelGen, together with Layercut, Spiral, Eclipse, Aurora, Explainer, Retro, Wine and Vox Collage. One payment for Lifetime, or monthly and yearly plans.
           </p>
           <div className="k-hero-cta" data-astro-cid-h55xz666="">
             <a className="k-btn dark" href="/#pricing" data-astro-cid-h55xz666="">

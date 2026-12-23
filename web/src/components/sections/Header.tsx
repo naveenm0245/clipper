@@ -5,7 +5,7 @@ export default function Header() {
     <header className="k-nav">
       <a href="/" className="k-logo">
         <img src={m("/logo.webp")} alt="" width="30" height="30" />
-        Clipr
+        ReelGen
       </a>
       <div className="k-menu" data-menu="">
         <div className="k-menu-pill">

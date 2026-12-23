@@ -6,25 +6,25 @@ import { m } from "@/lib/media";
 import { API } from "@/lib/config";
 
 export const metadata: Metadata = {
-  "title": "Add Clipr to your AI agent · Clipr",
-  "description": "Install the Clipr MCP on Mac (Apple silicon and Intel) or Windows and add it to Claude Code, Claude Desktop, Codex, OpenCode or Antigravity. No desktop app needed. For Clipr owners.",
+  "title": "Add ReelGen to your AI agent · ReelGen",
+  "description": "Install the ReelGen MCP on Mac (Apple silicon and Intel) or Windows and add it to Claude Code, Claude Desktop, Codex, OpenCode or Antigravity. No desktop app needed. For ReelGen owners.",
   "alternates": {
     "canonical": "/download/"
   },
   "openGraph": {
-    "title": "Download Clipr for Mac and Windows",
-    "description": "For Clipr owners. Add Clipr to Claude and turn raw clips into finished shorts.",
+    "title": "Download ReelGen for Mac and Windows",
+    "description": "For ReelGen owners. Add ReelGen to Claude and turn raw clips into finished shorts.",
     "type": "website",
     "url": "/download/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Download Clipr for Mac and Windows",
-    "description": "For Clipr owners. Add Clipr to Claude and turn raw clips into finished shorts.",
+    "title": "Download ReelGen for Mac and Windows",
+    "description": "For ReelGen owners. Add ReelGen to Claude and turn raw clips into finished shorts.",
     "images": [
       "/og.jpg"
     ]
@@ -43,10 +43,10 @@ export default function DownloadPage() {
             <img src={m("/logo.webp")} alt="" />
           </span>
           <h1>
-            Add the Clipr MCP
+            Add the ReelGen MCP
           </h1>
           <p className="k-dl-sub" data-sub="">
-            For Clipr owners. One paste, and your AI agent installs the Clipr MCP and connects it, on Mac or Windows. It runs when your AI app calls it. Prefer an app window? The desktop app is below.
+            For ReelGen owners. One paste, and your AI agent installs the ReelGen MCP and connects it, on Mac or Windows. It runs when your AI app calls it. Prefer an app window? The desktop app is below.
           </p>
           <div className="k-dl-paste">
             <p className="k-dl-paste-title">
@@ -54,9 +54,9 @@ export default function DownloadPage() {
             </p>
             <div className="k-dl-cmd">
               <code>
-                {"Read https://clipr.lol/mcp to install Clipr MCP"}
+                {"Read https://reelgenai.com/mcp to install ReelGen MCP"}
               </code>
-              <button className="k-btn dark sm" type="button" data-copy="Read https://clipr.lol/mcp to install Clipr MCP">
+              <button className="k-btn dark sm" type="button" data-copy="Read https://reelgenai.com/mcp to install ReelGen MCP">
                 Copy
               </button>
             </div>
@@ -93,7 +93,7 @@ export default function DownloadPage() {
                   </strong>
                   The first edit asks you to sign in once. Then give it your raw clip, for example{" "}
                   <code>
-                    {"/clipr-layercut ~/Desktop/take1.mov"}
+                    {"/reelgen-layercut ~/Desktop/take1.mov"}
                   </code>
                 </span>
               </li>
@@ -126,9 +126,9 @@ export default function DownloadPage() {
                 </div>
                 <div className="k-dl-os-cmd">
                   <code>
-                    {"curl -fsSL https://clipr.lol/install.sh | bash"}
+                    {"curl -fsSL https://reelgenai.com/install.sh | bash"}
                   </code>
-                  <button type="button" data-copy="curl -fsSL https://clipr.lol/install.sh | bash">
+                  <button type="button" data-copy="curl -fsSL https://reelgenai.com/install.sh | bash">
                     Copy
                   </button>
                 </div>
@@ -149,9 +149,9 @@ export default function DownloadPage() {
                 </div>
                 <div className="k-dl-os-cmd">
                   <code>
-                    {"irm https://clipr.lol/install.ps1 | iex"}
+                    {"irm https://reelgenai.com/install.ps1 | iex"}
                   </code>
-                  <button type="button" data-copy="irm https://clipr.lol/install.ps1 | iex">
+                  <button type="button" data-copy="irm https://reelgenai.com/install.ps1 | iex">
                     Copy
                   </button>
                 </div>
@@ -163,7 +163,7 @@ export default function DownloadPage() {
               Prefer to install it yourself?
             </summary>
             <p>
-              Run one line in Terminal (Mac) or PowerShell (Windows). It installs the Clipr MCP and connects it to the AI apps on your computer. No desktop app. Step-by-step for each app:{" "}
+              Run one line in Terminal (Mac) or PowerShell (Windows). It installs the ReelGen MCP and connects it to the AI apps on your computer. No desktop app. Step-by-step for each app:{" "}
               <a href="/docs/">
                 docs
               </a>
@@ -186,9 +186,9 @@ export default function DownloadPage() {
                 </div>
                 <div className="k-dl-os-cmd">
                   <code>
-                    {"curl -fsSL https://clipr.lol/install-mcp.sh | bash"}
+                    {"curl -fsSL https://reelgenai.com/install-mcp.sh | bash"}
                   </code>
-                  <button type="button" data-copy="curl -fsSL https://clipr.lol/install-mcp.sh | bash">
+                  <button type="button" data-copy="curl -fsSL https://reelgenai.com/install-mcp.sh | bash">
                     Copy
                   </button>
                 </div>
@@ -209,9 +209,9 @@ export default function DownloadPage() {
                 </div>
                 <div className="k-dl-os-cmd">
                   <code>
-                    {"irm https://clipr.lol/install-mcp.ps1 | iex"}
+                    {"irm https://reelgenai.com/install-mcp.ps1 | iex"}
                   </code>
-                  <button type="button" data-copy="irm https://clipr.lol/install-mcp.ps1 | iex">
+                  <button type="button" data-copy="irm https://reelgenai.com/install-mcp.ps1 | iex">
                     Copy
                   </button>
                 </div>
@@ -233,7 +233,7 @@ export default function DownloadPage() {
           </button>
           <img src={m("/logo.webp")} alt="" width="48" height="48" />
           <h2 id="k-login-title">
-            Log in to Clipr
+            Log in to ReelGen
           </h2>
           <p className="k-login-sub">
             One account for the website and the app. Buy here, then sign in to the app in one click.

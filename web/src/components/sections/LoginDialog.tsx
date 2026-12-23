@@ -12,7 +12,7 @@ export default function LoginDialog() {
         </button>
         <img src={m("/logo.webp")} alt="" width="48" height="48" />
         <h2 id="k-login-title">
-          Log in to Clipr
+          Log in to ReelGen
         </h2>
         <p className="k-login-sub">
           One account for the website and the app. Buy here, then sign in to the app in one click.

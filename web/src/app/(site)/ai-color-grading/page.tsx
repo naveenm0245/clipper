@@ -5,24 +5,24 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "AI Color Grading for Video: Grade Every Shot | Clipr",
+  "title": "AI Color Grading for Video: Grade Every Shot | ReelGen",
   "description": "Color grade your video with AI. The Look skill grades every shot and keeps one consistent look across the whole video, or matches a creator's style.",
   "alternates": {
     "canonical": "/ai-color-grading/"
   },
   "openGraph": {
-    "title": "AI Color Grading for Video: Grade Every Shot | Clipr",
+    "title": "AI Color Grading for Video: Grade Every Shot | ReelGen",
     "description": "Color grade your video with AI. The Look skill grades every shot and keeps one consistent look across the whole video, or matches a creator's style.",
     "type": "website",
     "url": "/ai-color-grading/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "AI Color Grading for Video: Grade Every Shot | Clipr",
+    "title": "AI Color Grading for Video: Grade Every Shot | ReelGen",
     "description": "Color grade your video with AI. The Look skill grades every shot and keeps one consistent look across the whole video, or matches a creator's style.",
     "images": [
       "/og.jpg"
@@ -34,12 +34,12 @@ export default function AiColorGradingPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I change the grade after?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ask for a different look in plain words, or undo the step on the timeline.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does Clipr work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}},{\"@type\":\"Question\",\"name\":\"How much does Clipr cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. Clipr does not sell AI credits.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AI colour grading\",\"item\":\"https://clipr.lol/ai-color-grading/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I change the grade after?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ask for a different look in plain words, or undo the step on the timeline.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does ReelGen work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}},{\"@type\":\"Question\",\"name\":\"How much does ReelGen cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. ReelGen does not sell AI credits.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AI colour grading\",\"item\":\"https://reelgenai.com/ai-color-grading/\"}]}]}" }} />
       <SeoHeader />
       <main className="k-seo">
         <nav className="k-seo-crumbs" aria-label="Breadcrumb">
           <a href="/">
-            Clipr
+            ReelGen
           </a>
           <span aria-hidden="true">
             /
@@ -59,11 +59,11 @@ export default function AiColorGradingPage() {
             One look across the whole video.
           </p>
           <p className="k-seo-intro">
-            Phone footage often looks flat, and shots filmed at different times never quite match. The Look skill grades every shot and keeps one look across the whole video. Describe the mood you want, or let Clipr learn the colour of a creator you love.
+            Phone footage often looks flat, and shots filmed at different times never quite match. The Look skill grades every shot and keeps one look across the whole video. Describe the mood you want, or let ReelGen learn the colour of a creator you love.
           </p>
           <div className="k-hero-cta">
             <a className="k-btn dark" href="/#pricing">
-              Get Clipr
+              Get ReelGen
             </a>
             <a className="k-btn light" href="/">
               See how it works
@@ -166,7 +166,7 @@ export default function AiColorGradingPage() {
             Borrow a creator's colour
           </h2>
           <p>
-            Show Clipr a few public reels and it learns their colour along with their pace and captions, then grades your own footage the same way.
+            Show ReelGen a few public reels and it learns their colour along with their pace and captions, then grades your own footage the same way.
           </p>
         </section>
         <section className="k-seo-block" aria-labelledby="faq">
@@ -184,10 +184,10 @@ export default function AiColorGradingPage() {
             </details>
             <details>
               <summary>
-                Which AI agents does Clipr work with?
+                Which AI agents does ReelGen work with?
               </summary>
               <p>
-                Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.
+                Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.
               </p>
             </details>
             <details>
@@ -200,17 +200,17 @@ export default function AiColorGradingPage() {
             </details>
             <details>
               <summary>
-                How much does Clipr cost?
+                How much does ReelGen cost?
               </summary>
               <p>
-                Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. Clipr does not sell AI credits.
+                Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. ReelGen does not sell AI credits.
               </p>
             </details>
           </div>
         </section>
         <section className="k-seo-block" aria-labelledby="more">
           <h2 id="more">
-            More ways to use Clipr
+            More ways to use ReelGen
           </h2>
           <ul className="k-seo-more">
             <li>

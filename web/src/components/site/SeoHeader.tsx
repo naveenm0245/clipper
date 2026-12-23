@@ -5,7 +5,7 @@ export default function SeoHeader() {
     <header className="k-legal-nav k-seo-nav">
       <a href="/" className="k-logo">
         <img src={m("/logo.webp")} alt="" width="30" height="30" />
-        Clipr
+        ReelGen
       </a>
       <nav className="k-seo-links" aria-label="Main">
         <a href="/#skills">

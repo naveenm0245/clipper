@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "The 9 skills · Clipr Docs",
-  "description": "Every Clipr skill with a real before and after: the raw clip, the finished video, and the one line you type in your AI app.",
+  "title": "The 9 skills · ReelGen Docs",
+  "description": "Every ReelGen skill with a real before and after: the raw clip, the finished video, and the one line you type in your AI app.",
   "alternates": {
     "canonical": "/docs/skills/"
   },
   "openGraph": {
-    "title": "The 9 skills · Clipr Docs",
-    "description": "Every Clipr skill with a real before and after: the raw clip, the finished video, and the one line you type in your AI app.",
+    "title": "The 9 skills · ReelGen Docs",
+    "description": "Every ReelGen skill with a real before and after: the raw clip, the finished video, and the one line you type in your AI app.",
     "type": "website",
     "url": "/docs/skills/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "The 9 skills · Clipr Docs",
-    "description": "Every Clipr skill with a real before and after: the raw clip, the finished video, and the one line you type in your AI app.",
+    "title": "The 9 skills · ReelGen Docs",
+    "description": "Every ReelGen skill with a real before and after: the raw clip, the finished video, and the one line you type in your AI app.",
     "images": [
       "/og.jpg"
     ]
@@ -182,7 +182,7 @@ export default function DocsSkillsPage() {
                   One giant word behind you on every phrase, thin words sliding in.
                 </p>
                 <code data-astro-cid-qq4yw5kn="">
-                  {"/clipr-billboard"}
+                  {"/reelgen-billboard"}
                 </code>
                 <a className="dsk-more" href="/docs/skills/billboard/" data-astro-cid-qq4yw5kn="">
                   How to use it, and 17 more examples →
@@ -226,7 +226,7 @@ export default function DocsSkillsPage() {
                   A silver word behind your head, plates, charts and a 3D fly-through.
                 </p>
                 <code data-astro-cid-qq4yw5kn="">
-                  {"/clipr-layercut"}
+                  {"/reelgen-layercut"}
                 </code>
                 <a className="dsk-more" href="/docs/skills/layercut/" data-astro-cid-qq4yw5kn="">
                   How to use it, and 7 more examples →
@@ -270,7 +270,7 @@ export default function DocsSkillsPage() {
                   A glass ribbon wraps behind you, frosted cards sit behind your head.
                 </p>
                 <code data-astro-cid-qq4yw5kn="">
-                  {"/clipr-spiral"}
+                  {"/reelgen-spiral"}
                 </code>
                 <a className="dsk-more" href="/docs/skills/spiral/" data-astro-cid-qq4yw5kn="">
                   How to use it, and 5 more examples →
@@ -289,7 +289,7 @@ export default function DocsSkillsPage() {
                     </span>
                     <p data-astro-cid-zxzrrnrt="">
                       <code data-astro-cid-zxzrrnrt="">
-                        {"/clipr-vox-collage"}
+                        {"/reelgen-vox-collage"}
                       </code>
                       How the Empire State Building was built in 410 days
                     </p>
@@ -327,7 +327,7 @@ export default function DocsSkillsPage() {
                   A story film from a topic or a script: magazine cut-outs, maps and charts, no camera.
                 </p>
                 <code data-astro-cid-qq4yw5kn="">
-                  {"/clipr-vox-collage"}
+                  {"/reelgen-vox-collage"}
                 </code>
                 <a className="dsk-more" href="/docs/skills/vox-collage/" data-astro-cid-qq4yw5kn="">
                   How to use it, and 1 more example →
@@ -371,7 +371,7 @@ export default function DocsSkillsPage() {
                   Giant blue words slam in behind your head, captions pop word by word.
                 </p>
                 <code data-astro-cid-qq4yw5kn="">
-                  {"/clipr-eclipse"}
+                  {"/reelgen-eclipse"}
                 </code>
                 <a className="dsk-more" href="/docs/skills/eclipse/" data-astro-cid-qq4yw5kn="">
                   How to use it, and 1 more example →
@@ -415,7 +415,7 @@ export default function DocsSkillsPage() {
                   Your footage in cards on a paper board, big type on every word, marks drawn by hand.
                 </p>
                 <code data-astro-cid-qq4yw5kn="">
-                  {"/clipr-explainer"}
+                  {"/reelgen-explainer"}
                 </code>
                 <a className="dsk-more" href="/docs/skills/explainer/" data-astro-cid-qq4yw5kn="">
                   How to use it →
@@ -459,7 +459,7 @@ export default function DocsSkillsPage() {
                   A wine-red studio, a glass phone card, a red trend line and a gold orb.
                 </p>
                 <code data-astro-cid-qq4yw5kn="">
-                  {"/clipr-wine"}
+                  {"/reelgen-wine"}
                 </code>
                 <a className="dsk-more" href="/docs/skills/wine/" data-astro-cid-qq4yw5kn="">
                   How to use it, and 1 more example →
@@ -503,7 +503,7 @@ export default function DocsSkillsPage() {
                   A word behind your head on every thought, gold karaoke captions and pull quotes.
                 </p>
                 <code data-astro-cid-qq4yw5kn="">
-                  {"/clipr-aurora"}
+                  {"/reelgen-aurora"}
                 </code>
                 <a className="dsk-more" href="/docs/skills/aurora/" data-astro-cid-qq4yw5kn="">
                   How to use it, and 1 more example →
@@ -547,7 +547,7 @@ export default function DocsSkillsPage() {
                   A 1980s collage: a new poster scene on every phrase, chunky headlines and film grain.
                 </p>
                 <code data-astro-cid-qq4yw5kn="">
-                  {"/clipr-retro"}
+                  {"/reelgen-retro"}
                 </code>
                 <a className="dsk-more" href="/docs/skills/retro/" data-astro-cid-qq4yw5kn="">
                   How to use it, and 1 more example →
@@ -557,8 +557,8 @@ export default function DocsSkillsPage() {
           </div>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

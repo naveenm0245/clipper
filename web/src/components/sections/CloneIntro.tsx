@@ -14,7 +14,7 @@ export default function CloneIntro() {
           Paste a creator. Get their edit on your video.
         </h2>
         <p data-astro-cid-6ogmay5r="">
-          Clipr studies their latest reels, learns every cut, caption and colour, and edits your own footage the same way.
+          ReelGen studies their latest reels, learns every cut, caption and colour, and edits your own footage the same way.
         </p>
       </div>
     </div>

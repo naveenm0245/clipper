@@ -3,24 +3,24 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://clipr.lol/#org",
-      "name": "Clipr",
-      "url": "https://clipr.lol/",
-      "logo": "https://clipr.lol/logo.webp",
-      "email": "contact@clipr.lol"
+      "@id": "https://reelgenai.com/#org",
+      "name": "ReelGen",
+      "url": "https://reelgenai.com/",
+      "logo": "https://reelgenai.com/logo.webp",
+      "email": "contact@reelgenai.com"
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://clipr.lol/#app",
-      "name": "Clipr",
+      "@id": "https://reelgenai.com/#app",
+      "name": "ReelGen",
       "applicationCategory": "MultimediaApplication",
       "applicationSubCategory": "Video editor",
       "operatingSystem": "macOS 12 or later, Windows 10, Windows 11",
-      "url": "https://clipr.lol/",
-      "image": "https://clipr.lol/og.jpg",
+      "url": "https://reelgenai.com/",
+      "image": "https://reelgenai.com/og.jpg",
       "description": "A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.",
       "publisher": {
-        "@id": "https://clipr.lol/#org"
+        "@id": "https://reelgenai.com/#org"
       },
       "offers": [
         {
@@ -28,31 +28,31 @@
           "name": "Lifetime",
           "price": "99",
           "priceCurrency": "USD",
-          "url": "https://clipr.lol/#pricing"
+          "url": "https://reelgenai.com/#pricing"
         },
         {
           "@type": "Offer",
           "name": "Yearly",
           "price": "99",
           "priceCurrency": "USD",
-          "url": "https://clipr.lol/#pricing"
+          "url": "https://reelgenai.com/#pricing"
         },
         {
           "@type": "Offer",
           "name": "Monthly",
           "price": "29",
           "priceCurrency": "USD",
-          "url": "https://clipr.lol/#pricing"
+          "url": "https://reelgenai.com/#pricing"
         }
       ]
     },
     {
       "@type": "WebSite",
-      "@id": "https://clipr.lol/#site",
-      "name": "Clipr",
-      "url": "https://clipr.lol/",
+      "@id": "https://reelgenai.com/#site",
+      "name": "ReelGen",
+      "url": "https://reelgenai.com/",
       "publisher": {
-        "@id": "https://clipr.lol/#org"
+        "@id": "https://reelgenai.com/#org"
       }
     },
     {
@@ -60,7 +60,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is Clipr?",
+          "name": "What is ReelGen?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "An MCP for Claude and ChatGPT that turns your raw, unedited short clips into finished shorts: tight cuts, motion graphics, sound effects and premium typography. You add it to Claude Code, Claude Desktop or Codex (ChatGPT) once, and every video is made on your computer."
@@ -71,15 +71,15 @@
           "name": "What is an MCP, and why does Claude need one?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "MCP (Model Context Protocol) is how Claude connects to real tools. On its own Claude can only write about your video. With Clipr added, it gets video editing tools and 9 ready reel skills, so it makes the finished video itself."
+            "text": "MCP (Model Context Protocol) is how Claude connects to real tools. On its own Claude can only write about your video. With ReelGen added, it gets video editing tools and 9 ready reel skills, so it makes the finished video itself."
           }
         },
         {
           "@type": "Question",
-          "name": "How do I add Clipr to Claude or ChatGPT?",
+          "name": "How do I add ReelGen to Claude or ChatGPT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "After you buy, paste one line into Claude Code or Codex (or run one command in Terminal or PowerShell) from the download page. It installs the Clipr MCP and adds it to Claude Code, Claude Desktop, Codex, OpenCode and Antigravity by itself. Start a new chat, and the first edit asks you to sign in with Google once."
+            "text": "After you buy, paste one line into Claude Code or Codex (or run one command in Terminal or PowerShell) from the download page. It installs the ReelGen MCP and adds it to Claude Code, Claude Desktop, Codex, OpenCode and Antigravity by itself. Start a new chat, and the first edit asks you to sign in with Google once."
           }
         },
         {
@@ -87,15 +87,15 @@
           "name": "Does it work with ChatGPT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Clipr works in Codex, OpenAI's app that comes with paid ChatGPT plans, on Mac and Windows. The installer adds it to Codex by itself. Open Codex, give it your raw clip and ask for a skill in plain words, for example a Layercut short. It runs on your computer, so it does not work in the ChatGPT website or phone app."
+            "text": "Yes. ReelGen works in Codex, OpenAI's app that comes with paid ChatGPT plans, on Mac and Windows. The installer adds it to Codex by itself. Open Codex, give it your raw clip and ask for a skill in plain words, for example a Layercut short. It runs on your computer, so it does not work in the ChatGPT website or phone app."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I need the Clipr desktop app?",
+          "name": "Do I need the ReelGen desktop app?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The Clipr MCP works on its own: there is no app to install, open or keep running. It starts in the background when Claude calls it and stops when you're done. The desktop app is a separate, optional editor for people who also want a timeline."
+            "text": "No. The ReelGen MCP works on its own: there is no app to install, open or keep running. It starts in the background when Claude calls it and stops when you're done. The desktop app is a separate, optional editor for people who also want a timeline."
           }
         },
         {
@@ -116,7 +116,7 @@
         },
         {
           "@type": "Question",
-          "name": "Is Clipr good for short-form video editing?",
+          "name": "Is ReelGen good for short-form video editing?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes, short-form is what it is built for. It makes Reels, YouTube Shorts and TikToks from raw clips: it cuts pauses, fillers and retakes, captions every word in time with your voice, adds motion graphics, sound effects and music, and exports 9:16 ready to post."
@@ -124,10 +124,10 @@
         },
         {
           "@type": "Question",
-          "name": "Why is Clipr the best editor for Reels, Shorts and TikTok?",
+          "name": "Why is ReelGen the best editor for Reels, Shorts and TikTok?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Short videos live or die on pace and the first seconds. Clipr keeps every cut tight, puts a big word behind your head and premium captions on every line, and has nine ready reel skills, so a raw phone clip comes out looking like a creator's edit. You just pick a skill in Claude."
+            "text": "Short videos live or die on pace and the first seconds. ReelGen keeps every cut tight, puts a big word behind your head and premium captions on every line, and has nine ready reel skills, so a raw phone clip comes out looking like a creator's edit. You just pick a skill in Claude."
           }
         },
         {
@@ -143,7 +143,7 @@
           "name": "How do I use a skill?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In Claude Code, type the skill's command with your clip, for example /clipr-layercut and the path to your video. In Claude Desktop, pick the Clipr skill from the + menu. In Codex, ask for it by name. Or just ask in plain words for a Layercut short. Claude then makes it on your computer."
+            "text": "In Claude Code, type the skill's command with your clip, for example /reelgen-layercut and the path to your video. In Claude Desktop, pick the ReelGen skill from the + menu. In Codex, ask for it by name. Or just ask in plain words for a Layercut short. Claude then makes it on your computer."
           }
         },
         {
@@ -151,7 +151,7 @@
           "name": "Which AI app do I need?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Claude Code or Claude Desktop on the Claude plan you already have, or Codex on a paid ChatGPT plan. Clipr sells no AI credits: your AI does the thinking on your plan, and Clipr does the heavy video work on your computer, so it uses few tokens."
+            "text": "Claude Code or Claude Desktop on the Claude plan you already have, or Codex on a paid ChatGPT plan. ReelGen sells no AI credits: your AI does the thinking on your plan, and ReelGen does the heavy video work on your computer, so it uses few tokens."
           }
         },
         {

@@ -15,7 +15,7 @@ import { promisify } from "node:util";
  */
 
 const run = promisify(execFile);
-const NAME = "clipr";
+const NAME = "reelgen";
 // Overridable so tests never touch the real Claude settings on this Mac.
 const HOME = () => process.env.CLIPPER_CONNECT_HOME ?? homedir();
 
@@ -43,7 +43,7 @@ function readJson(path: string): Record<string, any> {
 }
 function writeJson(path: string, value: unknown) {
   mkdirSync(dirname(path), { recursive: true });
-  if (existsSync(path)) copyFileSync(path, `${path}.clipr-backup`);
+  if (existsSync(path)) copyFileSync(path, `${path}.reelgen-backup`);
   writeFileSync(path, JSON.stringify(value, null, 2) + "\n");
 }
 
@@ -101,7 +101,7 @@ export async function connectCode(engine: EngineCommand, skillsDir: string) {
   await run(claude, ["mcp", "remove", NAME, "-s", "user"], { env }).catch(() => {});
   await run(claude, ["mcp", "add", NAME, "-s", "user", "-e", `PATH=${ENGINE_PATH}`, "--", engine.command, ...engine.args], { env });
 
-  // The recipes as skills: /clipr-wine and so on.
+  // The recipes as skills: /reelgen-wine and so on.
   for (const dir of readdirSync(skillsDir).filter((d) => d.startsWith("reel-"))) {
     const id = dir.slice(5);
     const text = readFileSync(join(skillsDir, dir, "SKILL.md"), "utf8")
@@ -139,8 +139,8 @@ export async function disconnectCode() {
 export function handoffPrompt(styleName: string, input: { clipPath?: string; topic?: string; notes?: string }): string {
   const parts = [
     input.topic
-      ? `Make a ${styleName} video with Clipr about this:\n${input.topic}`
-      : `Make a ${styleName} video with Clipr from my clip: ${input.clipPath}`,
+      ? `Make a ${styleName} video with ReelGen about this:\n${input.topic}`
+      : `Make a ${styleName} video with ReelGen from my clip: ${input.clipPath}`,
   ];
   if (input.notes?.trim()) parts.push(input.notes.trim());
   return parts.join("\n\n");

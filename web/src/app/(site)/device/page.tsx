@@ -4,7 +4,7 @@ import SiteFooter from "@/components/site/SiteFooter";
 import DeviceApprove from "./DeviceApprove";
 
 export const metadata: Metadata = {
-  title: "Connect the Clipr app",
+  title: "Connect the ReelGen app",
   alternates: { canonical: "/device/" },
   robots: "noindex",
 };

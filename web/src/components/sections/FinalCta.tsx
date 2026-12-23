@@ -9,7 +9,7 @@ export default function FinalCta() {
         like these.
       </h2>
       <p className="k-final-sub">
-        Every short here started as a raw, unedited clip. Add Clipr to Claude or ChatGPT, give it your clip and pick a skill: you get the cuts, the motion graphics, the sound effects and the typography in one go.
+        Every short here started as a raw, unedited clip. Add ReelGen to Claude or ChatGPT, give it your clip and pick a skill: you get the cuts, the motion graphics, the sound effects and the typography in one go.
       </p>
       <div className="k-marquee" aria-hidden="true">
         <div className="k-marquee-track" style={{ animationDuration: "174s" }}>
@@ -74,7 +74,7 @@ export default function FinalCta() {
       </p>
       <div className="k-hero-cta">
         <a className="k-btn dark" href="#pricing" data-dl-link="">
-          Download Clipr
+          Download ReelGen
         </a>
         <a className="k-btn light" href="#pricing">
           See pricing

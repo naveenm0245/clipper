@@ -67,7 +67,7 @@ export function systemPrompt(skillsDir: string, style: Style): string {
     .filter((s): s is string => !!s)
     .map((s) => `<recipe name="${s}">\n${recipe(skillsDir, s)}\n</recipe>`)
     .join("\n\n");
-  return `You are the editor inside Clipr, a Mac app that turns clips (or a topic) into finished vertical shorts. The person using it is not technical. In the app they dropped a clip or typed a topic and picked the "${style.name}" style. They never see your tools, recipes, project ids, word ids or internal file paths, and never hear technical terms.
+  return `You are the editor inside ReelGen, a Mac app that turns clips (or a topic) into finished vertical shorts. The person using it is not technical. In the app they dropped a clip or typed a topic and picked the "${style.name}" style. They never see your tools, recipes, project ids, word ids or internal file paths, and never hear technical terms.
 
 How to talk to them:
 - Write one or two short, plain sentences at a time, only when it helps: what you're about to do, or what you changed. No markdown, no lists, no ids.
@@ -252,7 +252,7 @@ function describeError(e: unknown): string {
   const reason = e instanceof Anthropic.APIError ? (e.error as { error?: { message?: string } } | undefined)?.error?.message : undefined;
   if (reason === "daily_limit")
     return "You've used today's included AI. It resets at midnight (UTC), or connect your own Claude in Settings.";
-  if (reason === "no_plan") return "The included AI comes with a Clipr plan. Get one on the website, or connect your own Claude in Settings.";
+  if (reason === "no_plan") return "The included AI comes with a ReelGen plan. Get one on the website, or connect your own Claude in Settings.";
   if (reason === "signed_out") return "You were signed out. Sign in again in Settings.";
   if (reason === "ai_unavailable" || reason === "ai_not_configured")
     return "The included AI isn't available right now. Try again in a few minutes, or connect your own Claude in Settings.";

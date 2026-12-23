@@ -4,25 +4,25 @@ import LegalHeader from "@/components/site/LegalHeader";
 import SiteFooter from "@/components/site/SiteFooter";
 
 export const metadata: Metadata = {
-  "title": "Terms of Service · Clipr",
-  "description": "The terms for using Clipr and buying Clipr Lifetime.",
+  "title": "Terms of Service · ReelGen",
+  "description": "The terms for using ReelGen and buying ReelGen Lifetime.",
   "alternates": {
     "canonical": "/terms/"
   },
   "openGraph": {
-    "title": "Terms of Service · Clipr",
-    "description": "The terms for using Clipr and buying Clipr Lifetime.",
+    "title": "Terms of Service · ReelGen",
+    "description": "The terms for using ReelGen and buying ReelGen Lifetime.",
     "type": "website",
     "url": "/terms/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Terms of Service · Clipr",
-    "description": "The terms for using Clipr and buying Clipr Lifetime.",
+    "title": "Terms of Service · ReelGen",
+    "description": "The terms for using ReelGen and buying ReelGen Lifetime.",
     "images": [
       "/og.jpg"
     ]
@@ -45,13 +45,13 @@ export default function TermsPage() {
         </p>
         <div className="k-legal-body">
           <p>
-            These terms cover the Clipr app for Mac and Windows, this website and the Clipr Lifetime purchase. By downloading or using Clipr you agree to them. If you do not agree, please do not use the app.
+            These terms cover the ReelGen app for Mac and Windows, this website and the ReelGen Lifetime purchase. By downloading or using ReelGen you agree to them. If you do not agree, please do not use the app.
           </p>
           <h2>
-            1. What Clipr is
+            1. What ReelGen is
           </h2>
           <p>
-            Clipr is a video editor that runs on your computer. Its editing agent works through Claude Code or Codex, which you install and sign in to yourself. Clipr does not sell AI credits and is not made by Anthropic or OpenAI.
+            ReelGen is a video editor that runs on your computer. Its editing agent works through Claude Code or Codex, which you install and sign in to yourself. ReelGen does not sell AI credits and is not made by Anthropic or OpenAI.
           </p>
           <h2>
             2. Your account
@@ -93,14 +93,14 @@ export default function TermsPage() {
             4. Your license
           </h2>
           <p>
-            With a paid plan you may use Clipr on your own computers, signed in with the account that bought it. You may not resell, share or transfer the license, or copy, reverse engineer or redistribute the app, except where the law allows it.
+            With a paid plan you may use ReelGen on your own computers, signed in with the account that bought it. You may not resell, share or transfer the license, or copy, reverse engineer or redistribute the app, except where the law allows it.
           </p>
           <h2>
             5. Your videos and content
           </h2>
           <ul>
             <li>
-              You own the videos you make with Clipr. You can use them for personal or commercial work.
+              You own the videos you make with ReelGen. You can use them for personal or commercial work.
             </li>
             <li>
               Your footage, projects and exports stay on your computer. We do not upload them.
@@ -109,7 +109,7 @@ export default function TermsPage() {
               You are responsible for having the rights to the footage, music, fonts and other material you edit and publish.
             </li>
             <li>
-              Prompts in the Clipr library belong to the people who wrote them and are shared so you can remix them.
+              Prompts in the ReelGen library belong to the people who wrote them and are shared so you can remix them.
             </li>
           </ul>
           <h2>
@@ -122,25 +122,25 @@ export default function TermsPage() {
             7. Acceptable use
           </h2>
           <p>
-            Do not use Clipr to make content that is illegal, infringes someone else's rights, or harms or deceives people.
+            Do not use ReelGen to make content that is illegal, infringes someone else's rights, or harms or deceives people.
           </p>
           <h2>
             8. No warranty
           </h2>
           <p>
-            Clipr is provided as is. AI editing can make mistakes, so always check your video before you publish it. We do not promise the app will be free of errors or always available.
+            ReelGen is provided as is. AI editing can make mistakes, so always check your video before you publish it. We do not promise the app will be free of errors or always available.
           </p>
           <h2>
             9. Limit of liability
           </h2>
           <p>
-            As far as the law allows, we are not liable for indirect or lost-profit damages, or for loss of data. Our total liability for any claim is limited to the amount you paid for Clipr.
+            As far as the law allows, we are not liable for indirect or lost-profit damages, or for loss of data. Our total liability for any claim is limited to the amount you paid for ReelGen.
           </p>
           <h2>
             10. Ending your access
           </h2>
           <p>
-            We may suspend or end access for anyone who breaks these terms, for example by sharing or reselling a license. You can stop using Clipr at any time. Ending access does not come with a refund. See our{" "}
+            We may suspend or end access for anyone who breaks these terms, for example by sharing or reselling a license. You can stop using ReelGen at any time. Ending access does not come with a refund. See our{" "}
             <a href="/refund">
               Refund Policy
             </a>
@@ -150,13 +150,13 @@ export default function TermsPage() {
             11. Changes
           </h2>
           <p>
-            We may update these terms. We will change the date at the top when we do. Using Clipr after a change means you accept the new terms.
+            We may update these terms. We will change the date at the top when we do. Using ReelGen after a change means you accept the new terms.
           </p>
         </div>
         <p className="k-legal-ask">
           Questions about this page? Email{" "}
-          <a href="mailto:contact@clipr.lol">
-            contact@clipr.lol
+          <a href="mailto:contact@reelgenai.com">
+            contact@reelgenai.com
           </a>
           .
         </p>

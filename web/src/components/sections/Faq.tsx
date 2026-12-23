@@ -15,8 +15,8 @@ export default function Faq() {
         </h2>
         <p>
           Can't find what you're looking for? Email{" "}
-          <a href="mailto:contact@clipr.lol">
-            contact@clipr.lol
+          <a href="mailto:contact@reelgenai.com">
+            contact@reelgenai.com
           </a>
           {" "}and we will reply within 2 business days.
         </p>
@@ -24,7 +24,7 @@ export default function Faq() {
       <div className="k-faq-list">
         <details open>
           <summary>
-            What is Clipr?
+            What is ReelGen?
           </summary>
           <p>
             An MCP for Claude and ChatGPT that turns your raw, unedited short clips into finished shorts: tight cuts, motion graphics, sound effects and premium typography. You add it to Claude Code, Claude Desktop or Codex (ChatGPT) once, and every video is made on your computer.
@@ -35,15 +35,15 @@ export default function Faq() {
             What is an MCP, and why does Claude need one?
           </summary>
           <p>
-            MCP (Model Context Protocol) is how Claude connects to real tools. On its own Claude can only write about your video. With Clipr added, it gets video editing tools and 9 ready reel skills, so it makes the finished video itself.
+            MCP (Model Context Protocol) is how Claude connects to real tools. On its own Claude can only write about your video. With ReelGen added, it gets video editing tools and 9 ready reel skills, so it makes the finished video itself.
           </p>
         </details>
         <details>
           <summary>
-            How do I add Clipr to Claude or ChatGPT?
+            How do I add ReelGen to Claude or ChatGPT?
           </summary>
           <p>
-            After you buy, paste one line into Claude Code or Codex (or run one command in Terminal or PowerShell) from the download page. It installs the Clipr MCP and adds it to Claude Code, Claude Desktop, Codex, OpenCode and Antigravity by itself. Start a new chat, and the first edit asks you to sign in with Google once.
+            After you buy, paste one line into Claude Code or Codex (or run one command in Terminal or PowerShell) from the download page. It installs the ReelGen MCP and adds it to Claude Code, Claude Desktop, Codex, OpenCode and Antigravity by itself. Start a new chat, and the first edit asks you to sign in with Google once.
           </p>
         </details>
         <details>
@@ -51,15 +51,15 @@ export default function Faq() {
             Does it work with ChatGPT?
           </summary>
           <p>
-            Yes. Clipr works in Codex, OpenAI's app that comes with paid ChatGPT plans, on Mac and Windows. The installer adds it to Codex by itself. Open Codex, give it your raw clip and ask for a skill in plain words, for example a Layercut short. It runs on your computer, so it does not work in the ChatGPT website or phone app.
+            Yes. ReelGen works in Codex, OpenAI's app that comes with paid ChatGPT plans, on Mac and Windows. The installer adds it to Codex by itself. Open Codex, give it your raw clip and ask for a skill in plain words, for example a Layercut short. It runs on your computer, so it does not work in the ChatGPT website or phone app.
           </p>
         </details>
         <details>
           <summary>
-            Do I need the Clipr desktop app?
+            Do I need the ReelGen desktop app?
           </summary>
           <p>
-            No. The Clipr MCP works on its own: there is no app to install, open or keep running. It starts in the background when Claude calls it and stops when you're done. The desktop app is a separate, optional editor for people who also want a timeline.
+            No. The ReelGen MCP works on its own: there is no app to install, open or keep running. It starts in the background when Claude calls it and stops when you're done. The desktop app is a separate, optional editor for people who also want a timeline.
           </p>
         </details>
         <details>
@@ -80,7 +80,7 @@ export default function Faq() {
         </details>
         <details>
           <summary>
-            Is Clipr good for short-form video editing?
+            Is ReelGen good for short-form video editing?
           </summary>
           <p>
             Yes, short-form is what it is built for. It makes Reels, YouTube Shorts and TikToks from raw clips: it cuts pauses, fillers and retakes, captions every word in time with your voice, adds motion graphics, sound effects and music, and exports 9:16 ready to post.
@@ -88,10 +88,10 @@ export default function Faq() {
         </details>
         <details>
           <summary>
-            Why is Clipr the best editor for Reels, Shorts and TikTok?
+            Why is ReelGen the best editor for Reels, Shorts and TikTok?
           </summary>
           <p>
-            Short videos live or die on pace and the first seconds. Clipr keeps every cut tight, puts a big word behind your head and premium captions on every line, and has nine ready reel skills, so a raw phone clip comes out looking like a creator's edit. You just pick a skill in Claude.
+            Short videos live or die on pace and the first seconds. ReelGen keeps every cut tight, puts a big word behind your head and premium captions on every line, and has nine ready reel skills, so a raw phone clip comes out looking like a creator's edit. You just pick a skill in Claude.
           </p>
         </details>
         <details>
@@ -107,7 +107,7 @@ export default function Faq() {
             How do I use a skill?
           </summary>
           <p>
-            In Claude Code, type the skill's command with your clip, for example /clipr-layercut and the path to your video. In Claude Desktop, pick the Clipr skill from the + menu. In Codex, ask for it by name. Or just ask in plain words for a Layercut short. Claude then makes it on your computer.
+            In Claude Code, type the skill's command with your clip, for example /reelgen-layercut and the path to your video. In Claude Desktop, pick the ReelGen skill from the + menu. In Codex, ask for it by name. Or just ask in plain words for a Layercut short. Claude then makes it on your computer.
           </p>
         </details>
         <details>
@@ -115,7 +115,7 @@ export default function Faq() {
             Which AI app do I need?
           </summary>
           <p>
-            Claude Code or Claude Desktop on the Claude plan you already have, or Codex on a paid ChatGPT plan. Clipr sells no AI credits: your AI does the thinking on your plan, and Clipr does the heavy video work on your computer, so it uses few tokens.
+            Claude Code or Claude Desktop on the Claude plan you already have, or Codex on a paid ChatGPT plan. ReelGen sells no AI credits: your AI does the thinking on your plan, and ReelGen does the heavy video work on your computer, so it uses few tokens.
           </p>
         </details>
         <details>

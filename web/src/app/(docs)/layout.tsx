@@ -8,7 +8,7 @@ import "@/styles/docs.css";
 export const metadata: Metadata = baseMetadata;
 export { viewport } from "@/lib/site-meta";
 
-const pickOs = `(function(){var os=/Windows/i.test(navigator.userAgent)?"win":"mac";try{var s=localStorage.getItem("clipr-docs-os");if(s==="mac"||s==="win")os=s}catch(e){}document.documentElement.dataset.os=os})();`;
+const pickOs = `(function(){var os=/Windows/i.test(navigator.userAgent)?"win":"mac";try{var s=localStorage.getItem("reelgen-docs-os");if(s==="mac"||s==="win")os=s}catch(e){}document.documentElement.dataset.os=os})();`;
 
 export default function DocsLayout({ children }: { children: React.ReactNode }) {
   return (

@@ -1,0 +1,8 @@
+{
+  // The first preview link (clipr-preview) forwards to reelgen-preview, for people already sent it.
+  "name": "clipr-preview",
+  "main": "index.ts",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "preview_urls": false
+}

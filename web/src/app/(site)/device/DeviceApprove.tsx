@@ -41,7 +41,7 @@ export default function DeviceApprove() {
 
   return (
     <div className="k-acct-card" style={{ textAlign: "center", display: "grid", gap: 18 }}>
-      <h1 style={{ fontSize: 26 }}>Connect the Clipr app</h1>
+      <h1 style={{ fontSize: 26 }}>Connect the ReelGen app</h1>
       {code && (
         <p className="mono" style={{ fontSize: 30, letterSpacing: "0.12em", fontWeight: 600 }}>
           {code}

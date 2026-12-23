@@ -4,25 +4,25 @@ import LegalHeader from "@/components/site/LegalHeader";
 import SiteFooter from "@/components/site/SiteFooter";
 
 export const metadata: Metadata = {
-  "title": "Privacy Policy · Clipr",
-  "description": "What Clipr collects, what it does not, and how to ask us to delete your data.",
+  "title": "Privacy Policy · ReelGen",
+  "description": "What ReelGen collects, what it does not, and how to ask us to delete your data.",
   "alternates": {
     "canonical": "/privacy/"
   },
   "openGraph": {
-    "title": "Privacy Policy · Clipr",
-    "description": "What Clipr collects, what it does not, and how to ask us to delete your data.",
+    "title": "Privacy Policy · ReelGen",
+    "description": "What ReelGen collects, what it does not, and how to ask us to delete your data.",
     "type": "website",
     "url": "/privacy/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Privacy Policy · Clipr",
-    "description": "What Clipr collects, what it does not, and how to ask us to delete your data.",
+    "title": "Privacy Policy · ReelGen",
+    "description": "What ReelGen collects, what it does not, and how to ask us to delete your data.",
     "images": [
       "/og.jpg"
     ]
@@ -45,7 +45,7 @@ export default function PrivacyPage() {
         </p>
         <div className="k-legal-body">
           <p>
-            Clipr is built so your work stays on your computer. This page explains the little we do collect and why.
+            ReelGen is built so your work stays on your computer. This page explains the little we do collect and why.
           </p>
           <h2>
             What stays on your computer
@@ -87,7 +87,7 @@ export default function PrivacyPage() {
               <strong>
                 How you use this website
               </strong>
-              : pages you visit and buttons you click (download, buy, copy the install command). PostHog measures this so we can improve the site. The Meta Pixel (Facebook and Instagram) records the same visits and clicks in cookies, so we can see which of our ads work and show them to people likely to find Clipr useful.
+              : pages you visit and buttons you click (download, buy, copy the install command). PostHog measures this so we can improve the site. The Meta Pixel (Facebook and Instagram) records the same visits and clicks in cookies, so we can see which of our ads work and show them to people likely to find ReelGen useful.
             </li>
             <li>
               <strong>
@@ -158,15 +158,15 @@ export default function PrivacyPage() {
             How long we keep data
           </h2>
           <p>
-            We keep your account and purchase record while you own Clipr, and as long as tax law requires after that.
+            We keep your account and purchase record while you own ReelGen, and as long as tax law requires after that.
           </p>
           <h2>
             Your choices
           </h2>
           <p>
             You can ask us to see, correct or delete your data at any time by emailing{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             . Deleting your data also removes your Lifetime access, since the license is tied to your account.
           </p>
@@ -174,7 +174,7 @@ export default function PrivacyPage() {
             Children
           </h2>
           <p>
-            Clipr is not meant for children under 13, and we do not knowingly collect their data.
+            ReelGen is not meant for children under 13, and we do not knowingly collect their data.
           </p>
           <h2>
             Changes
@@ -185,8 +185,8 @@ export default function PrivacyPage() {
         </div>
         <p className="k-legal-ask">
           Questions about this page? Email{" "}
-          <a href="mailto:contact@clipr.lol">
-            contact@clipr.lol
+          <a href="mailto:contact@reelgenai.com">
+            contact@reelgenai.com
           </a>
           .
         </p>

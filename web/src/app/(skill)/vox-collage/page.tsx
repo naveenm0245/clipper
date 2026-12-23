@@ -5,24 +5,24 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Vox Collage: Story Films from a Topic or Script | Clipr",
+  "title": "Vox Collage: Story Films from a Topic or Script | ReelGen",
   "description": "Vox Collage turns a topic or script into a Vox-style story film: magazine cut-outs on paper, maps, charts and one blue word. One line in your AI.",
   "alternates": {
     "canonical": "/vox-collage/"
   },
   "openGraph": {
-    "title": "Vox Collage: Story Films from a Topic or Script | Clipr",
+    "title": "Vox Collage: Story Films from a Topic or Script | ReelGen",
     "description": "Vox Collage turns a topic or script into a Vox-style story film: magazine cut-outs on paper, maps, charts and one blue word. One line in your AI.",
     "type": "website",
     "url": "/vox-collage/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Vox Collage: Story Films from a Topic or Script | Clipr",
+    "title": "Vox Collage: Story Films from a Topic or Script | ReelGen",
     "description": "Vox Collage turns a topic or script into a Vox-style story film: magazine cut-outs on paper, maps, charts and one blue word. One line in your AI.",
     "images": [
       "/og.jpg"
@@ -34,14 +34,14 @@ export default function VoxCollagePage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What do I type?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The skill and your topic: /clipr-vox-collage how the Empire State Building went up in 410 days. Or paste your own script, or ask in plain words for a Vox Collage film about anything.\"}},{\"@type\":\"Question\",\"name\":\"Do I need a video of me?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Vox Collage is made from words. A voice recording and pictures are optional.\"}},{\"@type\":\"Question\",\"name\":\"Where do the pictures come from?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Six worlds (New York 1930s, Paris, a hospital town, a market street, a palace and an office district) and the pieces from its example films ship with Clipr. The pictures your story still needs are made in your own free Gemini account: with Claude in Chrome connected, your AI makes them there for you; without it, it gives you the prompts and you send it the pictures. Free Gemini has a daily image limit.\"}},{\"@type\":\"Question\",\"name\":\"Can it read the script out loud?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not by itself. Record your own voice reading the lines in order and give it the file: every scene then starts on its line. You can also make the recording elsewhere, for example on ElevenLabs, and send the file. Without a voice the film runs on its own timing with sound effects.\"}},{\"@type\":\"Question\",\"name\":\"How long is a film, and how long does it take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually 30 to 45 seconds: 8 to 12 scenes of 3 to 4 seconds. Rendering takes a few minutes, about a minute per 10 seconds of film for each format.\"}},{\"@type\":\"Question\",\"name\":\"Are the facts right?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It keeps one fact per scene and writes down its sources, and it shows you the story as a table before it makes any picture. Check the facts there before you say yes.\"}},{\"@type\":\"Question\",\"name\":\"Does it work on Windows?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Clipr runs on Mac and Windows, and Vox Collage needs no cut-out of a person. The films on this page were made on a Mac.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the result?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ask in plain words: another scene, other title words, a different world, music under it. Your AI edits the same project and builds again.\"}},{\"@type\":\"Question\",\"name\":\"Which AI apps does it work in?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code and Claude Desktop, on Mac and Windows. Clipr does not sell AI credits: the editing runs on your own plan.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my files?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The film is rendered on your computer, and your recording, pictures and the export stay there. Pictures made in Gemini are made in your own Google account.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Vox Collage\",\"item\":\"https://clipr.lol/vox-collage/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"What do I type?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The skill and your topic: /reelgen-vox-collage how the Empire State Building went up in 410 days. Or paste your own script, or ask in plain words for a Vox Collage film about anything.\"}},{\"@type\":\"Question\",\"name\":\"Do I need a video of me?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Vox Collage is made from words. A voice recording and pictures are optional.\"}},{\"@type\":\"Question\",\"name\":\"Where do the pictures come from?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Six worlds (New York 1930s, Paris, a hospital town, a market street, a palace and an office district) and the pieces from its example films ship with ReelGen. The pictures your story still needs are made in your own free Gemini account: with Claude in Chrome connected, your AI makes them there for you; without it, it gives you the prompts and you send it the pictures. Free Gemini has a daily image limit.\"}},{\"@type\":\"Question\",\"name\":\"Can it read the script out loud?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Not by itself. Record your own voice reading the lines in order and give it the file: every scene then starts on its line. You can also make the recording elsewhere, for example on ElevenLabs, and send the file. Without a voice the film runs on its own timing with sound effects.\"}},{\"@type\":\"Question\",\"name\":\"How long is a film, and how long does it take?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Usually 30 to 45 seconds: 8 to 12 scenes of 3 to 4 seconds. Rendering takes a few minutes, about a minute per 10 seconds of film for each format.\"}},{\"@type\":\"Question\",\"name\":\"Are the facts right?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It keeps one fact per scene and writes down its sources, and it shows you the story as a table before it makes any picture. Check the facts there before you say yes.\"}},{\"@type\":\"Question\",\"name\":\"Does it work on Windows?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"ReelGen runs on Mac and Windows, and Vox Collage needs no cut-out of a person. The films on this page were made on a Mac.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the result?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Ask in plain words: another scene, other title words, a different world, music under it. Your AI edits the same project and builds again.\"}},{\"@type\":\"Question\",\"name\":\"Which AI apps does it work in?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code and Claude Desktop, on Mac and Windows. ReelGen does not sell AI credits: the editing runs on your own plan.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my files?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The film is rendered on your computer, and your recording, pictures and the export stay there. Pictures made in Gemini are made in your own Google account.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Vox Collage\",\"item\":\"https://reelgenai.com/vox-collage/\"}]}]}" }} />
       <SkillHeader />
       <main data-astro-cid-h55xz666="">
         <section className="k-wrap lc-hero" data-astro-cid-h55xz666="">
           <div className="lc-hero-text" data-astro-cid-h55xz666="">
             <nav className="k-seo-crumbs" aria-label="Breadcrumb" data-astro-cid-h55xz666="">
               <a href="/" data-astro-cid-h55xz666="">
-                Clipr
+                ReelGen
               </a>
               <span aria-hidden="true" data-astro-cid-h55xz666="">
                 /
@@ -74,12 +74,12 @@ export default function VoxCollagePage() {
             <p className="lc-intro" data-astro-cid-h55xz666="">
               A story film on paper, built from words. Your topic or script becomes 8 to 12 scenes of 1960s magazine cut-outs: a world that builds itself, maps, charts and a newspaper, with one blue accent word on every scene. Type one line in Claude Code or Claude Desktop, and Vox Collage makes the film on your computer.
             </p>
-            <button type="button" className="lc-cmd" data-copy="/clipr-vox-collage how the Empire State Building went up in 410 days" aria-label="Copy the Vox Collage command" data-astro-cid-h55xz666="">
+            <button type="button" className="lc-cmd" data-copy="/reelgen-vox-collage how the Empire State Building went up in 410 days" aria-label="Copy the Vox Collage command" data-astro-cid-h55xz666="">
               <span className="lc-cmd-caret" aria-hidden="true" data-astro-cid-h55xz666="">
                 {">"}
               </span>
               <code data-astro-cid-h55xz666="">
-                {"/clipr-vox-collage how the Empire State Building went up in 410 days"}
+                {"/reelgen-vox-collage how the Empire State Building went up in 410 days"}
               </code>
               <span className="lc-cmd-copy" data-copy-label="" data-astro-cid-h55xz666="">
                 Copy
@@ -87,7 +87,7 @@ export default function VoxCollagePage() {
             </button>
             <div className="k-hero-cta lc-cta" data-astro-cid-h55xz666="">
               <a className="k-btn dark" href="/#pricing" data-astro-cid-h55xz666="">
-                Get Clipr →
+                Get ReelGen →
               </a>
               <a className="k-btn light" href="#before-after" data-astro-cid-h55xz666="">
                 See the film
@@ -321,7 +321,7 @@ export default function VoxCollagePage() {
                   It gets the pictures
                 </h3>
                 <p data-astro-cid-h55xz666="">
-                  Ready worlds and pieces ship with Clipr. What your story still needs is made in your own free Gemini, or from prompts it gives you.
+                  Ready worlds and pieces ship with ReelGen. What your story still needs is made in your own free Gemini, or from prompts it gives you.
                 </p>
               </div>
             </li>
@@ -466,13 +466,13 @@ export default function VoxCollagePage() {
               Vox Collage questions.
             </h2>
             <p data-astro-cid-h55xz666="">
-              More about Clipr on the{" "}
+              More about ReelGen on the{" "}
               <a href="/#faq" data-astro-cid-h55xz666="">
                 main FAQ
               </a>
               , or email{" "}
-              <a href="mailto:contact@clipr.lol" data-astro-cid-h55xz666="">
-                contact@clipr.lol
+              <a href="mailto:contact@reelgenai.com" data-astro-cid-h55xz666="">
+                contact@reelgenai.com
               </a>
               .
             </p>
@@ -483,7 +483,7 @@ export default function VoxCollagePage() {
                 What do I type?
               </summary>
               <p data-astro-cid-h55xz666="">
-                The skill and your topic: /clipr-vox-collage how the Empire State Building went up in 410 days. Or paste your own script, or ask in plain words for a Vox Collage film about anything.
+                The skill and your topic: /reelgen-vox-collage how the Empire State Building went up in 410 days. Or paste your own script, or ask in plain words for a Vox Collage film about anything.
               </p>
             </details>
             <details data-astro-cid-h55xz666="">
@@ -499,7 +499,7 @@ export default function VoxCollagePage() {
                 Where do the pictures come from?
               </summary>
               <p data-astro-cid-h55xz666="">
-                Six worlds (New York 1930s, Paris, a hospital town, a market street, a palace and an office district) and the pieces from its example films ship with Clipr. The pictures your story still needs are made in your own free Gemini account: with Claude in Chrome connected, your AI makes them there for you; without it, it gives you the prompts and you send it the pictures. Free Gemini has a daily image limit.
+                Six worlds (New York 1930s, Paris, a hospital town, a market street, a palace and an office district) and the pieces from its example films ship with ReelGen. The pictures your story still needs are made in your own free Gemini account: with Claude in Chrome connected, your AI makes them there for you; without it, it gives you the prompts and you send it the pictures. Free Gemini has a daily image limit.
               </p>
             </details>
             <details data-astro-cid-h55xz666="">
@@ -531,7 +531,7 @@ export default function VoxCollagePage() {
                 Does it work on Windows?
               </summary>
               <p data-astro-cid-h55xz666="">
-                Clipr runs on Mac and Windows, and Vox Collage needs no cut-out of a person. The films on this page were made on a Mac.
+                ReelGen runs on Mac and Windows, and Vox Collage needs no cut-out of a person. The films on this page were made on a Mac.
               </p>
             </details>
             <details data-astro-cid-h55xz666="">
@@ -547,7 +547,7 @@ export default function VoxCollagePage() {
                 Which AI apps does it work in?
               </summary>
               <p data-astro-cid-h55xz666="">
-                Claude Code and Claude Desktop, on Mac and Windows. Clipr does not sell AI credits: the editing runs on your own plan.
+                Claude Code and Claude Desktop, on Mac and Windows. ReelGen does not sell AI credits: the editing runs on your own plan.
               </p>
             </details>
             <details data-astro-cid-h55xz666="">
@@ -575,7 +575,7 @@ export default function VoxCollagePage() {
             </div>
             <div className="k-head-side" data-astro-cid-h55xz666="">
               <p data-astro-cid-h55xz666="">
-                Every skill comes with Clipr. Pick the one that fits the video you are making today.
+                Every skill comes with ReelGen. Pick the one that fits the video you are making today.
               </p>
             </div>
           </div>
@@ -699,7 +699,7 @@ export default function VoxCollagePage() {
             Vox Collage film.
           </h2>
           <p className="k-final-sub" data-astro-cid-h55xz666="">
-            Vox Collage comes with Clipr, together with Layercut, Spiral, Eclipse, Aurora, Explainer, Retro, Billboard and Wine. One payment for Lifetime, or monthly and yearly plans.
+            Vox Collage comes with ReelGen, together with Layercut, Spiral, Eclipse, Aurora, Explainer, Retro, Billboard and Wine. One payment for Lifetime, or monthly and yearly plans.
           </p>
           <div className="k-hero-cta" data-astro-cid-h55xz666="">
             <a className="k-btn dark" href="/#pricing" data-astro-cid-h55xz666="">

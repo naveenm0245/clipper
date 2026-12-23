@@ -10,7 +10,7 @@ export function init() {
     r.addEventListener(`click`, () => {
       e.dataset.os = r.dataset.setOs;
       try {
-        localStorage.setItem(`clipr-docs-os`, r.dataset.setOs ?? `mac`);
+        localStorage.setItem(`reelgen-docs-os`, r.dataset.setOs ?? `mac`);
       } catch {}
       n();
     });

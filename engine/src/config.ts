@@ -3,8 +3,8 @@ import { homedir } from "node:os";
 import { delimiter, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-// Product name: sets the data folder (Application Support/Clipr) and the export folder (Movies/Clipr).
-export const APP_NAME = process.env.REEL_APP_NAME ?? "Clipr";
+// Product name: sets the data folder (Application Support/ReelGen) and the export folder (Movies/ReelGen).
+export const APP_NAME = process.env.REEL_APP_NAME ?? "ReelGen";
 export const APP_SLUG = "reel-engine";
 export const VERSION = "0.1.0";
 

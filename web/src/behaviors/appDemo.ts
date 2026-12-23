@@ -4,7 +4,7 @@
 export function init() {
   var e = `Turn this podcast clip into a reel. Cut the dead air, word-by-word captions, put my b-roll on every herb she names, and labels for the key ideas.`,
     t = `Turn this podcast clip into a reel...`,
-    n = `Ask Clipr to cut, caption or make something`;
+    n = `Ask ReelGen to cut, caption or make something`;
   for (let r of document.querySelectorAll(`[data-app-demo]`)) {
     let i = r.querySelector(`.ad`),
       a = (e) => i.querySelector(e),

@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Aurora skill · Clipr Docs",
-  "description": "Aurora in Clipr: A word behind your head on every thought, gold karaoke captions and pull quotes. A real before and after, and the one line you type in your AI app.",
+  "title": "Aurora skill · ReelGen Docs",
+  "description": "Aurora in ReelGen: A word behind your head on every thought, gold karaoke captions and pull quotes. A real before and after, and the one line you type in your AI app.",
   "alternates": {
     "canonical": "/docs/skills/aurora/"
   },
   "openGraph": {
-    "title": "Aurora skill · Clipr Docs",
-    "description": "Aurora in Clipr: A word behind your head on every thought, gold karaoke captions and pull quotes. A real before and after, and the one line you type in your AI app.",
+    "title": "Aurora skill · ReelGen Docs",
+    "description": "Aurora in ReelGen: A word behind your head on every thought, gold karaoke captions and pull quotes. A real before and after, and the one line you type in your AI app.",
     "type": "website",
     "url": "/docs/skills/aurora/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Aurora skill · Clipr Docs",
-    "description": "Aurora in Clipr: A word behind your head on every thought, gold karaoke captions and pull quotes. A real before and after, and the one line you type in your AI app.",
+    "title": "Aurora skill · ReelGen Docs",
+    "description": "Aurora in ReelGen: A word behind your head on every thought, gold karaoke captions and pull quotes. A real before and after, and the one line you type in your AI app.",
     "images": [
       "/og.jpg"
     ]
@@ -238,10 +238,10 @@ export default function DocsSkillsAuroraPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"/clipr-aurora ~/Desktop/take1.mov"}
+                        {"/reelgen-aurora ~/Desktop/take1.mov"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="/clipr-aurora ~/Desktop/take1.mov" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="/reelgen-aurora ~/Desktop/take1.mov" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -270,7 +270,7 @@ export default function DocsSkillsAuroraPage() {
                   Get the video
                 </h3>
                 <p data-astro-cid-6obdzn55="">
-                  The MP4 is saved in Movies/Clipr (Videos\Clipr on Windows). Want a change? Say it in plain words and it edits the same project.
+                  The MP4 is saved in Movies/ReelGen (Videos\ReelGen on Windows). Want a change? Say it in plain words and it edits the same project.
                 </p>
               </div>
             </li>
@@ -329,8 +329,8 @@ export default function DocsSkillsAuroraPage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

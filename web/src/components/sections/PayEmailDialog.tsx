@@ -11,7 +11,7 @@ export default function PayEmailDialog() {
         </button>
         <img src={m("/logo.webp")} alt="" width="48" height="48" />
         <h2 id="k-payemail-title">
-          Get Clipr Lifetime
+          Get ReelGen Lifetime
         </h2>
         <p className="k-payemail-price" data-pay-email-price="" hidden>
           <b data-pay-email-now=""></b>

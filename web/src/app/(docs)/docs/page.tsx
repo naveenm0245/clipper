@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Add Clipr to your AI app · Clipr Docs",
-  "description": "Docs for the Clipr MCP: install it with one line on Mac or Windows, add it to Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, make your first short, and fix common problems.",
+  "title": "Add ReelGen to your AI app · ReelGen Docs",
+  "description": "Docs for the ReelGen MCP: install it with one line on Mac or Windows, add it to Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, make your first short, and fix common problems.",
   "alternates": {
     "canonical": "/docs/"
   },
   "openGraph": {
-    "title": "Add Clipr to your AI app · Clipr Docs",
-    "description": "Docs for the Clipr MCP: install it with one line on Mac or Windows, add it to Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, make your first short, and fix common problems.",
+    "title": "Add ReelGen to your AI app · ReelGen Docs",
+    "description": "Docs for the ReelGen MCP: install it with one line on Mac or Windows, add it to Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, make your first short, and fix common problems.",
     "type": "website",
     "url": "/docs/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Add Clipr to your AI app · Clipr Docs",
-    "description": "Docs for the Clipr MCP: install it with one line on Mac or Windows, add it to Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, make your first short, and fix common problems.",
+    "title": "Add ReelGen to your AI app · ReelGen Docs",
+    "description": "Docs for the ReelGen MCP: install it with one line on Mac or Windows, add it to Claude Code, Claude Desktop, Codex, OpenCode or Antigravity, make your first short, and fix common problems.",
     "images": [
       "/og.jpg"
     ]
@@ -144,10 +144,10 @@ export default function DocsPage() {
             Docs
           </p>
           <h1 data-astro-cid-avn6we46="">
-            Add Clipr to your AI app
+            Add ReelGen to your AI app
           </h1>
           <p className="dcs-lead" data-astro-cid-avn6we46="">
-            Clipr is an MCP: it gives your AI app video editing tools and 9 reel skills, and turns your raw clip into a finished short on your computer. It runs in the background when your AI app calls it. Install it once, and it works in Claude Code, Claude Desktop, Codex, OpenCode and Antigravity.
+            ReelGen is an MCP: it gives your AI app video editing tools and 9 reel skills, and turns your raw clip into a finished short on your computer. It runs in the background when your AI app calls it. Install it once, and it works in Claude Code, Claude Desktop, Codex, OpenCode and Antigravity.
           </p>
           <div className="dcs-tuts" data-astro-cid-avn6we46="">
             <a className="dcs-tut" href="/docs/tutorial/editor/" data-astro-cid-avn6we46="">
@@ -170,7 +170,7 @@ export default function DocsPage() {
             </a>
           </div>
           <h2 data-astro-cid-avn6we46="">
-            1. Install the Clipr MCP
+            1. Install the ReelGen MCP
           </h2>
           <ol className="dcs-steps" data-astro-cid-avn6we46="">
             <li className="dcs-step" data-astro-cid-avn6we46="">
@@ -188,10 +188,10 @@ export default function DocsPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"Read https://clipr.lol/mcp to install Clipr MCP"}
+                        {"Read https://reelgenai.com/mcp to install ReelGen MCP"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="Read https://clipr.lol/mcp to install Clipr MCP" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="Read https://reelgenai.com/mcp to install ReelGen MCP" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -213,10 +213,10 @@ export default function DocsPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"curl -fsSL https://clipr.lol/install-mcp.sh | bash"}
+                        {"curl -fsSL https://reelgenai.com/install-mcp.sh | bash"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="curl -fsSL https://clipr.lol/install-mcp.sh | bash" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="curl -fsSL https://reelgenai.com/install-mcp.sh | bash" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -228,10 +228,10 @@ export default function DocsPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"irm https://clipr.lol/install-mcp.ps1 | iex"}
+                        {"irm https://reelgenai.com/install-mcp.ps1 | iex"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="irm https://clipr.lol/install-mcp.ps1 | iex" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="irm https://reelgenai.com/install-mcp.ps1 | iex" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -244,7 +244,7 @@ export default function DocsPage() {
                   Approve it in the browser
                 </h3>
                 <p data-astro-cid-avn6we46="">
-                  The installer opens clipr.lol: sign in with the Google account you bought Clipr Lifetime with and click Approve. It then downloads Clipr MCP (about 320 MB) into your user folder and adds it to every AI app it finds. No Lifetime yet?{" "}
+                  The installer opens reelgenai.com: sign in with the Google account you bought ReelGen Lifetime with and click Approve. It then downloads ReelGen MCP (about 320 MB) into your user folder and adds it to every AI app it finds. No Lifetime yet?{" "}
                   <a href="/#pricing" data-astro-cid-avn6we46="">
                     Get it here
                   </a>
@@ -257,7 +257,7 @@ export default function DocsPage() {
             2. Open your AI app
           </h2>
           <p className="dcs-lead" data-astro-cid-avn6we46="">
-            The installer already added Clipr to the apps on your computer. Each page shows how to check it, add it by hand if needed, and make your first short.
+            The installer already added ReelGen to the apps on your computer. Each page shows how to check it, add it by hand if needed, and make your first short.
           </p>
           <div className="dcs-apps" data-astro-cid-avn6we46="">
             <a className="dcs-app" href="/docs/claude-code/" data-astro-cid-avn6we46="">
@@ -341,7 +341,7 @@ export default function DocsPage() {
                   Start a new chat and give it your clip
                 </h3>
                 <p data-astro-cid-avn6we46="">
-                  Apps load new tools only in a new chat (quit and reopen Claude Desktop and Antigravity). Ask in plain words, or use a skill command. The first time, your AI app opens the browser so you sign in to Clipr with Google, once.
+                  Apps load new tools only in a new chat (quit and reopen Claude Desktop and Antigravity). Ask in plain words, or use a skill command. The first time, your AI app opens the browser so you sign in to ReelGen with Google, once.
                 </p>
                 <div className="dc-code">
                   <p className="dc-where">
@@ -361,46 +361,46 @@ export default function DocsPage() {
                 <p data-astro-cid-avn6we46="">
                   The 9 skills:{" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-layercut"}
+                    {"/reelgen-layercut"}
                   </code>
                   {" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-spiral"}
+                    {"/reelgen-spiral"}
                   </code>
                   {" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-eclipse"}
+                    {"/reelgen-eclipse"}
                   </code>
                   {" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-aurora"}
+                    {"/reelgen-aurora"}
                   </code>
                   {" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-explainer"}
+                    {"/reelgen-explainer"}
                   </code>
                   {" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-retro"}
+                    {"/reelgen-retro"}
                   </code>
                   {" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-billboard"}
+                    {"/reelgen-billboard"}
                   </code>
                   {" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-wine"}
+                    {"/reelgen-wine"}
                   </code>
                   {" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-vox-collage"}
+                    {"/reelgen-vox-collage"}
                   </code>
-                  . Give a video with no style and you get Layercut. The finished MP4 is saved in Movies/Clipr (Videos\Clipr on Windows).
+                  . Give a video with no style and you get Layercut. The finished MP4 is saved in Movies/ReelGen (Videos\ReelGen on Windows).
                 </p>
                 <p data-astro-cid-avn6we46="">
                   Vox Collage takes a topic or your script instead of a clip:{" "}
                   <code data-astro-cid-avn6we46="">
-                    {"/clipr-vox-collage How the Empire State Building was built in 410 days"}
+                    {"/reelgen-vox-collage How the Empire State Building was built in 410 days"}
                   </code>
                   .{" "}
                   <a href="/docs/skills/" data-astro-cid-avn6we46="">
@@ -421,7 +421,7 @@ export default function DocsPage() {
                   Edit in any creator's style
                 </h3>
                 <p data-astro-cid-avn6we46="">
-                  Give your AI app a creator's Instagram or YouTube profile, or a few reels you love. Clipr studies their cuts, captions and shots, and every edit after that follows their style.{" "}
+                  Give your AI app a creator's Instagram or YouTube profile, or a few reels you love. ReelGen studies their cuts, captions and shots, and every edit after that follows their style.{" "}
                   <a href="/docs/clone/" data-astro-cid-avn6we46="">
                     How it works
                   </a>
@@ -451,19 +451,19 @@ export default function DocsPage() {
           <div className="dcs-faq" data-astro-cid-avn6we46="">
             <details data-astro-cid-avn6we46="">
               <summary data-astro-cid-avn6we46="">
-                The Clipr tools don't show up
+                The ReelGen tools don't show up
               </summary>
               <p data-astro-cid-avn6we46="">
-                Start a new chat (or quit and reopen Claude Desktop and Antigravity): apps load new tools only at the start. Still missing? Run the setup again; it adds Clipr to every AI app on the computer and prints one line per app.
+                Start a new chat (or quit and reopen Claude Desktop and Antigravity): apps load new tools only at the start. Still missing? Run the setup again; it adds ReelGen to every AI app on the computer and prints one line per app.
                 <br />
                 Mac (Terminal):{" "}
                 <code>
-                  {"\"$HOME/Library/Application Support/Clipr MCP/app/Clipr MCP.app/Contents/MacOS/Clipr MCP\" --setup-mcp"}
+                  {"\"$HOME/Library/Application Support/ReelGen MCP/app/ReelGen MCP.app/Contents/MacOS/ReelGen MCP\" --setup-mcp"}
                 </code>
                 <br />
                 Windows (PowerShell):{" "}
                 <code>
-                  {"& \"$env:LOCALAPPDATA\\Programs\\Clipr MCP\\Clipr MCP.exe\" --setup-mcp"}
+                  {"& \"$env:LOCALAPPDATA\\Programs\\ReelGen MCP\\ReelGen MCP.exe\" --setup-mcp"}
                 </code>
               </p>
             </details>
@@ -472,15 +472,15 @@ export default function DocsPage() {
                 “Signed out. Call sign_in”
               </summary>
               <p data-astro-cid-avn6we46="">
-                Normal the first time. Your AI app calls sign_in and your browser opens: sign in with the Google account you bought Clipr with. Then it carries on by itself.
+                Normal the first time. Your AI app calls sign_in and your browser opens: sign in with the Google account you bought ReelGen with. Then it carries on by itself.
               </p>
             </details>
             <details data-astro-cid-avn6we46="">
               <summary data-astro-cid-avn6we46="">
-                “This account has no Clipr Lifetime”
+                “This account has no ReelGen Lifetime”
               </summary>
               <p data-astro-cid-avn6we46="">
-                You signed in with a different Google account from the one you bought with. Ask your AI app to sign in to Clipr again and pick the right account.
+                You signed in with a different Google account from the one you bought with. Ask your AI app to sign in to ReelGen again and pick the right account.
               </p>
             </details>
             <details data-astro-cid-avn6we46="">
@@ -488,12 +488,12 @@ export default function DocsPage() {
                 It asks for permission at every step
               </summary>
               <p data-astro-cid-avn6we46="">
-                Each app has a setting to allow Clipr' tools once. See the “without asking at every step” part of your app's page; the installer sets it for you.
+                Each app has a setting to allow ReelGen' tools once. See the “without asking at every step” part of your app's page; the installer sets it for you.
               </p>
             </details>
             <details data-astro-cid-avn6we46="">
               <summary data-astro-cid-avn6we46="">
-                “Clipr MCP could not start”
+                “ReelGen MCP could not start”
               </summary>
               <p data-astro-cid-avn6we46="">
                 Run the install command again (it replaces the files and fixes the entries), then start a new chat.
@@ -512,7 +512,7 @@ export default function DocsPage() {
                 Where is my video?
               </summary>
               <p data-astro-cid-avn6we46="">
-                In Movies/Clipr on Mac and Videos\Clipr on Windows. Your AI app also tells you the exact path when the export is done.
+                In Movies/ReelGen on Mac and Videos\ReelGen on Windows. Your AI app also tells you the exact path when the export is done.
               </p>
             </details>
           </div>
@@ -523,13 +523,13 @@ export default function DocsPage() {
             <li className="dcs-step" data-astro-cid-avn6we46="">
               <div className="dcs-step-body" data-astro-cid-avn6we46="">
                 <h3 data-astro-cid-avn6we46="">
-                  Remove Clipr MCP
+                  Remove ReelGen MCP
                 </h3>
                 <p data-os-only="mac" data-astro-cid-avn6we46="">
-                  Delete its folder. Your finished videos in Movies/Clipr stay.
+                  Delete its folder. Your finished videos in Movies/ReelGen stay.
                 </p>
                 <p data-os-only="win" data-astro-cid-avn6we46="">
-                  Open Settings → Apps → Installed apps, find Clipr MCP and choose Uninstall. Your finished videos in Videos\Clipr stay.
+                  Open Settings → Apps → Installed apps, find ReelGen MCP and choose Uninstall. Your finished videos in Videos\ReelGen stay.
                 </p>
                 <div data-os-only="mac" data-astro-cid-avn6we46="">
                   <div className="dc-code">
@@ -539,10 +539,10 @@ export default function DocsPage() {
                     <div className="dc-box">
                       <pre>
                         <code>
-                          {"rm -rf \"$HOME/Library/Application Support/Clipr MCP\""}
+                          {"rm -rf \"$HOME/Library/Application Support/ReelGen MCP\""}
                         </code>
                       </pre>
-                      <button type="button" className="dc-copy" data-copy={"rm -rf \"$HOME/Library/Application Support/Clipr MCP\""} aria-label="Copy">
+                      <button type="button" className="dc-copy" data-copy={"rm -rf \"$HOME/Library/Application Support/ReelGen MCP\""} aria-label="Copy">
                         Copy
                       </button>
                     </div>
@@ -558,7 +558,7 @@ export default function DocsPage() {
                 <p data-astro-cid-avn6we46="">
                   For Claude Code, Codex and Antigravity, run these (one per app you use). For Claude Desktop and OpenCode, delete the{" "}
                   <code data-astro-cid-avn6we46="">
-                    {"clipr"}
+                    {"reelgen"}
                   </code>
                   {" "}entry from the settings file shown on their pages.
                 </p>
@@ -569,10 +569,10 @@ export default function DocsPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"claude mcp remove clipr -s user\ncodex mcp remove clipr\nagy mcp remove clipr"}
+                        {"claude mcp remove reelgen -s user\ncodex mcp remove reelgen\nagy mcp remove reelgen"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy={"claude mcp remove clipr -s user\ncodex mcp remove clipr\nagy mcp remove clipr"} aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy={"claude mcp remove reelgen -s user\ncodex mcp remove reelgen\nagy mcp remove reelgen"} aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -582,8 +582,8 @@ export default function DocsPage() {
           </ol>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

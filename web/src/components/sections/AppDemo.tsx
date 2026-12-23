@@ -20,7 +20,7 @@ export default function AppDemo() {
         </div>
         <figure className="k-demo-frame">
           <div className="ad-fit" data-app-demo="" data-astro-cid-sydidzed="">
-            <div className="ad" data-stage="0" aria-label="The Clipr editor turning a podcast clip into a 51 second reel, then playing it" data-astro-cid-sydidzed="">
+            <div className="ad" data-stage="0" aria-label="The ReelGen editor turning a podcast clip into a 51 second reel, then playing it" data-astro-cid-sydidzed="">
               <header className="ad-head" data-astro-cid-sydidzed="">
                 <img className="ad-logo" src={m("/logo.webp")} alt="" data-astro-cid-sydidzed="" />
                 <span className="ad-home" data-astro-cid-sydidzed="">
@@ -941,7 +941,7 @@ export default function AppDemo() {
                 </div>
                 <div className="ad-input" data-astro-cid-sydidzed="">
                   <span className="ad-ph-text" data-input="" data-astro-cid-sydidzed="">
-                    Ask Clipr to cut, caption or make something
+                    Ask ReelGen to cut, caption or make something
                   </span>
                   <span className="ad-in-row" data-astro-cid-sydidzed="">
                     <span className="clip" data-astro-cid-sydidzed="">

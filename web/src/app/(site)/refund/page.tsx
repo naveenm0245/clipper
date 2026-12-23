@@ -4,25 +4,25 @@ import LegalHeader from "@/components/site/LegalHeader";
 import SiteFooter from "@/components/site/SiteFooter";
 
 export const metadata: Metadata = {
-  "title": "Refund Policy · Clipr",
-  "description": "Clipr Lifetime is a one-time purchase and all sales are final.",
+  "title": "Refund Policy · ReelGen",
+  "description": "ReelGen Lifetime is a one-time purchase and all sales are final.",
   "alternates": {
     "canonical": "/refund/"
   },
   "openGraph": {
-    "title": "Refund Policy · Clipr",
-    "description": "Clipr Lifetime is a one-time purchase and all sales are final.",
+    "title": "Refund Policy · ReelGen",
+    "description": "ReelGen Lifetime is a one-time purchase and all sales are final.",
     "type": "website",
     "url": "/refund/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Refund Policy · Clipr",
-    "description": "Clipr Lifetime is a one-time purchase and all sales are final.",
+    "title": "Refund Policy · ReelGen",
+    "description": "ReelGen Lifetime is a one-time purchase and all sales are final.",
     "images": [
       "/og.jpg"
     ]
@@ -45,14 +45,14 @@ export default function RefundPage() {
         </p>
         <div className="k-legal-body">
           <p>
-            Clipr Lifetime is a one-time purchase of software that unlocks as soon as you pay.
+            ReelGen Lifetime is a one-time purchase of software that unlocks as soon as you pay.
           </p>
           <h2>
             All sales are final
           </h2>
           <ul>
             <li>
-              We do not offer refunds on Clipr Lifetime, for any reason, once the payment has gone through.
+              We do not offer refunds on ReelGen Lifetime, for any reason, once the payment has gone through.
             </li>
             <li>
               This includes change of mind, not using the app, or not having Claude Code or Codex set up.
@@ -66,10 +66,10 @@ export default function RefundPage() {
           </h2>
           <ul>
             <li>
-              You download Clipr after you buy. Before you pay, check you have macOS 12 or later or Windows 10 or 11, and Claude Code or Codex.
+              You download ReelGen after you buy. Before you pay, check you have macOS 12 or later or Windows 10 or 11, and Claude Code or Codex.
             </li>
             <li>
-              Make sure you have Claude Code or Codex installed and signed in. Clipr needs one of them to edit.
+              Make sure you have Claude Code or Codex installed and signed in. ReelGen needs one of them to edit.
             </li>
             <li>
               Check that it runs on your Mac or Windows computer.
@@ -88,16 +88,16 @@ export default function RefundPage() {
           </ul>
           <p>
             For anything else, email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}from the email you bought with. Please contact us before opening a dispute with your bank.
           </p>
         </div>
         <p className="k-legal-ask">
           Questions about this page? Email{" "}
-          <a href="mailto:contact@clipr.lol">
-            contact@clipr.lol
+          <a href="mailto:contact@reelgenai.com">
+            contact@reelgenai.com
           </a>
           .
         </p>

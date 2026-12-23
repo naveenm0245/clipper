@@ -2,7 +2,7 @@ import api from "../../api/src/index";
 
 type Env = { ASSETS: Fetcher; ACCESS_KEY: string } & Parameters<typeof api.fetch>[1];
 
-const COOKIE = "clipr_preview";
+const COOKIE = "reelgen_preview";
 const hidden = { "x-robots-tag": "noindex, nofollow, noarchive", "referrer-policy": "same-origin" };
 
 // Hash of the key, kept per isolate: the cookie holds this, never the key itself.

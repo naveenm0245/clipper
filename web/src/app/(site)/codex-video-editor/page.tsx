@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Codex Video Editor: Edit Videos with OpenAI Codex | Clipr",
-  "description": "Use OpenAI Codex as your video editor. Clipr lets Codex cut, caption and animate your footage on a real timeline. Mac and Windows.",
+  "title": "Codex Video Editor: Edit Videos with OpenAI Codex | ReelGen",
+  "description": "Use OpenAI Codex as your video editor. ReelGen lets Codex cut, caption and animate your footage on a real timeline. Mac and Windows.",
   "alternates": {
     "canonical": "/codex-video-editor/"
   },
   "openGraph": {
-    "title": "Codex Video Editor: Edit Videos with OpenAI Codex | Clipr",
-    "description": "Use OpenAI Codex as your video editor. Clipr lets Codex cut, caption and animate your footage on a real timeline. Mac and Windows.",
+    "title": "Codex Video Editor: Edit Videos with OpenAI Codex | ReelGen",
+    "description": "Use OpenAI Codex as your video editor. ReelGen lets Codex cut, caption and animate your footage on a real timeline. Mac and Windows.",
     "type": "website",
     "url": "/codex-video-editor/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Codex Video Editor: Edit Videos with OpenAI Codex | Clipr",
-    "description": "Use OpenAI Codex as your video editor. Clipr lets Codex cut, caption and animate your footage on a real timeline. Mac and Windows.",
+    "title": "Codex Video Editor: Edit Videos with OpenAI Codex | ReelGen",
+    "description": "Use OpenAI Codex as your video editor. ReelGen lets Codex cut, caption and animate your footage on a real timeline. Mac and Windows.",
     "images": [
       "/og.jpg"
     ]
@@ -34,12 +34,12 @@ export default function CodexVideoEditorPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Which AI agents does Clipr work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}},{\"@type\":\"Question\",\"name\":\"Which formats can I export?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"MP4 or WebM, in 16:9, 9:16, 1:1 or 4:5.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit videos with Codex\",\"item\":\"https://clipr.lol/codex-video-editor/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Which AI agents does ReelGen work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}},{\"@type\":\"Question\",\"name\":\"Which formats can I export?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"MP4 or WebM, in 16:9, 9:16, 1:1 or 4:5.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit videos with Codex\",\"item\":\"https://reelgenai.com/codex-video-editor/\"}]}]}" }} />
       <SeoHeader />
       <main className="k-seo">
         <nav className="k-seo-crumbs" aria-label="Breadcrumb">
           <a href="/">
-            Clipr
+            ReelGen
           </a>
           <span aria-hidden="true">
             /
@@ -59,11 +59,11 @@ export default function CodexVideoEditorPage() {
             Your Codex plan, a real video timeline.
           </p>
           <p className="k-seo-intro">
-            If you already use OpenAI Codex, you already have a video editor. Clipr connects Codex to a desktop timeline with skills for cutting, captions, motion graphics, colour and sound. Type what you want in plain words and watch the edit land on the timeline.
+            If you already use OpenAI Codex, you already have a video editor. ReelGen connects Codex to a desktop timeline with skills for cutting, captions, motion graphics, colour and sound. Type what you want in plain words and watch the edit land on the timeline.
           </p>
           <div className="k-hero-cta">
             <a className="k-btn dark" href="/#pricing">
-              Get Clipr
+              Get ReelGen
             </a>
             <a className="k-btn light" href="/">
               See how it works
@@ -180,7 +180,7 @@ export default function CodexVideoEditorPage() {
             No extra AI subscription
           </h2>
           <p>
-            Clipr does not sell AI credits. Codex does the editing under your own account, and Clipr gives it the tools and the timeline to do it well.
+            ReelGen does not sell AI credits. Codex does the editing under your own account, and ReelGen gives it the tools and the timeline to do it well.
           </p>
         </section>
         <section className="k-seo-block k-seo-text">
@@ -198,10 +198,10 @@ export default function CodexVideoEditorPage() {
           <div className="k-faq-list">
             <details>
               <summary>
-                Which AI agents does Clipr work with?
+                Which AI agents does ReelGen work with?
               </summary>
               <p>
-                Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.
+                Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.
               </p>
             </details>
             <details>
@@ -232,7 +232,7 @@ export default function CodexVideoEditorPage() {
         </section>
         <section className="k-seo-block" aria-labelledby="more">
           <h2 id="more">
-            More ways to use Clipr
+            More ways to use ReelGen
           </h2>
           <ul className="k-seo-more">
             <li>

@@ -14,7 +14,7 @@ export default function Tokens() {
           More editing, fewer Claude tokens.
         </h2>
         <p data-astro-cid-els44oxb="">
-          Clipr does the heavy lifting on your computer, so Claude spends its tokens on decisions, not on watching your video.
+          ReelGen does the heavy lifting on your computer, so Claude spends its tokens on decisions, not on watching your video.
         </p>
       </div>
       <div className="tk" data-astro-cid-els44oxb="">
@@ -62,7 +62,7 @@ export default function Tokens() {
             <span className="tk-name" data-astro-cid-els44oxb="">
               <img className="tk-mascot" src={m("/logo.webp")} alt="" aria-hidden="true" width="72" height="72" loading="lazy" data-astro-cid-els44oxb="" />
               <span className="tk-who" data-astro-cid-els44oxb="">
-                Claude with Clipr
+                Claude with ReelGen
               </span>
             </span>
             <span className="tk-tag light" data-astro-cid-els44oxb="">
@@ -101,7 +101,7 @@ export default function Tokens() {
         </article>
       </div>
       <p className="tk-note" data-astro-cid-els44oxb="">
-        Your Claude plan lasts longer, and a short is done before you hit the limit. Claude does the thinking; Clipr does the heavy video work on your computer.
+        Your Claude plan lasts longer, and a short is done before you hit the limit. Claude does the thinking; ReelGen does the heavy video work on your computer.
       </p>
     </section>
   );

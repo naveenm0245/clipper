@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Layercut skill · Clipr Docs",
-  "description": "Layercut in Clipr: A silver word behind your head, plates, charts and a 3D fly-through. A real before and after, and the one line you type in your AI app.",
+  "title": "Layercut skill · ReelGen Docs",
+  "description": "Layercut in ReelGen: A silver word behind your head, plates, charts and a 3D fly-through. A real before and after, and the one line you type in your AI app.",
   "alternates": {
     "canonical": "/docs/skills/layercut/"
   },
   "openGraph": {
-    "title": "Layercut skill · Clipr Docs",
-    "description": "Layercut in Clipr: A silver word behind your head, plates, charts and a 3D fly-through. A real before and after, and the one line you type in your AI app.",
+    "title": "Layercut skill · ReelGen Docs",
+    "description": "Layercut in ReelGen: A silver word behind your head, plates, charts and a 3D fly-through. A real before and after, and the one line you type in your AI app.",
     "type": "website",
     "url": "/docs/skills/layercut/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Layercut skill · Clipr Docs",
-    "description": "Layercut in Clipr: A silver word behind your head, plates, charts and a 3D fly-through. A real before and after, and the one line you type in your AI app.",
+    "title": "Layercut skill · ReelGen Docs",
+    "description": "Layercut in ReelGen: A silver word behind your head, plates, charts and a 3D fly-through. A real before and after, and the one line you type in your AI app.",
     "images": [
       "/og.jpg"
     ]
@@ -424,10 +424,10 @@ export default function DocsSkillsLayercutPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"/clipr-layercut ~/Desktop/take1.mov"}
+                        {"/reelgen-layercut ~/Desktop/take1.mov"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="/clipr-layercut ~/Desktop/take1.mov" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="/reelgen-layercut ~/Desktop/take1.mov" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -456,7 +456,7 @@ export default function DocsSkillsLayercutPage() {
                   Get the video
                 </h3>
                 <p data-astro-cid-6obdzn55="">
-                  The MP4 is saved in Movies/Clipr (Videos\Clipr on Windows). Want a change? Say it in plain words and it edits the same project.
+                  The MP4 is saved in Movies/ReelGen (Videos\ReelGen on Windows). Want a change? Say it in plain words and it edits the same project.
                 </p>
               </div>
             </li>
@@ -469,7 +469,7 @@ export default function DocsSkillsLayercutPage() {
               <strong data-astro-cid-6obdzn55="">
                 A word behind your head.
               </strong>
-              {" "}Clipr cuts you out of the frame, so a big word sits between you and the wall. A new word on every thought, picked from what you say.
+              {" "}ReelGen cuts you out of the frame, so a big word sits between you and the wall. A new word on every thought, picked from what you say.
             </li>
             <li data-astro-cid-6obdzn55="">
               <strong data-astro-cid-6obdzn55="">
@@ -515,8 +515,8 @@ export default function DocsSkillsLayercutPage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

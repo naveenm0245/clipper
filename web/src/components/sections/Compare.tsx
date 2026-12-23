@@ -14,13 +14,13 @@ export default function Compare() {
           Why not just use CapCut or hire an editor?
         </h2>
         <p data-astro-cid-gqewklg5="">
-          Clipr does the whole edit for you like an editor would, keeps every cut in your hands like an app, and Lifetime is one payment.
+          ReelGen does the whole edit for you like an editor would, keeps every cut in your hands like an app, and Lifetime is one payment.
         </p>
       </div>
       <div className="cmp-wrap" data-astro-cid-gqewklg5="">
         <table className="cmp" data-astro-cid-gqewklg5="">
           <caption className="cmp-sr" data-astro-cid-gqewklg5="">
-            Clipr compared with CapCut, Descript, Opus Clip and a freelance editor
+            ReelGen compared with CapCut, Descript, Opus Clip and a freelance editor
           </caption>
           <colgroup data-astro-cid-gqewklg5="">
             <col style={{ width: "17%" }} data-astro-cid-gqewklg5="" />
@@ -66,7 +66,7 @@ export default function Compare() {
               <th scope="col" className="us" data-astro-cid-gqewklg5="">
                 <span className="cmp-name" data-astro-cid-gqewklg5="">
                   <img src={m("/logo.webp")} alt="" width="32" height="32" data-astro-cid-gqewklg5="" />
-                  Clipr
+                  ReelGen
                 </span>
                 <span className="cmp-price" data-astro-cid-gqewklg5="">
                   <s data-cmp-full="" hidden data-astro-cid-gqewklg5="">
@@ -518,7 +518,7 @@ export default function Compare() {
           </span>
           <span className="cmp-name" data-astro-cid-gqewklg5="">
             <img src={m("/logo.webp")} alt="" width="32" height="32" data-astro-cid-gqewklg5="" />
-            Clipr
+            ReelGen
           </span>
           <span className="cmp-price" data-astro-cid-gqewklg5="">
             <s data-cmp-full="" hidden data-astro-cid-gqewklg5="">
@@ -548,7 +548,7 @@ export default function Compare() {
             </i>
             <span data-astro-cid-gqewklg5="">
               <span className="cmp-sr" data-astro-cid-gqewklg5="">
-                Clipr:{" "}
+                ReelGen:{" "}
               </span>
               Once, every update included
             </span>
@@ -642,7 +642,7 @@ export default function Compare() {
             </i>
             <span data-astro-cid-gqewklg5="">
               <span className="cmp-sr" data-astro-cid-gqewklg5="">
-                Clipr:{" "}
+                ReelGen:{" "}
               </span>
               Cuts, captions, motion, music and colour
             </span>
@@ -727,7 +727,7 @@ export default function Compare() {
             </i>
             <span data-astro-cid-gqewklg5="">
               <span className="cmp-sr" data-astro-cid-gqewklg5="">
-                Clipr:{" "}
+                ReelGen:{" "}
               </span>
               From their latest reels
             </span>
@@ -812,7 +812,7 @@ export default function Compare() {
             </i>
             <span data-astro-cid-gqewklg5="">
               <span className="cmp-sr" data-astro-cid-gqewklg5="">
-                Clipr:{" "}
+                ReelGen:{" "}
               </span>
               Real timeline
             </span>
@@ -897,7 +897,7 @@ export default function Compare() {
             </i>
             <span data-astro-cid-gqewklg5="">
               <span className="cmp-sr" data-astro-cid-gqewklg5="">
-                Clipr:{" "}
+                ReelGen:{" "}
               </span>
               Stays on your computer
             </span>

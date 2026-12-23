@@ -23,7 +23,7 @@ export function Home(p: {
       <aside className="side">
         <div className="brand">
           <I.Mark />
-          <span>Clipr</span>
+          <span>ReelGen</span>
         </div>
         <label className="side-search">
           <I.Search size={16} />
@@ -296,7 +296,7 @@ const aiReady = (a: AccountState | null) =>
   !!a &&
   (a.mode === "own" ? a.apps.desktop.connected || a.apps.code.connected : a.mode === "code" ? a.claudeCode.signedIn : a.direct || !!a.me);
 const aiTitle = (a: AccountState | null) =>
-  !a ? "AI" : a.mode === "code" ? "Your Claude plan" : a.mode === "own" ? (a.apps.desktop.connected ? "Claude Desktop" : a.apps.code.connected ? "Claude Code" : "Your own Claude") : "Clipr AI";
+  !a ? "AI" : a.mode === "code" ? "Your Claude plan" : a.mode === "own" ? (a.apps.desktop.connected ? "Claude Desktop" : a.apps.code.connected ? "Claude Code" : "Your own Claude") : "ReelGen AI";
 const aiNote = (a: AccountState | null) =>
   !a
     ? ""

@@ -1,7 +1,7 @@
 # Used by scripts/package.ts, which fills build/stage first.
-appId: lol.clipr.desktop
-productName: Clipr
-artifactName: Clipr-${version}-${arch}.${ext}
+appId: com.reelgenai.desktop
+productName: ReelGen
+artifactName: ReelGen-${version}-${arch}.${ext}
 directories: { app: build/stage/app, output: dist, buildResources: build }
 npmRebuild: false
 electronLanguages: [en]
@@ -23,4 +23,4 @@ mac:
   signIgnore: ['\.(pak|ttf|txt|md|json|js|ts|jpg|mp4|png|icns|asar|bin|dat|nib|html|css|plist|strings)$']
   notarize: false
   extendInfo:
-    NSAppleEventsUsageDescription: Clipr restarts the Claude app after connecting to it.
+    NSAppleEventsUsageDescription: ReelGen restarts the Claude app after connecting to it.

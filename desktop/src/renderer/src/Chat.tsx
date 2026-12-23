@@ -40,7 +40,7 @@ export function Chat(p: { tab: Tab; send: (text: string) => void; answer: (q: Qu
           <div className="chat-empty">
             <I.Mark size={40} />
             <h3>What should we change?</h3>
-            <p>Say it the way you would to an editor. Clipr cuts, captions and restyles this video for you.</p>
+            <p>Say it the way you would to an editor. ReelGen cuts, captions and restyles this video for you.</p>
             {["Tighten the pacing and cut the pauses", "Add captions", "Add music under my voice", "Make a 30 second version"].map((s) => (
               <button key={s} className="suggest" onClick={() => p.send(s)}>
                 {s}
@@ -175,7 +175,7 @@ function ChatBox(p: { busy: boolean; send: (t: string) => void; stop: () => void
       )}
       <textarea
         rows={2}
-        placeholder="Ask Clipr to change something"
+        placeholder="Ask ReelGen to change something"
         value={text}
         onChange={(e) => setText(e.target.value)}
         onKeyDown={(e) => {

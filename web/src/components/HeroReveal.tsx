@@ -27,7 +27,7 @@ const SKILLS: Skill[] = [
 
 type Token = { word: string } | { slot: number };
 const SENTENCE: Token[] =
-  "Give Claude your raw clip. Clipr [0] cuts the dead air, [1] sets premium type, [2] builds motion graphics, [3] adds sound effects [4] and moves the camera on every beat."
+  "Give Claude your raw clip. ReelGen [0] cuts the dead air, [1] sets premium type, [2] builds motion graphics, [3] adds sound effects [4] and moves the camera on every beat."
     .split(" ")
     .map((w) => {
       const s = w.match(/^\[(\d)\]$/);
@@ -174,7 +174,7 @@ function Intro({ style }: { style?: Parameters<typeof motion.div>[0]["style"] })
     <motion.div className="k-hero hr-intro" style={style}>
       <div className="k-pills">
         <a className="k-mcp-pill" href="#mcp">
-          <b>New</b>The Clipr MCP for Claude is here<span aria-hidden="true">→</span>
+          <b>New</b>The ReelGen MCP for Claude is here<span aria-hidden="true">→</span>
         </a>
         <p className="k-best">
           <b>Best</b>AI editor for short-form video: Reels, Shorts and TikTok
@@ -193,10 +193,10 @@ function Intro({ style }: { style?: Parameters<typeof motion.div>[0]["style"] })
         <span className="hl-accent">superpowers.</span>
       </h1>
       <p className="k-sub">
-        Add Clipr to Claude or ChatGPT once. Give it your raw, unedited short clip and get back a finished short: motion graphics, sound effects and
+        Add ReelGen to Claude or ChatGPT once. Give it your raw, unedited short clip and get back a finished short: motion graphics, sound effects and
         premium typography, made on your computer.
       </p>
-      <ul className="k-wins" aria-label="Why Clipr">
+      <ul className="k-wins" aria-label="Why ReelGen">
         <li>
           <img src={m("/claude.svg")} alt="" aria-hidden="true" width="28" height="28" />
           Inside Claude or ChatGPT, via MCP
@@ -255,7 +255,7 @@ function LayersCard({ skills, cardRefs, cardOpacity }: { skills: Skill[]; cardRe
             </figure>
           ))}
         </div>
-        <div className="k-dark-bar">✦ Every Clipr skill builds all five, from one raw clip.</div>
+        <div className="k-dark-bar">✦ Every ReelGen skill builds all five, from one raw clip.</div>
       </div>
     </section>
   );

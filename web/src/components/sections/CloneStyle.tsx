@@ -50,7 +50,7 @@ export default function CloneStyle() {
                     Paste a creator
                   </strong>
                   <p data-astro-cid-6ogmay5r="">
-                    Clipr scans their 5 latest reels.
+                    ReelGen scans their 5 latest reels.
                   </p>
                 </div>
               </li>
@@ -60,7 +60,7 @@ export default function CloneStyle() {
                 </b>
                 <div data-astro-cid-6ogmay5r="">
                   <strong data-astro-cid-6ogmay5r="">
-                    Clipr learns the edit
+                    ReelGen learns the edit
                   </strong>
                   <p data-astro-cid-6ogmay5r="">
                     Each skill studies one part of it.

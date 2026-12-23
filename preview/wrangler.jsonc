@@ -2,7 +2,7 @@
   "$schema": "../web/node_modules/wrangler/config-schema.json",
   // Private preview for people we send the link to: the site, the API and a /share/ page with the
   // Mac app and the skills. Everything needs the key (secret ACCESS_KEY); without it, 404.
-  "name": "clipr-preview",
+  "name": "reelgen-preview",
   "main": "src/index.ts",
   "compatibility_date": "2026-10-01",
   "compatibility_flags": ["nodejs_compat"],

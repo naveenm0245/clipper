@@ -26,7 +26,7 @@ export default function OfferDialog() {
           </span>
         </span>
         <h2 id="k-offer-title">
-          Clipr Lifetime
+          ReelGen Lifetime
         </h2>
         <p className="k-offer-price">
           <b data-offer-price="">

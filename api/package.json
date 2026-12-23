@@ -1,5 +1,5 @@
 {
-  "name": "clipr-api",
+  "name": "reelgen-api",
   "private": true,
   "scripts": {
     "dev": "wrangler dev --port 8790",

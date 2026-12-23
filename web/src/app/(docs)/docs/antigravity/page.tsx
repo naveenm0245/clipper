@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Add Clipr to Antigravity · Clipr Docs",
-  "description": "How to add the Clipr MCP to Antigravity on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
+  "title": "Add ReelGen to Antigravity · ReelGen Docs",
+  "description": "How to add the ReelGen MCP to Antigravity on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
   "alternates": {
     "canonical": "/docs/antigravity/"
   },
   "openGraph": {
-    "title": "Add Clipr to Antigravity · Clipr Docs",
-    "description": "How to add the Clipr MCP to Antigravity on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
+    "title": "Add ReelGen to Antigravity · ReelGen Docs",
+    "description": "How to add the ReelGen MCP to Antigravity on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
     "type": "website",
     "url": "/docs/antigravity/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Add Clipr to Antigravity · Clipr Docs",
-    "description": "How to add the Clipr MCP to Antigravity on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
+    "title": "Add ReelGen to Antigravity · ReelGen Docs",
+    "description": "How to add the ReelGen MCP to Antigravity on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
     "images": [
       "/og.jpg"
     ]
@@ -149,7 +149,7 @@ export default function DocsAntigravityPage() {
           <h1 className="dcs-title" data-astro-cid-fxxejl6o="">
             <img src={m("/docs-logos/antigravity.png")} alt="" width="52" height="52" data-astro-cid-fxxejl6o="" />
             <span data-astro-cid-fxxejl6o="">
-              Add Clipr to Antigravity
+              Add ReelGen to Antigravity
             </span>
           </h1>
           <p className="dcs-lead" data-astro-cid-fxxejl6o="">
@@ -166,12 +166,12 @@ export default function DocsAntigravityPage() {
             <li className="dcs-step" data-astro-cid-fxxejl6o="">
               <div className="dcs-step-body" data-astro-cid-fxxejl6o="">
                 <h3 data-astro-cid-fxxejl6o="">
-                  Run the Clipr MCP installer
+                  Run the ReelGen MCP installer
                 </h3>
                 <p data-astro-cid-fxxejl6o="">
-                  It installs the Clipr MCP and adds it to Antigravity and every other AI app on your computer, with the settings below already done. Approve the install in the browser with the Google account you bought Clipr with. Or paste{" "}
+                  It installs the ReelGen MCP and adds it to Antigravity and every other AI app on your computer, with the settings below already done. Approve the install in the browser with the Google account you bought ReelGen with. Or paste{" "}
                   <code data-astro-cid-fxxejl6o="">
-                    {"Read https://clipr.lol/mcp to install Clipr MCP"}
+                    {"Read https://reelgenai.com/mcp to install ReelGen MCP"}
                   </code>
                   {" "}into your AI agent and it runs this for you.
                 </p>
@@ -182,10 +182,10 @@ export default function DocsAntigravityPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"curl -fsSL https://clipr.lol/install-mcp.sh | bash"}
+                        {"curl -fsSL https://reelgenai.com/install-mcp.sh | bash"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="curl -fsSL https://clipr.lol/install-mcp.sh | bash" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="curl -fsSL https://reelgenai.com/install-mcp.sh | bash" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -197,10 +197,10 @@ export default function DocsAntigravityPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"irm https://clipr.lol/install-mcp.ps1 | iex"}
+                        {"irm https://reelgenai.com/install-mcp.ps1 | iex"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="irm https://clipr.lol/install-mcp.ps1 | iex" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="irm https://reelgenai.com/install-mcp.ps1 | iex" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -212,7 +212,7 @@ export default function DocsAntigravityPage() {
             Add it by hand
           </h2>
           <p className="dcs-lead" data-astro-cid-fxxejl6o="">
-            Only if you installed Clipr MCP but Antigravity doesn't show it, or you prefer to set it up yourself.
+            Only if you installed ReelGen MCP but Antigravity doesn't show it, or you prefer to set it up yourself.
           </p>
           <ol className="dcs-steps">
             <li className="dcs-step">
@@ -221,7 +221,7 @@ export default function DocsAntigravityPage() {
                   Add the server
                 </h3>
                 <p>
-                  Run this once; it adds Clipr for both the IDE and{" "}
+                  Run this once; it adds ReelGen for both the IDE and{" "}
                   <code>
                     {"agy"}
                   </code>
@@ -234,10 +234,10 @@ export default function DocsAntigravityPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"agy mcp add clipr \"$HOME/Library/Application Support/Clipr MCP/mcp/clipr-mcp\""}
+                        {"agy mcp add reelgen \"$HOME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp\""}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy={"agy mcp add clipr \"$HOME/Library/Application Support/Clipr MCP/mcp/clipr-mcp\""} aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy={"agy mcp add reelgen \"$HOME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp\""} aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -249,10 +249,10 @@ export default function DocsAntigravityPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"agy mcp add clipr \"$env:APPDATA\\Clipr MCP\\mcp\\clipr-mcp.cmd\""}
+                        {"agy mcp add reelgen \"$env:APPDATA\\ReelGen MCP\\mcp\\reelgen-mcp.cmd\""}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy={"agy mcp add clipr \"$env:APPDATA\\Clipr MCP\\mcp\\clipr-mcp.cmd\""} aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy={"agy mcp add reelgen \"$env:APPDATA\\ReelGen MCP\\mcp\\reelgen-mcp.cmd\""} aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -267,7 +267,7 @@ export default function DocsAntigravityPage() {
                 <p>
                   Add{" "}
                   <code>
-                    {"mcp(clipr/*)"}
+                    {"mcp(reelgen/*)"}
                   </code>
                   {" "}to the{" "}
                   <code>
@@ -277,7 +277,7 @@ export default function DocsAntigravityPage() {
                   <code>
                     {"agy"}
                   </code>
-                  {" "}asks before every Clipr step, and in headless mode it refuses. The installer does this for you.
+                  {" "}asks before every ReelGen step, and in headless mode it refuses. The installer does this for you.
                 </p>
                 <div className="dc-code">
                   <p className="dc-where" data-os-only="mac">
@@ -289,10 +289,10 @@ export default function DocsAntigravityPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"{\n  \"permissions\": {\n    \"allow\": [\"mcp(clipr/*)\"]\n  }\n}"}
+                        {"{\n  \"permissions\": {\n    \"allow\": [\"mcp(reelgen/*)\"]\n  }\n}"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy={"{\n  \"permissions\": {\n    \"allow\": [\"mcp(clipr/*)\"]\n  }\n}"} aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy={"{\n  \"permissions\": {\n    \"allow\": [\"mcp(reelgen/*)\"]\n  }\n}"} aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -312,7 +312,7 @@ export default function DocsAntigravityPage() {
                 <p>
                   The{" "}
                   <code>
-                    {"clipr"}
+                    {"reelgen"}
                   </code>
                   {" "}line should say{" "}
                   <strong>
@@ -383,7 +383,7 @@ export default function DocsAntigravityPage() {
               <p data-astro-cid-fxxejl6o="">
                 The allow rule is missing. Add{" "}
                 <code>
-                  {"mcp(clipr/*)"}
+                  {"mcp(reelgen/*)"}
                 </code>
                 {" "}to{" "}
                 <code>
@@ -394,7 +394,7 @@ export default function DocsAntigravityPage() {
             </details>
             <details data-astro-cid-fxxejl6o="">
               <summary data-astro-cid-fxxejl6o="">
-                Clipr is not in the IDE
+                ReelGen is not in the IDE
               </summary>
               <p data-astro-cid-fxxejl6o="">
                 Quit the IDE fully and open it again. Run{" "}
@@ -418,8 +418,8 @@ export default function DocsAntigravityPage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

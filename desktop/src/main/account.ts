@@ -5,7 +5,7 @@ import { join } from "node:path";
 
 /**
  * How the app reaches Claude:
- * - "included": through our API (/ai), signed in with a Clipr account. The Anthropic key
+ * - "included": through our API (/ai), signed in with a ReelGen account. The Anthropic key
  *   stays on our server; the app holds only its own sign-in token.
  * - "own": the person's own Claude app (Claude Desktop or Claude Code) does the editing, on their
  *   own Claude plan. This app then hands requests over to it (see connect.ts).
@@ -85,7 +85,7 @@ export async function signIn(onCode: (code: string) => void): Promise<Me | null>
   const ctl = new AbortController();
   signingIn = ctl;
   const start = await fetch(`${API_URL}/device/start`, { method: "POST", signal: ctl.signal });
-  if (!start.ok) throw new Error("Couldn't reach Clipr. Check your internet connection.");
+  if (!start.ok) throw new Error("Couldn't reach ReelGen. Check your internet connection.");
   const d = (await start.json()) as { code: string; pollSecret: string; approveUrl: string; interval: number; expiresIn: number };
   onCode(d.code);
   if (process.env.CLIPPER_NO_BROWSER !== "1") await shell.openExternal(d.approveUrl);
@@ -134,7 +134,7 @@ export function claudeClient(): Anthropic {
 
 export class SignInNeeded extends Error {
   constructor() {
-    super("Sign in to Clipr to use the included AI, or connect your own Claude in Settings.");
+    super("Sign in to ReelGen to use the included AI, or connect your own Claude in Settings.");
   }
 }
 

@@ -5,24 +5,24 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Auto Captions for Videos and Reels, Word by Word | Clipr",
+  "title": "Auto Captions for Videos and Reels, Word by Word | ReelGen",
   "description": "An AI caption generator for video: word by word captions timed to your voice, in 30 styles or a creator's style, editable on the timeline.",
   "alternates": {
     "canonical": "/ai-caption-generator/"
   },
   "openGraph": {
-    "title": "Auto Captions for Videos and Reels, Word by Word | Clipr",
+    "title": "Auto Captions for Videos and Reels, Word by Word | ReelGen",
     "description": "An AI caption generator for video: word by word captions timed to your voice, in 30 styles or a creator's style, editable on the timeline.",
     "type": "website",
     "url": "/ai-caption-generator/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Auto Captions for Videos and Reels, Word by Word | Clipr",
+    "title": "Auto Captions for Videos and Reels, Word by Word | ReelGen",
     "description": "An AI caption generator for video: word by word captions timed to your voice, in 30 styles or a creator's style, editable on the timeline.",
     "images": [
       "/og.jpg"
@@ -34,12 +34,12 @@ export default function AiCaptionGeneratorPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Are the captions timed to my voice?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Captions follow the words as you say them, and you can adjust any of them on the timeline.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does Clipr work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Auto captions for video\",\"item\":\"https://clipr.lol/ai-caption-generator/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Are the captions timed to my voice?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Captions follow the words as you say them, and you can adjust any of them on the timeline.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does ReelGen work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Auto captions for video\",\"item\":\"https://reelgenai.com/ai-caption-generator/\"}]}]}" }} />
       <SeoHeader />
       <main className="k-seo">
         <nav className="k-seo-crumbs" aria-label="Breadcrumb">
           <a href="/">
-            Clipr
+            ReelGen
           </a>
           <span aria-hidden="true">
             /
@@ -59,11 +59,11 @@ export default function AiCaptionGeneratorPage() {
             Timed to the voice. Editable on the timeline.
           </p>
           <p className="k-seo-intro">
-            The Caption skill writes captions for every word you say, timed to your voice. Pick one of 30 caption styles, or show Clipr a creator's reels and it matches their captions. Each caption is a clip on the timeline, so fixing a word or moving a line takes a second.
+            The Caption skill writes captions for every word you say, timed to your voice. Pick one of 30 caption styles, or show ReelGen a creator's reels and it matches their captions. Each caption is a clip on the timeline, so fixing a word or moving a line takes a second.
           </p>
           <div className="k-hero-cta">
             <a className="k-btn dark" href="/#pricing">
-              Get Clipr
+              Get ReelGen
             </a>
             <a className="k-btn light" href="/">
               See how it works
@@ -158,7 +158,7 @@ export default function AiCaptionGeneratorPage() {
             30 caption styles, or clone a creator's
           </h2>
           <p>
-            Start from a ready style, or point Clipr at a few public reels and it learns how that creator captions: font, size, colour, how many words show at once and how they animate.
+            Start from a ready style, or point ReelGen at a few public reels and it learns how that creator captions: font, size, colour, how many words show at once and how they animate.
           </p>
         </section>
         <section className="k-seo-block k-seo-text">
@@ -166,7 +166,7 @@ export default function AiCaptionGeneratorPage() {
             Captions and the rest of the edit, together
           </h2>
           <p>
-            Captions are one skill out of five. In the same conversation Clipr can cut the pauses, add a title, grade the colour and put music under your voice.
+            Captions are one skill out of five. In the same conversation ReelGen can cut the pauses, add a title, grade the colour and put music under your voice.
           </p>
         </section>
         <section className="k-seo-block" aria-labelledby="faq">
@@ -192,10 +192,10 @@ export default function AiCaptionGeneratorPage() {
             </details>
             <details>
               <summary>
-                Which AI agents does Clipr work with?
+                Which AI agents does ReelGen work with?
               </summary>
               <p>
-                Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.
+                Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.
               </p>
             </details>
             <details>
@@ -210,7 +210,7 @@ export default function AiCaptionGeneratorPage() {
         </section>
         <section className="k-seo-block" aria-labelledby="more">
           <h2 id="more">
-            More ways to use Clipr
+            More ways to use ReelGen
           </h2>
           <ul className="k-seo-more">
             <li>

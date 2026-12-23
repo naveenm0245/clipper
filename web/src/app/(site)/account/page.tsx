@@ -6,7 +6,7 @@ import { m } from "@/lib/media";
 import { API } from "@/lib/config";
 
 export const metadata: Metadata = {
-  "title": "Your account · Clipr",
+  "title": "Your account · ReelGen",
   "alternates": {
     "canonical": "/account/"
   },
@@ -38,7 +38,7 @@ export default function AccountPage() {
                 </span>
                 <span className="k-acct-plan-name">
                   <strong data-plan-name="">
-                    Clipr Lifetime
+                    ReelGen Lifetime
                   </strong>
                   <span className="k-acct-badge">
                     Active
@@ -94,20 +94,20 @@ export default function AccountPage() {
                 Set it up with one paste
               </h2>
               <p>
-                Copy this and paste it into your AI agent: Claude Code, Codex, OpenCode or Antigravity. It installs the Clipr MCP and connects it for you. No desktop app needed.
+                Copy this and paste it into your AI agent: Claude Code, Codex, OpenCode or Antigravity. It installs the ReelGen MCP and connects it for you. No desktop app needed.
               </p>
               <div className="k-acct-cmd">
                 <code>
-                  {"Read https://clipr.lol/mcp to install Clipr MCP"}
+                  {"Read https://reelgenai.com/mcp to install ReelGen MCP"}
                 </code>
-                <button className="k-btn dark sm" type="button" data-copy-cmd="Read https://clipr.lol/mcp to install Clipr MCP">
+                <button className="k-btn dark sm" type="button" data-copy-cmd="Read https://reelgenai.com/mcp to install ReelGen MCP">
                   Copy
                 </button>
               </div>
               <p className="k-acct-then">
                 Then start a new chat and give it your raw clip, for example{" "}
                 <code>
-                  {"/clipr-layercut ~/Desktop/take1.mov"}
+                  {"/reelgen-layercut ~/Desktop/take1.mov"}
                 </code>
                 .
               </p>
@@ -123,7 +123,7 @@ export default function AccountPage() {
                   </span>
                   <span className="k-acct-step">
                     <strong>
-                      Install the Clipr MCP
+                      Install the ReelGen MCP
                     </strong>
                     <span>
                       One command for Mac or Windows
@@ -142,7 +142,7 @@ export default function AccountPage() {
                       Start a new chat in your AI agent
                     </strong>
                     <span>
-                      The installer connected Clipr to Claude Code, Claude Desktop, Codex, OpenCode and Antigravity on this computer.
+                      The installer connected ReelGen to Claude Code, Claude Desktop, Codex, OpenCode and Antigravity on this computer.
                     </span>
                   </span>
                 </li>
@@ -166,7 +166,7 @@ export default function AccountPage() {
                 Log out
               </button>
               <p className="k-acct-fine">
-                Logging out here keeps Clipr on your computer signed in, and the other way round.
+                Logging out here keeps ReelGen on your computer signed in, and the other way round.
               </p>
             </footer>
           </div>
@@ -195,8 +195,8 @@ export default function AccountPage() {
             </button>
             <p className="k-payfail-fine">
               Stuck? Write to{" "}
-              <a href="mailto:contact@clipr.lol">
-                contact@clipr.lol
+              <a href="mailto:contact@reelgenai.com">
+                contact@reelgenai.com
               </a>
               {" "}and we'll sort it out.
             </p>
@@ -211,7 +211,7 @@ export default function AccountPage() {
             </button>
             <img src={m("/logo.webp")} alt="" width="48" height="48" />
             <h2 id="k-payemail-title">
-              Get Clipr Lifetime
+              Get ReelGen Lifetime
             </h2>
             <p className="k-payemail-price" data-pay-email-price="" hidden>
               <b data-pay-email-now=""></b>

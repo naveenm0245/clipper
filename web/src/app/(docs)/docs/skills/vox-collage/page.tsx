@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Vox Collage skill · Clipr Docs",
-  "description": "Vox Collage in Clipr: A story film from a topic or a script: magazine cut-outs, maps and charts, no camera. A real before and after, and the one line you type in your AI app.",
+  "title": "Vox Collage skill · ReelGen Docs",
+  "description": "Vox Collage in ReelGen: A story film from a topic or a script: magazine cut-outs, maps and charts, no camera. A real before and after, and the one line you type in your AI app.",
   "alternates": {
     "canonical": "/docs/skills/vox-collage/"
   },
   "openGraph": {
-    "title": "Vox Collage skill · Clipr Docs",
-    "description": "Vox Collage in Clipr: A story film from a topic or a script: magazine cut-outs, maps and charts, no camera. A real before and after, and the one line you type in your AI app.",
+    "title": "Vox Collage skill · ReelGen Docs",
+    "description": "Vox Collage in ReelGen: A story film from a topic or a script: magazine cut-outs, maps and charts, no camera. A real before and after, and the one line you type in your AI app.",
     "type": "website",
     "url": "/docs/skills/vox-collage/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Vox Collage skill · Clipr Docs",
-    "description": "Vox Collage in Clipr: A story film from a topic or a script: magazine cut-outs, maps and charts, no camera. A real before and after, and the one line you type in your AI app.",
+    "title": "Vox Collage skill · ReelGen Docs",
+    "description": "Vox Collage in ReelGen: A story film from a topic or a script: magazine cut-outs, maps and charts, no camera. A real before and after, and the one line you type in your AI app.",
     "images": [
       "/og.jpg"
     ]
@@ -162,7 +162,7 @@ export default function DocsSkillsVoxCollagePage() {
                 </span>
                 <p data-astro-cid-zxzrrnrt="">
                   <code data-astro-cid-zxzrrnrt="">
-                    {"/clipr-vox-collage"}
+                    {"/reelgen-vox-collage"}
                   </code>
                   How the Empire State Building was built in 410 days
                 </p>
@@ -221,7 +221,7 @@ export default function DocsSkillsVoxCollagePage() {
                     </span>
                     <p data-astro-cid-zxzrrnrt="">
                       <code data-astro-cid-zxzrrnrt="">
-                        {"/clipr-vox-collage"}
+                        {"/reelgen-vox-collage"}
                       </code>
                       How the Burj Khalifa became the tallest building on Earth
                     </p>
@@ -270,10 +270,10 @@ export default function DocsSkillsVoxCollagePage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"/clipr-vox-collage How the Empire State Building was built in 410 days"}
+                        {"/reelgen-vox-collage How the Empire State Building was built in 410 days"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="/clipr-vox-collage How the Empire State Building was built in 410 days" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="/reelgen-vox-collage How the Empire State Building was built in 410 days" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -302,7 +302,7 @@ export default function DocsSkillsVoxCollagePage() {
                   Get the video
                 </h3>
                 <p data-astro-cid-6obdzn55="">
-                  The MP4 is saved in Movies/Clipr (Videos\Clipr on Windows). Want a change? Say it in plain words and it edits the same project.
+                  The MP4 is saved in Movies/ReelGen (Videos\ReelGen on Windows). Want a change? Say it in plain words and it edits the same project.
                 </p>
               </div>
             </li>
@@ -361,8 +361,8 @@ export default function DocsSkillsVoxCollagePage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

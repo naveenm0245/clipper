@@ -15,7 +15,7 @@ export default function Pricing() {
           Pick a plan. Lifetime is the deal.
         </h2>
         <p>
-          No AI credits to buy. Clipr runs inside the Claude Code, Claude Desktop or Codex (ChatGPT) you already have, and the video is made on your computer.
+          No AI credits to buy. ReelGen runs inside the Claude Code, Claude Desktop or Codex (ChatGPT) you already have, and the video is made on your computer.
         </p>
       </div>
       <div className="k-plans" data-plans="">
@@ -48,7 +48,7 @@ export default function Pricing() {
           </p>
           <ul className="k-plan-list">
             <li>
-              Everything in Clipr
+              Everything in ReelGen
             </li>
             <li>
               Updates while you pay
@@ -90,7 +90,7 @@ export default function Pricing() {
           </p>
           <ul className="k-plan-list">
             <li>
-              Everything in Clipr
+              Everything in ReelGen
             </li>
             <li>
               Updates while you pay
@@ -163,7 +163,7 @@ export default function Pricing() {
           </div>
           <ul className="k-plan-list">
             <li>
-              Everything in Clipr
+              Everything in ReelGen
             </li>
             <li>
               Every update, for good
@@ -189,7 +189,7 @@ export default function Pricing() {
             Launch deal
           </span>
           <h5>
-            Clipr Lifetime
+            ReelGen Lifetime
           </h5>
           <p>
             Pay once, keep it for good
@@ -231,8 +231,8 @@ export default function Pricing() {
           </a>
           <p className="k-price-help">
             Need help? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
           </p>
         </div>
@@ -294,7 +294,7 @@ export default function Pricing() {
           </p>
           <ul>
             <li>
-              The Clipr MCP for Claude Code, Claude Desktop and Codex (ChatGPT)
+              The ReelGen MCP for Claude Code, Claude Desktop and Codex (ChatGPT)
             </li>
             <li>
               All 9 skills: Layercut, Spiral, Eclipse, Aurora, Explainer, Retro, Billboard, Wine and Vox Collage

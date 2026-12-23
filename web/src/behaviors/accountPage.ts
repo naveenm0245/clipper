@@ -36,7 +36,7 @@ export function init() {
         s = i.lifetime || o !== null;
       if (((n(`owned`).hidden = !s), (n(`free`).hidden = s), o)) {
         let e = new Date(o.periodEnd).toLocaleDateString(void 0, { day: `numeric`, month: `short`, year: `numeric` });
-        ((n(`plan-name`).textContent = `Clipr ${o.plan === `yearly` ? `Yearly` : `Monthly`}`),
+        ((n(`plan-name`).textContent = `ReelGen ${o.plan === `yearly` ? `Yearly` : `Monthly`}`),
           (n(`plan-note`).textContent =
             o.status === `cancelled`
               ? `Cancelled. You can use the app until ${e}.`

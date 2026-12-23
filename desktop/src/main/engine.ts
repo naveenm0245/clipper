@@ -35,14 +35,14 @@ function bunPath(): string {
  * app's environment, so the same override applies to both.
  */
 export const projectsDir = () =>
-  join(process.env.REEL_DATA_DIR ?? join(homedir(), "Library", "Application Support", process.env.REEL_APP_NAME ?? "Clipr"), "projects");
+  join(process.env.REEL_DATA_DIR ?? join(homedir(), "Library", "Application Support", process.env.REEL_APP_NAME ?? "ReelGen"), "projects");
 
 /** How to start the engine: also written into Claude Desktop / Claude Code by "Use my own Claude". */
 export const engineCommand = (engineRoot: string) => ({ command: bunPath(), args: [join(engineRoot, "src", "server.ts")] });
 
 export async function startEngine(engineRoot: string): Promise<EngineTool[]> {
   if (client) return tools;
-  const c = new Client({ name: "clipr-desktop", version: "0.1.0" });
+  const c = new Client({ name: "reelgen-desktop", version: "0.1.0" });
   const env: Record<string, string> = {};
   for (const [k, v] of Object.entries(process.env)) if (v !== undefined) env[k] = v;
   // ffmpeg and friends live in Homebrew; a Finder launch has only the system PATH.

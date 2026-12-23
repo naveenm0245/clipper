@@ -5,24 +5,24 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Claude Code Video Editing Skills on a Real Timeline | Clipr",
+  "title": "Claude Code Video Editing Skills on a Real Timeline | ReelGen",
   "description": "Claude Code video editing that works: five editing skills (cut, caption, motion, colour, sound) on a real timeline you can see and change. Mac and Windows.",
   "alternates": {
     "canonical": "/claude-code-video-editor/"
   },
   "openGraph": {
-    "title": "Claude Code Video Editing Skills on a Real Timeline | Clipr",
+    "title": "Claude Code Video Editing Skills on a Real Timeline | ReelGen",
     "description": "Claude Code video editing that works: five editing skills (cut, caption, motion, colour, sound) on a real timeline you can see and change. Mac and Windows.",
     "type": "website",
     "url": "/claude-code-video-editor/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Claude Code Video Editing Skills on a Real Timeline | Clipr",
+    "title": "Claude Code Video Editing Skills on a Real Timeline | ReelGen",
     "description": "Claude Code video editing that works: five editing skills (cut, caption, motion, colour, sound) on a real timeline you can see and change. Mac and Windows.",
     "images": [
       "/og.jpg"
@@ -34,12 +34,12 @@ export default function ClaudeCodeVideoEditorPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Clipr a Claude Code video editing skill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is a desktop video editor that plugs into the Claude Code you already run and gives it five editing skills: Cut, Caption, Motion, Look and Sound. Unlike a single skill file, every edit lands on a real timeline you can watch, trim and undo.\"}},{\"@type\":\"Question\",\"name\":\"Do I need to know how to code to edit with Claude Code here?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. You type plain sentences in the app, like you would to a human editor. Clipr handles the commands and the timeline.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does Clipr work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit videos with Claude Code\",\"item\":\"https://clipr.lol/claude-code-video-editor/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is ReelGen a Claude Code video editing skill?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It is a desktop video editor that plugs into the Claude Code you already run and gives it five editing skills: Cut, Caption, Motion, Look and Sound. Unlike a single skill file, every edit lands on a real timeline you can watch, trim and undo.\"}},{\"@type\":\"Question\",\"name\":\"Do I need to know how to code to edit with Claude Code here?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. You type plain sentences in the app, like you would to a human editor. ReelGen handles the commands and the timeline.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does ReelGen work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit videos with Claude Code\",\"item\":\"https://reelgenai.com/claude-code-video-editor/\"}]}]}" }} />
       <SeoHeader />
       <main className="k-seo">
         <nav className="k-seo-crumbs" aria-label="Breadcrumb">
           <a href="/">
-            Clipr
+            ReelGen
           </a>
           <span aria-hidden="true">
             /
@@ -59,11 +59,11 @@ export default function ClaudeCodeVideoEditorPage() {
             On a real timeline, not a pile of FFmpeg commands.
           </p>
           <p className="k-seo-intro">
-            Claude Code can write an FFmpeg command, but on its own it can't see your timeline, judge a cut or keep captions in sync. Clipr is a desktop video editor built for Claude Code. You drop in a raw clip, type what you want, and Claude cuts, captions, animates, mixes and grades it on a timeline you can see and change.
+            Claude Code can write an FFmpeg command, but on its own it can't see your timeline, judge a cut or keep captions in sync. ReelGen is a desktop video editor built for Claude Code. You drop in a raw clip, type what you want, and Claude cuts, captions, animates, mixes and grades it on a timeline you can see and change.
           </p>
           <div className="k-hero-cta">
             <a className="k-btn dark" href="/#pricing">
-              Get Clipr
+              Get ReelGen
             </a>
             <a className="k-btn light" href="/">
               See how it works
@@ -180,7 +180,7 @@ export default function ClaudeCodeVideoEditorPage() {
             Why not just ask Claude Code to run FFmpeg?
           </h2>
           <p>
-            Raw FFmpeg works for trims and silence removal, but you can't see what changed until you render, and fixing one cut means rewriting the command. In Clipr, Claude works through editing skills made for video: it reads the transcript, places cuts on the timeline and shows you the result right away. You keep full control of every clip.
+            Raw FFmpeg works for trims and silence removal, but you can't see what changed until you render, and fixing one cut means rewriting the command. In ReelGen, Claude works through editing skills made for video: it reads the transcript, places cuts on the timeline and shows you the result right away. You keep full control of every clip.
           </p>
         </section>
         <section className="k-seo-block k-seo-text">
@@ -188,7 +188,7 @@ export default function ClaudeCodeVideoEditorPage() {
             Runs on the Claude plan you already pay for
           </h2>
           <p>
-            Clipr does not resell AI credits. The edit runs on your own Claude Code account, so there is no second AI subscription and no per-minute fee. It also works with Codex, Antigravity and OpenCode.
+            ReelGen does not resell AI credits. The edit runs on your own Claude Code account, so there is no second AI subscription and no per-minute fee. It also works with Codex, Antigravity and OpenCode.
           </p>
         </section>
         <section className="k-seo-block" aria-labelledby="faq">
@@ -198,7 +198,7 @@ export default function ClaudeCodeVideoEditorPage() {
           <div className="k-faq-list">
             <details>
               <summary>
-                Is Clipr a Claude Code video editing skill?
+                Is ReelGen a Claude Code video editing skill?
               </summary>
               <p>
                 It is a desktop video editor that plugs into the Claude Code you already run and gives it five editing skills: Cut, Caption, Motion, Look and Sound. Unlike a single skill file, every edit lands on a real timeline you can watch, trim and undo.
@@ -209,15 +209,15 @@ export default function ClaudeCodeVideoEditorPage() {
                 Do I need to know how to code to edit with Claude Code here?
               </summary>
               <p>
-                No. You type plain sentences in the app, like you would to a human editor. Clipr handles the commands and the timeline.
+                No. You type plain sentences in the app, like you would to a human editor. ReelGen handles the commands and the timeline.
               </p>
             </details>
             <details>
               <summary>
-                Which AI agents does Clipr work with?
+                Which AI agents does ReelGen work with?
               </summary>
               <p>
-                Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.
+                Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.
               </p>
             </details>
             <details>
@@ -240,7 +240,7 @@ export default function ClaudeCodeVideoEditorPage() {
         </section>
         <section className="k-seo-block" aria-labelledby="more">
           <h2 id="more">
-            More ways to use Clipr
+            More ways to use ReelGen
           </h2>
           <ul className="k-seo-more">
             <li>

@@ -7,13 +7,13 @@ export default function SiteFooter() {
         <div>
           <a href="/" className="k-logo">
             <img src={m("/logo.webp")} alt="" width="30" height="30" />
-            Clipr
+            ReelGen
           </a>
           <p>
             The Claude MCP that turns raw clips into finished shorts.
           </p>
-          <a className="k-foot-mail" href="mailto:contact@clipr.lol">
-            contact@clipr.lol
+          <a className="k-foot-mail" href="mailto:contact@reelgenai.com">
+            contact@reelgenai.com
           </a>
         </div>
         <div className="k-foot-cols">
@@ -115,7 +115,7 @@ export default function SiteFooter() {
         </div>
       </div>
       <p className="k-copy">
-        © 2026 Clipr. All rights reserved.
+        © 2026 ReelGen. All rights reserved.
       </p>
     </footer>
   );

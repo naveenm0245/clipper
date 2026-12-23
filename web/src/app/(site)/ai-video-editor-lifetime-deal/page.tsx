@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "AI Video Editor Lifetime Deal: Pay Once, Own It | Clipr",
-  "description": "Clipr Lifetime: one payment for an AI video editor with every update included. No subscription, no AI credits. Launch price goes up as spots sell.",
+  "title": "AI Video Editor Lifetime Deal: Pay Once, Own It | ReelGen",
+  "description": "ReelGen Lifetime: one payment for an AI video editor with every update included. No subscription, no AI credits. Launch price goes up as spots sell.",
   "alternates": {
     "canonical": "/ai-video-editor-lifetime-deal/"
   },
   "openGraph": {
-    "title": "AI Video Editor Lifetime Deal: Pay Once, Own It | Clipr",
-    "description": "Clipr Lifetime: one payment for an AI video editor with every update included. No subscription, no AI credits. Launch price goes up as spots sell.",
+    "title": "AI Video Editor Lifetime Deal: Pay Once, Own It | ReelGen",
+    "description": "ReelGen Lifetime: one payment for an AI video editor with every update included. No subscription, no AI credits. Launch price goes up as spots sell.",
     "type": "website",
     "url": "/ai-video-editor-lifetime-deal/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "AI Video Editor Lifetime Deal: Pay Once, Own It | Clipr",
-    "description": "Clipr Lifetime: one payment for an AI video editor with every update included. No subscription, no AI credits. Launch price goes up as spots sell.",
+    "title": "AI Video Editor Lifetime Deal: Pay Once, Own It | ReelGen",
+    "description": "ReelGen Lifetime: one payment for an AI video editor with every update included. No subscription, no AI credits. Launch price goes up as spots sell.",
     "images": [
       "/og.jpg"
     ]
@@ -34,12 +34,12 @@ export default function AiVideoEditorLifetimeDealPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How much does Clipr cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. Clipr does not sell AI credits.\"}},{\"@type\":\"Question\",\"name\":\"Why does the launch price change?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Launch prices step up as spots sell, and the launch deal can end any day. The price you see on the pricing section is the one you pay.\"}},{\"@type\":\"Question\",\"name\":\"Can I get a refund?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Lifetime is a one-time purchase and all sales are final. Before you buy, check you have macOS 12 or later or Windows 10 or 11, and one of the supported AI agents.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does Clipr work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AI video editor lifetime deal\",\"item\":\"https://clipr.lol/ai-video-editor-lifetime-deal/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How much does ReelGen cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. ReelGen does not sell AI credits.\"}},{\"@type\":\"Question\",\"name\":\"Why does the launch price change?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Launch prices step up as spots sell, and the launch deal can end any day. The price you see on the pricing section is the one you pay.\"}},{\"@type\":\"Question\",\"name\":\"Can I get a refund?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Lifetime is a one-time purchase and all sales are final. Before you buy, check you have macOS 12 or later or Windows 10 or 11, and one of the supported AI agents.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does ReelGen work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"AI video editor lifetime deal\",\"item\":\"https://reelgenai.com/ai-video-editor-lifetime-deal/\"}]}]}" }} />
       <SeoHeader />
       <main className="k-seo">
         <nav className="k-seo-crumbs" aria-label="Breadcrumb">
           <a href="/">
-            Clipr
+            ReelGen
           </a>
           <span aria-hidden="true">
             /
@@ -59,11 +59,11 @@ export default function AiVideoEditorLifetimeDealPage() {
             No subscription. Every update included.
           </p>
           <p className="k-seo-intro">
-            Most AI video editors charge every month, and the bill never stops. Clipr Lifetime is one payment: you keep the app and get every update for good. It costs $99, and less during the launch, with the price going up as spots sell. The editing runs on the AI agent you already have, so there are no AI credits to buy either.
+            Most AI video editors charge every month, and the bill never stops. ReelGen Lifetime is one payment: you keep the app and get every update for good. It costs $99, and less during the launch, with the price going up as spots sell. The editing runs on the AI agent you already have, so there are no AI credits to buy either.
           </p>
           <div className="k-hero-cta">
             <a className="k-btn dark" href="/#pricing">
-              Get Clipr
+              Get ReelGen
             </a>
             <a className="k-btn light" href="/">
               See how it works
@@ -188,7 +188,7 @@ export default function AiVideoEditorLifetimeDealPage() {
             Lifetime vs a subscription
           </h2>
           <p>
-            CapCut Pro is $240 a year, Descript Hobbyist $288 a year and Opus Clip Starter $180 a year, every year (list prices checked 19 Nov 2026). Clipr Lifetime is a single payment. Prefer to start small? Monthly is $29 and Yearly $99, both cancel anytime.
+            CapCut Pro is $240 a year, Descript Hobbyist $288 a year and Opus Clip Starter $180 a year, every year (list prices checked 19 Nov 2026). ReelGen Lifetime is a single payment. Prefer to start small? Monthly is $29 and Yearly $99, both cancel anytime.
           </p>
         </section>
         <section className="k-seo-block" aria-labelledby="faq">
@@ -198,10 +198,10 @@ export default function AiVideoEditorLifetimeDealPage() {
           <div className="k-faq-list">
             <details>
               <summary>
-                How much does Clipr cost?
+                How much does ReelGen cost?
               </summary>
               <p>
-                Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. Clipr does not sell AI credits.
+                Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. ReelGen does not sell AI credits.
               </p>
             </details>
             <details>
@@ -222,17 +222,17 @@ export default function AiVideoEditorLifetimeDealPage() {
             </details>
             <details>
               <summary>
-                Which AI agents does Clipr work with?
+                Which AI agents does ReelGen work with?
               </summary>
               <p>
-                Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.
+                Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.
               </p>
             </details>
           </div>
         </section>
         <section className="k-seo-block" aria-labelledby="more">
           <h2 id="more">
-            More ways to use Clipr
+            More ways to use ReelGen
           </h2>
           <ul className="k-seo-more">
             <li>

@@ -19,7 +19,7 @@ app.use("*", async (c, next) => {
   return cors({ origin: (o) => (origins.includes(o) ? o : null), credentials: true })(c, next);
 });
 
-app.get("/", (c) => c.text("clipr-api"));
+app.get("/", (c) => c.text("reelgen-api"));
 
 // Desktop app: device sign-in, /app/me, and the included AI (/ai/v1/messages).
 app.route("/", desktop);

@@ -1,6 +1,6 @@
-# clipper
+# ReelGen
 
-Clipr turns a raw talking-head clip into a finished vertical short (Reels, Shorts, TikTok):
+ReelGen turns a raw talking-head clip into a finished vertical short (Reels, Shorts, TikTok):
 cuts, captions, big words, graphics, music and a colour grade, edited by Claude through an MCP
 engine that runs on your own computer. This repo has the website (54 pages: home, SEO pages,
 style pages, docs, account/download/desktop/mcp, legal), the API, the engine and the Mac app.
@@ -58,7 +58,7 @@ Pricing data lives in D1: `price_tiers` and `settings` (`launch`, `launch_ends_a
 
 ## Before going live
 
-Replace the logo, mascots, demo videos and images in `media/` with Clipr's own, and upload them
+Replace the logo, mascots, demo videos and images in `media/` with ReelGen's own, and upload them
 with `bun --cwd api run media:upload`.
 
 Production media: put a custom domain on the `clipper-media` R2 bucket and set
@@ -84,8 +84,8 @@ Recipes Claude follows: `engine/skills/*/SKILL.md`.
 How it works: whisper.cpp gives word timing; ffmpeg cuts and reframes ("base" video, cached per
 edit); macOS Vision cuts the speaker out of every frame (`engine/native/mac/segment.swift`,
 cached); a Skia canvas composites each frame (video, big word, speaker, captions, camera) and
-ffmpeg encodes. Projects live in `~/Library/Application Support/Clipr/`, exports in
-`~/Movies/Clipr/`.
+ffmpeg encodes. Projects live in `~/Library/Application Support/ReelGen/`, exports in
+`~/Movies/ReelGen/`.
 
 Setup on this Mac (dev):
 
@@ -138,7 +138,7 @@ Three ways for the AI to run, chosen in Settings:
   sign-in: it only reads `claude auth status`. Usage counts toward their Claude plan. Not
   confirmed with Anthropic that a third-party app may run on a person's subscription this way.
 
-- **Clipr AI** (included with a plan). The app signs in like a TV app: it shows a code and
+- **ReelGen AI** (included with a plan). The app signs in like a TV app: it shows a code and
   opens `/device/?code=…` on the site, where the signed-in person approves it. The app keeps a
   token (encrypted with the keychain) and points the Anthropic SDK at our API's `/ai/v1/messages`,
   which checks the token and plan, allows only our models, counts tokens per person per day
@@ -146,7 +146,7 @@ Three ways for the AI to run, chosen in Settings:
   through. The Anthropic key is a Worker secret and never reaches the app.
 - **Open in my Claude app** (hand-over). One click adds the engine to Claude Desktop
   (`claude_desktop_config.json`, backed up first, then Claude restarts) or to Claude Code
-  (`claude mcp add`, the recipes as `/clipr-<style>` skills, the tools allowed). Make it then
+  (`claude mcp add`, the recipes as `/reelgen-<style>` skills, the tools allowed). Make it then
   copies the request and opens Claude. Claude Desktop has no skills, so the engine serves the
   recipes itself: the `style_guide` tool, a `style-<id>` prompt per style, and `choose_file`
   (a Finder window) for people who can't type a path.
@@ -168,20 +168,20 @@ To turn on the included AI in production: `wrangler d1 migrations apply clipper-
 
 ```sh
 desktop/scripts/build-tools.sh     # once: portable ffmpeg, whisper and Swift helpers (needs cmake)
-bun --cwd desktop run package      # desktop/dist/Clipr-<version>-arm64.dmg, signed and notarized
-SMOKE_ENGINE=<Clipr.app>/Contents/Resources/engine bun engine/scripts/smoke.ts <clip> <outdir>
+bun --cwd desktop run package      # desktop/dist/ReelGen-<version>-arm64.dmg, signed and notarized
+SMOKE_ENGINE=<ReelGen.app>/Contents/Resources/engine bun engine/scripts/smoke.ts <clip> <outdir>
 ```
 
 Apple silicon, macOS 14+. The app carries Bun, ffmpeg, whisper and the engine.
 
 ## Private preview (`preview/`)
 
-One worker (`clipr-preview`, workers.dev) with the exported site, the API, R2 media and `/share/`
+One worker (`reelgen-preview`, workers.dev) with the exported site, the API, R2 media and `/share/`
 (Mac app and skills). Everything is 404 without the key: open `/share/?k=<ACCESS_KEY>` once and a
 cookie keeps you in. The key is in `preview/.dev.vars` (gitignored) and a Worker secret; change the
 secret to shut everyone out.
 
 ```sh
 bun preview/scripts/build.ts && (cd preview && ../web/node_modules/.bin/wrangler deploy)
-# new app build: wrangler r2 object put clipper-media/preview/Clipr-<version>-arm64.dmg --file … --remote
+# new app build: wrangler r2 object put clipper-media/preview/ReelGen-<version>-arm64.dmg --file … --remote
 ```

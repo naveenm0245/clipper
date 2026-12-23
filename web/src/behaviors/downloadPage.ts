@@ -47,7 +47,7 @@ export async function init() {
   var l = t[0]?.getAttribute(`href`) ?? `/?login=1&next=%2Fdownload%2F`,
     [u, d] = await Promise.all([o(), a().catch(() => null)]),
     f = u === `signed-out` ? l : u === `buyer-needed` ? `/#pricing` : null,
-    p = u === `signed-out` ? `Log in to download` : `Get Clipr to download`;
+    p = u === `signed-out` ? `Log in to download` : `Get ReelGen to download`;
   if (!d) ((n.textContent = `Coming soon`), (e.querySelector(`[data-soon]`).hidden = !1), e.classList.add(`is-soon`));
   else {
     let a = d.tag_name.replace(/^v/, ``),
@@ -70,6 +70,6 @@ export async function init() {
       for (let e of t) ((e.dataset.openLogin = ``), (e.dataset.next = `/download/`));
     u === `buyer-needed` &&
       (e.querySelector(`[data-sub]`).textContent =
-        `Downloads are for Clipr owners. Get Clipr, then download right here.`);
+        `Downloads are for ReelGen owners. Get ReelGen, then download right here.`);
   }
 }

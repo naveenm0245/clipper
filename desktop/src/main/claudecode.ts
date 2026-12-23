@@ -21,7 +21,7 @@ const run = promisify(execFile);
 type Emit = (e: JobEvent) => void;
 
 // Engine tools the window already covers: the recipe is in the prompt and the clip is given.
-const HIDDEN_TOOLS = ["mcp__clipr__style_guide", "mcp__clipr__choose_file"];
+const HIDDEN_TOOLS = ["mcp__reelgen__style_guide", "mcp__reelgen__choose_file"];
 // Claude Code's own variables would make the child think it is nested, or pull in a key we hold.
 const STRIP_ENV = ["CLAUDECODE", "CLAUDE_CODE_ENTRYPOINT", "CLAUDE_CODE_SSE_PORT", "ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_BASE_URL"];
 
@@ -147,7 +147,7 @@ export class ClaudeCodeJob {
     }
     const mcp = {
       mcpServers: {
-        clipr: { command: this.engine.command, args: this.engine.args, env: { PATH: "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin" } },
+        reelgen: { command: this.engine.command, args: this.engine.args, env: { PATH: "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin" } },
         clipperapp: { type: "http", url: this.askAt },
       },
     };
@@ -161,7 +161,7 @@ export class ClaudeCodeJob {
       "--tools", "",
       "--strict-mcp-config",
       "--mcp-config", JSON.stringify(mcp),
-      "--allowedTools", "mcp__clipr", "mcp__clipperapp",
+      "--allowedTools", "mcp__reelgen", "mcp__clipperapp",
       "--disallowedTools", ...HIDDEN_TOOLS,
       "--setting-sources", "project",
       "--append-system-prompt", systemPrompt(this.skillsDir, this.style),
@@ -192,8 +192,8 @@ export class ClaudeCodeJob {
     if (e.type === "assistant") {
       for (const b of e.message?.content ?? []) {
         if (b.type === "text" && b.text?.trim()) this.emit({ type: "message", text: b.text.trim() });
-        if (b.type === "tool_use" && b.name?.startsWith("mcp__clipr__")) {
-          const tool = b.name.slice("mcp__clipr__".length);
+        if (b.type === "tool_use" && b.name?.startsWith("mcp__reelgen__")) {
+          const tool = b.name.slice("mcp__reelgen__".length);
           this.emit({ type: "step", text: STEPS[tool] ?? "Working" });
           const input = (b.input ?? {}) as { project?: unknown };
           if (typeof input.project === "string") this.track(input.project);
@@ -242,7 +242,7 @@ function plain(text: string): string | null {
   if (/log ?in|logged out|sign in|authenticat|api key|oauth|credentials/i.test(text))
     return "Claude Code on this Mac isn't signed in. Open Claude Code, sign in, then try again.";
   if (/usage limit|limit reached|rate limit|out of (extra )?usage|quota/i.test(text))
-    return "Your Claude plan's usage limit is reached for now. Try again when it resets, or use Clipr AI in Settings.";
+    return "Your Claude plan's usage limit is reached for now. Try again when it resets, or use ReelGen AI in Settings.";
   if (/overloaded|529|503/i.test(text)) return "Claude is busy right now. Wait a minute and try again.";
   console.error("[claude code]", text);
   return null;

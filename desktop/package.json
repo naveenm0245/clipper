@@ -1,8 +1,8 @@
 {
-  "name": "clipr-desktop",
+  "name": "reelgen-desktop",
   "private": true,
   "version": "0.1.0",
-  "description": "Clipr for Mac: drop a clip, pick a style, get a finished short.",
+  "description": "ReelGen for Mac: drop a clip, pick a style, get a finished short.",
   "main": "out/main/index.js",
   "type": "module",
   "scripts": {

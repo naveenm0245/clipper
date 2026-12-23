@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Antigravity Video Editor: Edit Videos with AI | Clipr",
-  "description": "Use Google Antigravity to edit your videos. Clipr gives it a real timeline and skills to cut, caption, animate, mix and grade. Mac and Windows.",
+  "title": "Antigravity Video Editor: Edit Videos with AI | ReelGen",
+  "description": "Use Google Antigravity to edit your videos. ReelGen gives it a real timeline and skills to cut, caption, animate, mix and grade. Mac and Windows.",
   "alternates": {
     "canonical": "/antigravity-video-editor/"
   },
   "openGraph": {
-    "title": "Antigravity Video Editor: Edit Videos with AI | Clipr",
-    "description": "Use Google Antigravity to edit your videos. Clipr gives it a real timeline and skills to cut, caption, animate, mix and grade. Mac and Windows.",
+    "title": "Antigravity Video Editor: Edit Videos with AI | ReelGen",
+    "description": "Use Google Antigravity to edit your videos. ReelGen gives it a real timeline and skills to cut, caption, animate, mix and grade. Mac and Windows.",
     "type": "website",
     "url": "/antigravity-video-editor/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Antigravity Video Editor: Edit Videos with AI | Clipr",
-    "description": "Use Google Antigravity to edit your videos. Clipr gives it a real timeline and skills to cut, caption, animate, mix and grade. Mac and Windows.",
+    "title": "Antigravity Video Editor: Edit Videos with AI | ReelGen",
+    "description": "Use Google Antigravity to edit your videos. ReelGen gives it a real timeline and skills to cut, caption, animate, mix and grade. Mac and Windows.",
     "images": [
       "/og.jpg"
     ]
@@ -34,12 +34,12 @@ export default function AntigravityVideoEditorPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Which AI agents does Clipr work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}},{\"@type\":\"Question\",\"name\":\"How much does Clipr cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. Clipr does not sell AI credits.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit videos with Antigravity\",\"item\":\"https://clipr.lol/antigravity-video-editor/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Which AI agents does ReelGen work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}},{\"@type\":\"Question\",\"name\":\"How much does ReelGen cost?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. ReelGen does not sell AI credits.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit videos with Antigravity\",\"item\":\"https://reelgenai.com/antigravity-video-editor/\"}]}]}" }} />
       <SeoHeader />
       <main className="k-seo">
         <nav className="k-seo-crumbs" aria-label="Breadcrumb">
           <a href="/">
-            Clipr
+            ReelGen
           </a>
           <span aria-hidden="true">
             /
@@ -59,11 +59,11 @@ export default function AntigravityVideoEditorPage() {
             The agent you code with, now editing your video.
           </p>
           <p className="k-seo-intro">
-            Antigravity is great at code, but it has no timeline to edit video on. Clipr gives it one, plus five editing skills for cutting, captions, motion graphics, colour and sound. You type what you want in plain words and Antigravity builds the edit where you can see it.
+            Antigravity is great at code, but it has no timeline to edit video on. ReelGen gives it one, plus five editing skills for cutting, captions, motion graphics, colour and sound. You type what you want in plain words and Antigravity builds the edit where you can see it.
           </p>
           <div className="k-hero-cta">
             <a className="k-btn dark" href="/#pricing">
-              Get Clipr
+              Get ReelGen
             </a>
             <a className="k-btn light" href="/">
               See how it works
@@ -86,7 +86,7 @@ export default function AntigravityVideoEditorPage() {
                 Pick Antigravity as your agent
               </h3>
               <p>
-                Clipr uses the agent on your computer, under your own account.
+                ReelGen uses the agent on your computer, under your own account.
               </p>
             </li>
             <li>
@@ -180,7 +180,7 @@ export default function AntigravityVideoEditorPage() {
             Works on Antigravity's free plan
           </h2>
           <p>
-            Antigravity has a free plan with usage limits, so you can start editing without paying for any AI. Clipr does not sell AI credits: the edit always runs on the agent you pick.
+            Antigravity has a free plan with usage limits, so you can start editing without paying for any AI. ReelGen does not sell AI credits: the edit always runs on the agent you pick.
           </p>
         </section>
         <section className="k-seo-block k-seo-text">
@@ -198,10 +198,10 @@ export default function AntigravityVideoEditorPage() {
           <div className="k-faq-list">
             <details>
               <summary>
-                Which AI agents does Clipr work with?
+                Which AI agents does ReelGen work with?
               </summary>
               <p>
-                Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.
+                Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.
               </p>
             </details>
             <details>
@@ -222,17 +222,17 @@ export default function AntigravityVideoEditorPage() {
             </details>
             <details>
               <summary>
-                How much does Clipr cost?
+                How much does ReelGen cost?
               </summary>
               <p>
-                Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. Clipr does not sell AI credits.
+                Lifetime is $99 once, with every update included, and costs less during the launch. There are also Monthly ($29) and Yearly ($99) plans you can cancel anytime. ReelGen does not sell AI credits.
               </p>
             </details>
           </div>
         </section>
         <section className="k-seo-block" aria-labelledby="more">
           <h2 id="more">
-            More ways to use Clipr
+            More ways to use ReelGen
           </h2>
           <ul className="k-seo-more">
             <li>

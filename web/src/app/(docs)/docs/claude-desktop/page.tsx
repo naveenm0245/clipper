@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Add Clipr to Claude Desktop · Clipr Docs",
-  "description": "How to add the Clipr MCP to Claude Desktop on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
+  "title": "Add ReelGen to Claude Desktop · ReelGen Docs",
+  "description": "How to add the ReelGen MCP to Claude Desktop on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
   "alternates": {
     "canonical": "/docs/claude-desktop/"
   },
   "openGraph": {
-    "title": "Add Clipr to Claude Desktop · Clipr Docs",
-    "description": "How to add the Clipr MCP to Claude Desktop on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
+    "title": "Add ReelGen to Claude Desktop · ReelGen Docs",
+    "description": "How to add the ReelGen MCP to Claude Desktop on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
     "type": "website",
     "url": "/docs/claude-desktop/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Add Clipr to Claude Desktop · Clipr Docs",
-    "description": "How to add the Clipr MCP to Claude Desktop on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
+    "title": "Add ReelGen to Claude Desktop · ReelGen Docs",
+    "description": "How to add the ReelGen MCP to Claude Desktop on Mac and Windows: the one-line installer, adding it by hand, checking it is connected and making your first short.",
     "images": [
       "/og.jpg"
     ]
@@ -149,7 +149,7 @@ export default function DocsClaudeDesktopPage() {
           <h1 className="dcs-title" data-astro-cid-fxxejl6o="">
             <img src={m("/docs-logos/claude.png")} alt="" width="52" height="52" data-astro-cid-fxxejl6o="" />
             <span data-astro-cid-fxxejl6o="">
-              Add Clipr to Claude Desktop
+              Add ReelGen to Claude Desktop
             </span>
           </h1>
           <p className="dcs-lead" data-astro-cid-fxxejl6o="">
@@ -162,12 +162,12 @@ export default function DocsClaudeDesktopPage() {
             <li className="dcs-step" data-astro-cid-fxxejl6o="">
               <div className="dcs-step-body" data-astro-cid-fxxejl6o="">
                 <h3 data-astro-cid-fxxejl6o="">
-                  Run the Clipr MCP installer
+                  Run the ReelGen MCP installer
                 </h3>
                 <p data-astro-cid-fxxejl6o="">
-                  It installs the Clipr MCP and adds it to Claude Desktop and every other AI app on your computer, with the settings below already done. Approve the install in the browser with the Google account you bought Clipr with. Or paste{" "}
+                  It installs the ReelGen MCP and adds it to Claude Desktop and every other AI app on your computer, with the settings below already done. Approve the install in the browser with the Google account you bought ReelGen with. Or paste{" "}
                   <code data-astro-cid-fxxejl6o="">
-                    {"Read https://clipr.lol/mcp to install Clipr MCP"}
+                    {"Read https://reelgenai.com/mcp to install ReelGen MCP"}
                   </code>
                   {" "}into your AI agent and it runs this for you.
                 </p>
@@ -178,10 +178,10 @@ export default function DocsClaudeDesktopPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"curl -fsSL https://clipr.lol/install-mcp.sh | bash"}
+                        {"curl -fsSL https://reelgenai.com/install-mcp.sh | bash"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="curl -fsSL https://clipr.lol/install-mcp.sh | bash" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="curl -fsSL https://reelgenai.com/install-mcp.sh | bash" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -193,10 +193,10 @@ export default function DocsClaudeDesktopPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"irm https://clipr.lol/install-mcp.ps1 | iex"}
+                        {"irm https://reelgenai.com/install-mcp.ps1 | iex"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="irm https://clipr.lol/install-mcp.ps1 | iex" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="irm https://reelgenai.com/install-mcp.ps1 | iex" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -208,7 +208,7 @@ export default function DocsClaudeDesktopPage() {
             Add it by hand
           </h2>
           <p className="dcs-lead" data-astro-cid-fxxejl6o="">
-            Only if you installed Clipr MCP but Claude Desktop doesn't show it, or you prefer to set it up yourself.
+            Only if you installed ReelGen MCP but Claude Desktop doesn't show it, or you prefer to set it up yourself.
           </p>
           <ol className="dcs-steps">
             <li className="dcs-step">
@@ -262,12 +262,12 @@ export default function DocsClaudeDesktopPage() {
             <li className="dcs-step">
               <div className="dcs-step-body">
                 <h3>
-                  Add Clipr
+                  Add ReelGen
                 </h3>
                 <p>
                   Add{" "}
                   <code>
-                    {"clipr"}
+                    {"reelgen"}
                   </code>
                   {" "}inside{" "}
                   <code>
@@ -279,7 +279,7 @@ export default function DocsClaudeDesktopPage() {
                   </code>
                   {" "}with your user name on this computer (on Windows, your folder in C:\Users). To print the exact path, run{" "}
                   <code>
-                    {"echo \"$HOME/Library/Application Support/Clipr MCP/mcp/clipr-mcp\""}
+                    {"echo \"$HOME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp\""}
                   </code>
                   {" "}in Terminal on Mac.
                 </p>
@@ -290,10 +290,10 @@ export default function DocsClaudeDesktopPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"{\n  \"mcpServers\": {\n    \"clipr\": {\n      \"command\": \"/Users/YOUR-NAME/Library/Application Support/Clipr MCP/mcp/clipr-mcp\",\n      \"args\": []\n    }\n  }\n}"}
+                        {"{\n  \"mcpServers\": {\n    \"reelgen\": {\n      \"command\": \"/Users/YOUR-NAME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp\",\n      \"args\": []\n    }\n  }\n}"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy={"{\n  \"mcpServers\": {\n    \"clipr\": {\n      \"command\": \"/Users/YOUR-NAME/Library/Application Support/Clipr MCP/mcp/clipr-mcp\",\n      \"args\": []\n    }\n  }\n}"} aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy={"{\n  \"mcpServers\": {\n    \"reelgen\": {\n      \"command\": \"/Users/YOUR-NAME/Library/Application Support/ReelGen MCP/mcp/reelgen-mcp\",\n      \"args\": []\n    }\n  }\n}"} aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -305,10 +305,10 @@ export default function DocsClaudeDesktopPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"{\n  \"mcpServers\": {\n    \"clipr\": {\n      \"command\": \"C:\\\\Users\\\\YOUR-NAME\\\\AppData\\\\Roaming\\\\Clipr MCP\\\\mcp\\\\clipr-mcp.cmd\",\n      \"args\": []\n    }\n  }\n}"}
+                        {"{\n  \"mcpServers\": {\n    \"reelgen\": {\n      \"command\": \"C:\\\\Users\\\\YOUR-NAME\\\\AppData\\\\Roaming\\\\ReelGen MCP\\\\mcp\\\\reelgen-mcp.cmd\",\n      \"args\": []\n    }\n  }\n}"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy={"{\n  \"mcpServers\": {\n    \"clipr\": {\n      \"command\": \"C:\\\\Users\\\\YOUR-NAME\\\\AppData\\\\Roaming\\\\Clipr MCP\\\\mcp\\\\clipr-mcp.cmd\",\n      \"args\": []\n    }\n  }\n}"} aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy={"{\n  \"mcpServers\": {\n    \"reelgen\": {\n      \"command\": \"C:\\\\Users\\\\YOUR-NAME\\\\AppData\\\\Roaming\\\\ReelGen MCP\\\\mcp\\\\reelgen-mcp.cmd\",\n      \"args\": []\n    }\n  }\n}"} aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -338,7 +338,7 @@ export default function DocsClaudeDesktopPage() {
                 <p>
                   Start a new chat and open the tools menu under the message box:{" "}
                   <strong>
-                    clipr
+                    reelgen
                   </strong>
                   {" "}should be listed with its tools turned on. If Claude shows an error about it, see the fixes below.
                 </p>
@@ -355,7 +355,7 @@ export default function DocsClaudeDesktopPage() {
                   Ask for your first short
                 </h3>
                 <p>
-                  In a new chat, give Claude your clip and a skill in plain words. The first time Claude uses a Clipr tool it asks for permission: choose{" "}
+                  In a new chat, give Claude your clip and a skill in plain words. The first time Claude uses a ReelGen tool it asks for permission: choose{" "}
                   <strong>
                     Allow always
                   </strong>
@@ -385,7 +385,7 @@ export default function DocsClaudeDesktopPage() {
           <div className="dcs-faq" data-astro-cid-fxxejl6o="">
             <details data-astro-cid-fxxejl6o="">
               <summary data-astro-cid-fxxejl6o="">
-                clipr is not in the tools menu
+                reelgen is not in the tools menu
               </summary>
               <p data-astro-cid-fxxejl6o="">
                 Quit Claude fully and open it again. Then check the file is valid JSON (a missing comma breaks every server) and that the path in{" "}
@@ -421,8 +421,8 @@ export default function DocsClaudeDesktopPage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

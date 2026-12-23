@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Copy a Creator's Video Editing Style with AI | Clipr",
-  "description": "Show Clipr a few reels you love and it edits your own footage the same way: their pace, captions, colour and motion. Your video, their edit.",
+  "title": "Copy a Creator's Video Editing Style with AI | ReelGen",
+  "description": "Show ReelGen a few reels you love and it edits your own footage the same way: their pace, captions, colour and motion. Your video, their edit.",
   "alternates": {
     "canonical": "/clone-editing-style/"
   },
   "openGraph": {
-    "title": "Copy a Creator's Video Editing Style with AI | Clipr",
-    "description": "Show Clipr a few reels you love and it edits your own footage the same way: their pace, captions, colour and motion. Your video, their edit.",
+    "title": "Copy a Creator's Video Editing Style with AI | ReelGen",
+    "description": "Show ReelGen a few reels you love and it edits your own footage the same way: their pace, captions, colour and motion. Your video, their edit.",
     "type": "website",
     "url": "/clone-editing-style/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Copy a Creator's Video Editing Style with AI | Clipr",
-    "description": "Show Clipr a few reels you love and it edits your own footage the same way: their pace, captions, colour and motion. Your video, their edit.",
+    "title": "Copy a Creator's Video Editing Style with AI | ReelGen",
+    "description": "Show ReelGen a few reels you love and it edits your own footage the same way: their pace, captions, colour and motion. Your video, their edit.",
     "images": [
       "/og.jpg"
     ]
@@ -34,12 +34,12 @@ export default function CloneEditingStylePage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can AI copy a video editing style?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Clipr studies a creator's latest public reels on your computer and learns their pace, captions, colour and motion, then edits your own footage the same way.\"}},{\"@type\":\"Question\",\"name\":\"What does it learn from the reels?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pace, captions, colour and motion: how fast the cuts come, how captions look and move, the colour grade and the graphics.\"}},{\"@type\":\"Question\",\"name\":\"Does it copy their footage?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. It only learns how they edit. Your video is made from your own footage.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does Clipr work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit like your favourite creator\",\"item\":\"https://clipr.lol/clone-editing-style/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can AI copy a video editing style?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. ReelGen studies a creator's latest public reels on your computer and learns their pace, captions, colour and motion, then edits your own footage the same way.\"}},{\"@type\":\"Question\",\"name\":\"What does it learn from the reels?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pace, captions, colour and motion: how fast the cuts come, how captions look and move, the colour grade and the graphics.\"}},{\"@type\":\"Question\",\"name\":\"Does it copy their footage?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. It only learns how they edit. Your video is made from your own footage.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does ReelGen work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit like your favourite creator\",\"item\":\"https://reelgenai.com/clone-editing-style/\"}]}]}" }} />
       <SeoHeader />
       <main className="k-seo">
         <nav className="k-seo-crumbs" aria-label="Breadcrumb">
           <a href="/">
-            Clipr
+            ReelGen
           </a>
           <span aria-hidden="true">
             /
@@ -59,11 +59,11 @@ export default function CloneEditingStylePage() {
             Your video, their edit.
           </p>
           <p className="k-seo-intro">
-            Found a creator whose edits you love? Show Clipr a few of their public reels. It studies them on your computer and learns how they edit: the pace of the cuts, the captions, the colour and the motion. Then it edits your own footage the same way.
+            Found a creator whose edits you love? Show ReelGen a few of their public reels. It studies them on your computer and learns how they edit: the pace of the cuts, the captions, the colour and the motion. Then it edits your own footage the same way.
           </p>
           <div className="k-hero-cta">
             <a className="k-btn dark" href="/#pricing">
-              Get Clipr
+              Get ReelGen
             </a>
             <a className="k-btn light" href="/">
               See how it works
@@ -94,7 +94,7 @@ export default function CloneEditingStylePage() {
                 2
               </span>
               <h3>
-                Clipr learns the style
+                ReelGen learns the style
               </h3>
               <p>
                 Pace, captions, colour and motion, studied on your computer.
@@ -169,7 +169,7 @@ export default function CloneEditingStylePage() {
             Is cloning a creator allowed?
           </h2>
           <p>
-            Clipr learns how a creator edits, the way any editor learns from work they admire. None of their footage, voice or face goes into your video. You edit your own footage in that style.
+            ReelGen learns how a creator edits, the way any editor learns from work they admire. None of their footage, voice or face goes into your video. You edit your own footage in that style.
           </p>
         </section>
         <section className="k-seo-block k-seo-text">
@@ -177,7 +177,7 @@ export default function CloneEditingStylePage() {
             Keep the style for every video
           </h2>
           <p>
-            Once Clipr knows a style, use it again on your next video in one line, so every reel looks like it came from the same editor.
+            Once ReelGen knows a style, use it again on your next video in one line, so every reel looks like it came from the same editor.
           </p>
         </section>
         <section className="k-seo-block" aria-labelledby="faq">
@@ -190,7 +190,7 @@ export default function CloneEditingStylePage() {
                 Can AI copy a video editing style?
               </summary>
               <p>
-                Yes. Clipr studies a creator's latest public reels on your computer and learns their pace, captions, colour and motion, then edits your own footage the same way.
+                Yes. ReelGen studies a creator's latest public reels on your computer and learns their pace, captions, colour and motion, then edits your own footage the same way.
               </p>
             </details>
             <details>
@@ -211,10 +211,10 @@ export default function CloneEditingStylePage() {
             </details>
             <details>
               <summary>
-                Which AI agents does Clipr work with?
+                Which AI agents does ReelGen work with?
               </summary>
               <p>
-                Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.
+                Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.
               </p>
             </details>
             <details>
@@ -229,7 +229,7 @@ export default function CloneEditingStylePage() {
         </section>
         <section className="k-seo-block" aria-labelledby="more">
           <h2 id="more">
-            More ways to use Clipr
+            More ways to use ReelGen
           </h2>
           <ul className="k-seo-more">
             <li>

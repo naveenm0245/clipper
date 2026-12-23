@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "OpenCode Video Editor with Free AI Models | Clipr",
-  "description": "Edit videos without paying for an AI plan. Clipr works with OpenCode, which comes with free AI models and needs no sign-in.",
+  "title": "OpenCode Video Editor with Free AI Models | ReelGen",
+  "description": "Edit videos without paying for an AI plan. ReelGen works with OpenCode, which comes with free AI models and needs no sign-in.",
   "alternates": {
     "canonical": "/opencode-video-editor/"
   },
   "openGraph": {
-    "title": "OpenCode Video Editor with Free AI Models | Clipr",
-    "description": "Edit videos without paying for an AI plan. Clipr works with OpenCode, which comes with free AI models and needs no sign-in.",
+    "title": "OpenCode Video Editor with Free AI Models | ReelGen",
+    "description": "Edit videos without paying for an AI plan. ReelGen works with OpenCode, which comes with free AI models and needs no sign-in.",
     "type": "website",
     "url": "/opencode-video-editor/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "OpenCode Video Editor with Free AI Models | Clipr",
-    "description": "Edit videos without paying for an AI plan. Clipr works with OpenCode, which comes with free AI models and needs no sign-in.",
+    "title": "OpenCode Video Editor with Free AI Models | ReelGen",
+    "description": "Edit videos without paying for an AI plan. ReelGen works with OpenCode, which comes with free AI models and needs no sign-in.",
     "images": [
       "/og.jpg"
     ]
@@ -34,12 +34,12 @@ export default function OpencodeVideoEditorPage() {
   return (
     <>
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" precedence="default" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://clipr.lol/#org\",\"name\":\"Clipr\",\"url\":\"https://clipr.lol/\",\"logo\":\"https://clipr.lol/logo.webp\",\"email\":\"contact@clipr.lol\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://clipr.lol/#app\",\"name\":\"Clipr\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://clipr.lol/\",\"image\":\"https://clipr.lol/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://clipr.lol/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://clipr.lol/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I use Clipr without paying for an AI plan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. OpenCode comes with free AI models and needs no sign-in. Antigravity also has a free plan, with usage limits.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does Clipr work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Clipr\",\"item\":\"https://clipr.lol/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit videos with free AI models\",\"item\":\"https://clipr.lol/opencode-video-editor/\"}]}]}" }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://reelgenai.com/#org\",\"name\":\"ReelGen\",\"url\":\"https://reelgenai.com/\",\"logo\":\"https://reelgenai.com/logo.webp\",\"email\":\"contact@reelgenai.com\"},{\"@type\":\"SoftwareApplication\",\"@id\":\"https://reelgenai.com/#app\",\"name\":\"ReelGen\",\"applicationCategory\":\"MultimediaApplication\",\"applicationSubCategory\":\"Video editor\",\"operatingSystem\":\"macOS 12 or later, Windows 10, Windows 11\",\"url\":\"https://reelgenai.com/\",\"image\":\"https://reelgenai.com/og.jpg\",\"description\":\"A desktop video editor that lets Claude Code, Codex, Antigravity or OpenCode cut, caption, animate, mix and grade your video on a real timeline.\",\"publisher\":{\"@id\":\"https://reelgenai.com/#org\"},\"offers\":[{\"@type\":\"Offer\",\"name\":\"Lifetime\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Yearly\",\"price\":\"99\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"},{\"@type\":\"Offer\",\"name\":\"Monthly\",\"price\":\"29\",\"priceCurrency\":\"USD\",\"url\":\"https://reelgenai.com/#pricing\"}]},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I use ReelGen without paying for an AI plan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. OpenCode comes with free AI models and needs no sign-in. Antigravity also has a free plan, with usage limits.\"}},{\"@type\":\"Question\",\"name\":\"Which AI agents does ReelGen work with?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.\"}},{\"@type\":\"Question\",\"name\":\"Can I change the edit by hand?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Every cut, caption and graphic lands on a real timeline as a normal clip you can trim, move and undo, like in any video editor.\"}},{\"@type\":\"Question\",\"name\":\"Does it upload my videos?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your footage, projects and exports stay on your computer.\"}}]},{\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"ReelGen\",\"item\":\"https://reelgenai.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Edit videos with free AI models\",\"item\":\"https://reelgenai.com/opencode-video-editor/\"}]}]}" }} />
       <SeoHeader />
       <main className="k-seo">
         <nav className="k-seo-crumbs" aria-label="Breadcrumb">
           <a href="/">
-            Clipr
+            ReelGen
           </a>
           <span aria-hidden="true">
             /
@@ -56,14 +56,14 @@ export default function OpencodeVideoEditorPage() {
             Edit videos without paying for AI.
           </h1>
           <p className="k-seo-accent">
-            OpenCode's free models, Clipr' timeline.
+            OpenCode's free models, ReelGen' timeline.
           </p>
           <p className="k-seo-intro">
-            Not paying for Claude or ChatGPT? You can still edit with AI. OpenCode comes with free AI models and needs no sign-in, and Clipr works with it out of the box. You get the same five editing skills and the same timeline, with no AI bill.
+            Not paying for Claude or ChatGPT? You can still edit with AI. OpenCode comes with free AI models and needs no sign-in, and ReelGen works with it out of the box. You get the same five editing skills and the same timeline, with no AI bill.
           </p>
           <div className="k-hero-cta">
             <a className="k-btn dark" href="/#pricing">
-              Get Clipr
+              Get ReelGen
             </a>
             <a className="k-btn light" href="/">
               See how it works
@@ -180,7 +180,7 @@ export default function OpencodeVideoEditorPage() {
             Free models, or the best edits
           </h2>
           <p>
-            OpenCode's free models are the cheapest way to start. If you already pay for Claude Code or Codex, use that for the best edits. Clipr works with both, so you can switch whenever you want.
+            OpenCode's free models are the cheapest way to start. If you already pay for Claude Code or Codex, use that for the best edits. ReelGen works with both, so you can switch whenever you want.
           </p>
         </section>
         <section className="k-seo-block k-seo-text">
@@ -188,7 +188,7 @@ export default function OpencodeVideoEditorPage() {
             What you do pay for
           </h2>
           <p>
-            Clipr itself: Lifetime is one payment with every update included, or pick a monthly or yearly plan. No AI credits, no per-minute fees.
+            ReelGen itself: Lifetime is one payment with every update included, or pick a monthly or yearly plan. No AI credits, no per-minute fees.
           </p>
         </section>
         <section className="k-seo-block" aria-labelledby="faq">
@@ -198,7 +198,7 @@ export default function OpencodeVideoEditorPage() {
           <div className="k-faq-list">
             <details>
               <summary>
-                Can I use Clipr without paying for an AI plan?
+                Can I use ReelGen without paying for an AI plan?
               </summary>
               <p>
                 Yes. OpenCode comes with free AI models and needs no sign-in. Antigravity also has a free plan, with usage limits.
@@ -206,10 +206,10 @@ export default function OpencodeVideoEditorPage() {
             </details>
             <details>
               <summary>
-                Which AI agents does Clipr work with?
+                Which AI agents does ReelGen work with?
               </summary>
               <p>
-                Claude Code, Codex, Antigravity and OpenCode. Clipr does not sell AI credits: the editing runs on the agent you pick, under your own account.
+                Claude Code, Codex, Antigravity and OpenCode. ReelGen does not sell AI credits: the editing runs on the agent you pick, under your own account.
               </p>
             </details>
             <details>
@@ -232,7 +232,7 @@ export default function OpencodeVideoEditorPage() {
         </section>
         <section className="k-seo-block" aria-labelledby="more">
           <h2 id="more">
-            More ways to use Clipr
+            More ways to use ReelGen
           </h2>
           <ul className="k-seo-more">
             <li>

@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Tutorial 1: the Clipr editor · Clipr Docs",
-  "description": "Learn the Clipr editor step by step, with screenshots: add footage, ask the AI to edit, make a Layercut motion-graphics short, cut by words, add captions, music, text and effects, and export.",
+  "title": "Tutorial 1: the ReelGen editor · ReelGen Docs",
+  "description": "Learn the ReelGen editor step by step, with screenshots: add footage, ask the AI to edit, make a Layercut motion-graphics short, cut by words, add captions, music, text and effects, and export.",
   "alternates": {
     "canonical": "/docs/tutorial/editor/"
   },
   "openGraph": {
-    "title": "Tutorial 1: the Clipr editor · Clipr Docs",
-    "description": "Learn the Clipr editor step by step, with screenshots: add footage, ask the AI to edit, make a Layercut motion-graphics short, cut by words, add captions, music, text and effects, and export.",
+    "title": "Tutorial 1: the ReelGen editor · ReelGen Docs",
+    "description": "Learn the ReelGen editor step by step, with screenshots: add footage, ask the AI to edit, make a Layercut motion-graphics short, cut by words, add captions, music, text and effects, and export.",
     "type": "website",
     "url": "/docs/tutorial/editor/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Tutorial 1: the Clipr editor · Clipr Docs",
-    "description": "Learn the Clipr editor step by step, with screenshots: add footage, ask the AI to edit, make a Layercut motion-graphics short, cut by words, add captions, music, text and effects, and export.",
+    "title": "Tutorial 1: the ReelGen editor · ReelGen Docs",
+    "description": "Learn the ReelGen editor step by step, with screenshots: add footage, ask the AI to edit, make a Layercut motion-graphics short, cut by words, add captions, music, text and effects, and export.",
     "images": [
       "/og.jpg"
     ]
@@ -144,12 +144,12 @@ export default function DocsTutorialEditorPage() {
           <p className="dcs-next" data-astro-cid-xdw7ae55="">
             Part 2:{" "}
             <a href="/docs/tutorial/mcp/" data-astro-cid-xdw7ae55="">
-              use Clipr from Claude, Codex and other AI apps (the MCP)
+              use ReelGen from Claude, Codex and other AI apps (the MCP)
             </a>
             .
           </p>
           <p className="dcs-lead" data-astro-cid-xdw7ae55="">
-            The Clipr editor is a full video editor with an AI editor inside it. Drop in a raw clip, ask for what you want, and watch it cut, caption and add motion graphics on the timeline. Every screenshot here is the real app editing a real clip.
+            The ReelGen editor is a full video editor with an AI editor inside it. Drop in a raw clip, ask for what you want, and watch it cut, caption and add motion graphics on the timeline. Every screenshot here is the real app editing a real clip.
           </p>
           <h2 data-astro-cid-xdw7ae55="">
             Start
@@ -161,19 +161,19 @@ export default function DocsTutorialEditorPage() {
                   Install the editor and open it
                 </h3>
                 <p>
-                  The editor is the Clipr desktop app for Mac and Windows. Install it with one line from{" "}
+                  The editor is the ReelGen desktop app for Mac and Windows. Install it with one line from{" "}
                   <a href="/desktop/">
-                    clipr.lol/desktop
+                    reelgenai.com/desktop
                   </a>
                   , then open{" "}
                   <strong>
-                    Clipr
+                    ReelGen
                   </strong>
                   . The home screen asks what video you are making: type it, drop your footage on the box, or pick a skill at the bottom to make your video in that style.
                 </p>
                 <figure className="dcs-shot">
                   <a href={m("/docs-tutorial/editor-home.webp")} target="_blank" rel="noopener">
-                    <img src={m("/docs-tutorial/editor-home.webp")} alt="The Clipr home screen: a box to describe your video or drop footage, and the skills underneath" width="1800" height="1126" loading="lazy" decoding="async" />
+                    <img src={m("/docs-tutorial/editor-home.webp")} alt="The ReelGen home screen: a box to describe your video or drop footage, and the skills underneath" width="1800" height="1126" loading="lazy" decoding="async" />
                   </a>
                 </figure>
               </div>
@@ -188,7 +188,7 @@ export default function DocsTutorialEditorPage() {
                   <strong>
                     Browse
                   </strong>
-                  . The editor opens with your clip already on the timeline. The first time, Clipr reads the words in your video on this computer (
+                  . The editor opens with your clip already on the timeline. The first time, ReelGen reads the words in your video on this computer (
                   <em>
                     Reading your words
                   </em>
@@ -222,7 +222,7 @@ export default function DocsTutorialEditorPage() {
                   <strong>
                     Right:
                   </strong>
-                  {" "}the chat, where you ask Clipr for an edit in plain words. Click a clip on the timeline and it is attached to your next chat message.
+                  {" "}the chat, where you ask ReelGen for an edit in plain words. Click a clip on the timeline and it is attached to your next chat message.
                 </p>
                 <figure className="dcs-shot">
                   <a href={m("/docs-tutorial/editor-tour.webp")} target="_blank" rel="noopener">
@@ -242,7 +242,7 @@ export default function DocsTutorialEditorPage() {
                   Pick the AI that edits for you
                 </h3>
                 <p>
-                  Click the model name under the chat box. Clipr works with Claude, GPT (Codex), Gemini and OpenCode, using the AI apps already on your computer. One that says{" "}
+                  Click the model name under the chat box. ReelGen works with Claude, GPT (Codex), Gemini and OpenCode, using the AI apps already on your computer. One that says{" "}
                   <strong>
                     Sign in
                   </strong>
@@ -277,7 +277,7 @@ export default function DocsTutorialEditorPage() {
                   <em>
                     Add music under my voice
                   </em>
-                  . Send it and Clipr gets to work: it watches the video, finds the pauses and repeated takes, and writes a plan. You see every step in the chat.
+                  . Send it and ReelGen gets to work: it watches the video, finds the pauses and repeated takes, and writes a plan. You see every step in the chat.
                 </p>
                 <div className="dc-code">
                   <p className="dc-where">
@@ -296,7 +296,7 @@ export default function DocsTutorialEditorPage() {
                 </div>
                 <figure className="dcs-shot narrow">
                   <a href={m("/docs-tutorial/editor-working.webp")} target="_blank" rel="noopener">
-                    <img src={m("/docs-tutorial/editor-working.webp")} alt="The chat while Clipr works: it found the pauses and the retakes and wrote the edit plan" width="744" height="1240" loading="lazy" decoding="async" />
+                    <img src={m("/docs-tutorial/editor-working.webp")} alt="The chat while ReelGen works: it found the pauses and the retakes and wrote the edit plan" width="744" height="1240" loading="lazy" decoding="async" />
                   </a>
                 </figure>
               </div>
@@ -326,7 +326,7 @@ export default function DocsTutorialEditorPage() {
                   Or make it in a skill's style
                 </h3>
                 <p>
-                  Pick a skill on the home screen (Layercut, Spiral, Eclipse, Aurora, Explainer, Retro, Billboard, Wine, Vox Collage) and drop your clip, or ask for it in the chat. Clipr builds the full motion-graphics edit for you: here a Layercut edit with a giant word behind the speaker, glowing captions and moving plates, all on the timeline so you can still change any piece.{" "}
+                  Pick a skill on the home screen (Layercut, Spiral, Eclipse, Aurora, Explainer, Retro, Billboard, Wine, Vox Collage) and drop your clip, or ask for it in the chat. ReelGen builds the full motion-graphics edit for you: here a Layercut edit with a giant word behind the speaker, glowing captions and moving plates, all on the timeline so you can still change any piece.{" "}
                   <a href="/docs/skills/">
                     See every skill
                   </a>
@@ -511,12 +511,12 @@ export default function DocsTutorialEditorPage() {
           <div className="dcs-faq" data-astro-cid-xdw7ae55="">
             <details data-astro-cid-xdw7ae55="">
               <summary data-astro-cid-xdw7ae55="">
-                Do I need the editor to use Clipr?
+                Do I need the editor to use ReelGen?
               </summary>
               <p data-astro-cid-xdw7ae55="">
                 No. The editor is optional. With the{" "}
                 <a href="/docs/tutorial/mcp/">
-                  Clipr MCP
+                  ReelGen MCP
                 </a>
                 {" "}you make the same videos from Claude, Codex, OpenCode or Antigravity without opening any window.
               </p>
@@ -538,7 +538,7 @@ export default function DocsTutorialEditorPage() {
                 Where is my footage kept?
               </summary>
               <p data-astro-cid-xdw7ae55="">
-                On your computer. Clipr edits, reads your words and renders on your machine; nothing is uploaded to edit.
+                On your computer. ReelGen edits, reads your words and renders on your machine; nothing is uploaded to edit.
               </p>
             </details>
             <details data-astro-cid-xdw7ae55="">
@@ -556,8 +556,8 @@ export default function DocsTutorialEditorPage() {
           </div>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

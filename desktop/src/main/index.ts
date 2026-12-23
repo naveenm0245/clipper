@@ -186,10 +186,10 @@ app.whenReady().then(() => {
       if (which === "desktop") {
         connectDesktop(engineCommand(ENGINE));
         await restartDesktop();
-        return { ok: true, text: "Connected. Claude has restarted with Clipr in it." };
+        return { ok: true, text: "Connected. Claude has restarted with ReelGen in it." };
       }
       await connectCode(engineCommand(ENGINE), SKILLS);
-      return { ok: true, text: "Connected. In Claude Code, type /clipr-wine (or any style) to start." };
+      return { ok: true, text: "Connected. In Claude Code, type /reelgen-wine (or any style) to start." };
     } catch (e) {
       console.error("[connect]", e);
       return { ok: false, text: (e as Error).message };

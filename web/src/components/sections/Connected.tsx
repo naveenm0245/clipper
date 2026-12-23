@@ -22,7 +22,7 @@ export default function Connected() {
           Your agent, connected.
         </h2>
         <p>
-          Clipr plugs into the Claude Code, Codex, Antigravity or OpenCode on your computer. It reads the transcript, edits the timeline and checks the frames, one step after another.
+          ReelGen plugs into the Claude Code, Codex, Antigravity or OpenCode on your computer. It reads the transcript, edits the timeline and checks the frames, one step after another.
         </p>
       </div>
       <div className="k-mini">

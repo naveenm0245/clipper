@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import type { AccountState } from "../../shared/types";
 
-/** Where the AI runs: the person's own Claude Code, included with a Clipr plan, or handed to their Claude app. */
+/** Where the AI runs: the person's own Claude Code, included with a ReelGen plan, or handed to their Claude app. */
 export function Settings(p: { account: AccountState; refresh: () => Promise<void>; close: () => void }) {
   const a = p.account;
   const [code, setCode] = useState<string | null>(null);
@@ -84,7 +84,7 @@ export function Settings(p: { account: AccountState; refresh: () => Promise<void
         <label className={`mode ${a.mode === "included" ? "on" : ""}`}>
           <input type="radio" checked={a.mode === "included"} onChange={() => void choose("included")} />
           <div>
-            <strong>Clipr AI</strong>
+            <strong>ReelGen AI</strong>
             <span>Included with your plan. Nothing to set up.</span>
             {a.mode === "included" && (
               <div className="mode-body">

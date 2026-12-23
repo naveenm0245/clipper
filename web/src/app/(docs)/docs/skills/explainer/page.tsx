@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Explainer skill · Clipr Docs",
-  "description": "Explainer in Clipr: Your footage in cards on a paper board, big type on every word, marks drawn by hand. A real before and after, and the one line you type in your AI app.",
+  "title": "Explainer skill · ReelGen Docs",
+  "description": "Explainer in ReelGen: Your footage in cards on a paper board, big type on every word, marks drawn by hand. A real before and after, and the one line you type in your AI app.",
   "alternates": {
     "canonical": "/docs/skills/explainer/"
   },
   "openGraph": {
-    "title": "Explainer skill · Clipr Docs",
-    "description": "Explainer in Clipr: Your footage in cards on a paper board, big type on every word, marks drawn by hand. A real before and after, and the one line you type in your AI app.",
+    "title": "Explainer skill · ReelGen Docs",
+    "description": "Explainer in ReelGen: Your footage in cards on a paper board, big type on every word, marks drawn by hand. A real before and after, and the one line you type in your AI app.",
     "type": "website",
     "url": "/docs/skills/explainer/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Explainer skill · Clipr Docs",
-    "description": "Explainer in Clipr: Your footage in cards on a paper board, big type on every word, marks drawn by hand. A real before and after, and the one line you type in your AI app.",
+    "title": "Explainer skill · ReelGen Docs",
+    "description": "Explainer in ReelGen: Your footage in cards on a paper board, big type on every word, marks drawn by hand. A real before and after, and the one line you type in your AI app.",
     "images": [
       "/og.jpg"
     ]
@@ -199,10 +199,10 @@ export default function DocsSkillsExplainerPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"/clipr-explainer ~/Desktop/take1.mov"}
+                        {"/reelgen-explainer ~/Desktop/take1.mov"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="/clipr-explainer ~/Desktop/take1.mov" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="/reelgen-explainer ~/Desktop/take1.mov" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -231,7 +231,7 @@ export default function DocsSkillsExplainerPage() {
                   Get the video
                 </h3>
                 <p data-astro-cid-6obdzn55="">
-                  The MP4 is saved in Movies/Clipr (Videos\Clipr on Windows). Want a change? Say it in plain words and it edits the same project.
+                  The MP4 is saved in Movies/ReelGen (Videos\ReelGen on Windows). Want a change? Say it in plain words and it edits the same project.
                 </p>
               </div>
             </li>
@@ -290,8 +290,8 @@ export default function DocsSkillsExplainerPage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>

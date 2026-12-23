@@ -1,6 +1,6 @@
 // Drives the MCP server over stdio like an AI app would, on one clip.
 // Usage: bun scripts/smoke.ts <clip> <outdir> [captionStyle]
-// SMOKE_ENGINE=<Clipr.app>/Contents/Resources/engine tests a packaged engine with only what it
+// SMOKE_ENGINE=<ReelGen.app>/Contents/Resources/engine tests a packaged engine with only what it
 // carries (its own Bun, the system PATH, nothing from Homebrew).
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
 import { StdioClientTransport } from "@modelcontextprotocol/sdk/client/stdio.js";

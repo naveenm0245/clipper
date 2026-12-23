@@ -23,8 +23,8 @@ export default function PayFailDialog() {
         </button>
         <p className="k-payfail-fine">
           Stuck? Write to{" "}
-          <a href="mailto:contact@clipr.lol">
-            contact@clipr.lol
+          <a href="mailto:contact@reelgenai.com">
+            contact@reelgenai.com
           </a>
           {" "}and we'll sort it out.
         </p>

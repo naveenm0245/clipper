@@ -11,7 +11,7 @@ const version = JSON.parse(readFileSync(join(root, "desktop/package.json"), "utf
 
 const web = Bun.spawnSync(["node_modules/.bin/next", "build"], {
   cwd: join(root, "web"),
-  env: { ...process.env, PREVIEW_EXPORT: "1", NEXT_PUBLIC_API_URL: "/api", NEXT_PUBLIC_MEDIA_URL: "/media" },
+  env: { ...process.env, PREVIEW_EXPORT: "1", NEXT_PUBLIC_SITE_URL: "https://reelgenai.com", NEXT_PUBLIC_API_URL: "/api", NEXT_PUBLIC_MEDIA_URL: "/media" },
   stdout: "ignore",
   stderr: "inherit",
 });
@@ -21,7 +21,7 @@ cpSync(join(root, "web/out"), dist, { recursive: true });
 mkdirSync(join(dist, "share"), { recursive: true });
 writeFileSync(join(dist, "robots.txt"), "User-agent: *\nDisallow: /\n");
 
-const zip = Bun.spawnSync(["zip", "-qr", join(dist, "share/clipr-skills.zip"), ".", "-x", "*.DS_Store"], { cwd: skills });
+const zip = Bun.spawnSync(["zip", "-qr", join(dist, "share/reelgen-skills.zip"), ".", "-x", "*.DS_Store"], { cwd: skills });
 if (zip.exitCode !== 0) throw new Error("Could not zip the skills.");
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

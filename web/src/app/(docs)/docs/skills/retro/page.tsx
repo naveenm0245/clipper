@@ -5,25 +5,25 @@ import SiteFooter from "@/components/site/SiteFooter";
 import { m } from "@/lib/media";
 
 export const metadata: Metadata = {
-  "title": "Retro skill · Clipr Docs",
-  "description": "Retro in Clipr: A 1980s collage: a new poster scene on every phrase, chunky headlines and film grain. A real before and after, and the one line you type in your AI app.",
+  "title": "Retro skill · ReelGen Docs",
+  "description": "Retro in ReelGen: A 1980s collage: a new poster scene on every phrase, chunky headlines and film grain. A real before and after, and the one line you type in your AI app.",
   "alternates": {
     "canonical": "/docs/skills/retro/"
   },
   "openGraph": {
-    "title": "Retro skill · Clipr Docs",
-    "description": "Retro in Clipr: A 1980s collage: a new poster scene on every phrase, chunky headlines and film grain. A real before and after, and the one line you type in your AI app.",
+    "title": "Retro skill · ReelGen Docs",
+    "description": "Retro in ReelGen: A 1980s collage: a new poster scene on every phrase, chunky headlines and film grain. A real before and after, and the one line you type in your AI app.",
     "type": "website",
     "url": "/docs/skills/retro/",
-    "siteName": "Clipr",
+    "siteName": "ReelGen",
     "images": [
       "/og.jpg"
     ]
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Retro skill · Clipr Docs",
-    "description": "Retro in Clipr: A 1980s collage: a new poster scene on every phrase, chunky headlines and film grain. A real before and after, and the one line you type in your AI app.",
+    "title": "Retro skill · ReelGen Docs",
+    "description": "Retro in ReelGen: A 1980s collage: a new poster scene on every phrase, chunky headlines and film grain. A real before and after, and the one line you type in your AI app.",
     "images": [
       "/og.jpg"
     ]
@@ -238,10 +238,10 @@ export default function DocsSkillsRetroPage() {
                   <div className="dc-box">
                     <pre>
                       <code>
-                        {"/clipr-retro ~/Desktop/take1.mov"}
+                        {"/reelgen-retro ~/Desktop/take1.mov"}
                       </code>
                     </pre>
-                    <button type="button" className="dc-copy" data-copy="/clipr-retro ~/Desktop/take1.mov" aria-label="Copy">
+                    <button type="button" className="dc-copy" data-copy="/reelgen-retro ~/Desktop/take1.mov" aria-label="Copy">
                       Copy
                     </button>
                   </div>
@@ -270,7 +270,7 @@ export default function DocsSkillsRetroPage() {
                   Get the video
                 </h3>
                 <p data-astro-cid-6obdzn55="">
-                  The MP4 is saved in Movies/Clipr (Videos\Clipr on Windows). Want a change? Say it in plain words and it edits the same project.
+                  The MP4 is saved in Movies/ReelGen (Videos\ReelGen on Windows). Want a change? Say it in plain words and it edits the same project.
                 </p>
               </div>
             </li>
@@ -329,8 +329,8 @@ export default function DocsSkillsRetroPage() {
           </p>
           <p className="dcs-ask">
             Stuck? Email{" "}
-            <a href="mailto:contact@clipr.lol">
-              contact@clipr.lol
+            <a href="mailto:contact@reelgenai.com">
+              contact@reelgenai.com
             </a>
             {" "}with what your AI app said.
           </p>
